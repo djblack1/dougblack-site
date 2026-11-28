@@ -444,7 +444,21 @@
       letter-spacing: 0.04em;
       line-height: 1.7;
       color: #6E6862;
-      margin: -20px 0 clamp(28px, 3.5vw, 44px) 0;
+      margin: 0 0 clamp(28px, 3.5vw, 44px) 0;
+    }
+    .lc-redeem {
+      margin-top: clamp(56px, 7vw, 88px);
+      padding-top: clamp(40px, 5vw, 64px);
+      border-top: 1px solid var(--rule);
+    }
+    .lc-h3 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(26px, 3vw, 38px);
+      font-weight: 400;
+      font-style: italic;
+      color: var(--ink);
+      margin: 0 0 10px 0;
+      line-height: 1.15;
     }
     .lc-facts {
       display: grid;
@@ -717,31 +731,6 @@
 
       </section>
 
-      <!-- ── 6b. REDEEM YOUR DREAM. Fact table and feed, same structure
-           as the Barbarian page version. ── -->
-      <section class="lc-section" id="redeem">
-        <h2 class="lc-h2">Redeem Your Dream.</h2>
-        <p class="lc-meta">Lincoln Access Rewards &nbsp;&middot;&nbsp; Hudson Rouge (WPP) &nbsp;&middot;&nbsp; Creative Director, Copy</p>
-
-        <dl class="lc-facts">
-          <dt>Insight</dt>
-          <dd class="lead">Most Lincoln owners don&rsquo;t realize how close their points already put them to something lavish. They just need someone to show them.</dd>
-          <dt>Idea</dt>
-          <dd>Ask members what they would do with up to 800,000 points. The best dreams get redeemed.</dd>
-          <dt>How it showed up</dt>
-          <dd>A sweepstakes built for social first, across Instagram, Facebook, and TikTok, then lincoln.com.</dd>
-          <dt>My role</dt>
-          <dd>I conceived it, named it, and led the writing across social and .com.</dd>
-        </dl>
-
-        <p class="lc-sublabel">In the feed</p>
-        <div class="lc-embeds">
-          <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DRho1OGkeZm/" data-instgrm-version="14"><a href="https://www.instagram.com/reel/DRho1OGkeZm/">Redeem Your Dream on Instagram</a></blockquote>
-          <iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1579256776430966&amp;show_text=false&amp;width=340" title="Redeem Your Dream reel on Facebook" scrolling="no" loading="lazy" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
-          <iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F947875008056052&amp;show_text=false&amp;width=340" title="Redeem Your Dream reel on Facebook" scrolling="no" loading="lazy" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
-        </div>
-      </section>
-
       <!-- ── 7. THE CAMPAIGNS. Compressed to a strip. ── -->
       <section class="lc-section">
         <h2 class="lc-h2">The campaigns.</h2>
@@ -765,13 +754,27 @@
 
         </div>
 
-        <!-- The three files are named redeemthedream*.png but carry 100 Faces
-             alt text, so they sit under the campaigns strip rather than the
-             Redeem Your Dream section on a guess. -->
-        <div class="lc-artifact-row lc-artifact-row--even">
-          <img src="../images/lincoln/redeemthedream1.png" alt="Redeem Your Dream and 100 Faces of Lincoln" class="zoomable" onclick="lb(this.src)">
-          <img src="../images/lincoln/redeemthedream2.png" alt="Redeem Your Dream and 100 Faces of Lincoln" class="zoomable" onclick="lb(this.src)">
-          <img src="../images/lincoln/redeemthedream3.png" alt="Redeem Your Dream and 100 Faces of Lincoln" class="zoomable" onclick="lb(this.src)">
+        <div class="lc-redeem" id="redeem">
+          <h3 class="lc-h3">Redeem Your Dream.</h3>
+          <p class="lc-meta">Lincoln Access Rewards &nbsp;&middot;&nbsp; Hudson Rouge (WPP) &nbsp;&middot;&nbsp; Creative Director, Copy</p>
+
+          <dl class="lc-facts">
+            <dt>Insight</dt>
+            <dd class="lead">Most Lincoln owners don&rsquo;t realize how close their points already put them to something lavish. They just need someone to show them.</dd>
+            <dt>Idea</dt>
+            <dd>Ask members what they would do with up to 800,000 points. The best dreams get redeemed.</dd>
+            <dt>How it showed up</dt>
+            <dd>A sweepstakes built for social first, across Instagram, Facebook, and TikTok, then lincoln.com.</dd>
+            <dt>My role</dt>
+            <dd>I conceived it, named it, and led the writing across social and .com.</dd>
+          </dl>
+
+          <p class="lc-sublabel">In the feed</p>
+          <div class="lc-embeds">
+            <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DRho1OGkeZm/" data-instgrm-version="14"><a href="https://www.instagram.com/reel/DRho1OGkeZm/">Redeem Your Dream on Instagram</a></blockquote>
+            <iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1579256776430966&amp;show_text=false&amp;width=340" title="Redeem Your Dream reel on Facebook" scrolling="no" loading="lazy" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+            <iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F947875008056052&amp;show_text=false&amp;width=340" title="Redeem Your Dream reel on Facebook" scrolling="no" loading="lazy" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+          </div>
         </div>
 
       </section>
