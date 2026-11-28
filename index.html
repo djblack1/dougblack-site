@@ -370,8 +370,8 @@
     };
     var AUDIENCES = {
       brand: {
-        sub: "I've solved them for " + link('/work/lincoln', 'Lincoln') + ", " + link('/work/pepsi', 'Pepsi') + ", " + link('/work/airco', 'Air Co.') + ", and " + link('/work/fourseasons', 'Four Seasons') + ". I've led campaigns across film, social, and .com, and built the brand voices that held them together. Now I train AI models on writing quality and build the systems that keep them on voice.",
-        order: ['/work/lincoln', '/work/pepsi', '/work/airco', '/work/area15', '/work/fourseasons', '/work/american-express', '/work/pantone-connect', '/work/soundcloud', '/work/goldman-sachs']
+        sub: "I've solved them for " + link('/work/lincoln', 'Lincoln') + ", " + link('/work/pepsi', 'Pepsi') + ", " + link('/work/airco', 'Air Company') + ", and " + link('/work/fourseasons', 'Four Seasons') + ". I've led award-winning campaigns across film, social, and .com, and built the brand voices that held them together. Now I train AI models on writing quality and build the systems that keep them on voice.",
+        order: ['/work/lincoln', '/work/soundcloud', '/work/airco', '/work/pantone-connect', '/work/area15', '/work/fourseasons', '/work/american-express', '/work/goldman-sachs', '/work/pepsi']
       },
       ux: {
         sub: "I've solved them at the product level for " + link('/work/goldman-sachs', 'Goldman Sachs') + ", " + link('/work/soundcloud', 'SoundCloud') + ", " + link('/ux#verizon', 'Verizon') + ", and " + link('/ux#better', 'Better.com') + ", writing the content for the flows people actually use. I've also led award-winning brand campaigns and train AI models on writing quality.",
@@ -415,8 +415,12 @@
       Array.prototype.forEach.call(grid.querySelectorAll('a.work-card'), function (c) {
         cards[c.getAttribute('href')] = c;
       });
+      var listed = {};
       a.order.forEach(function (href) {
-        if (cards[href]) grid.appendChild(cards[href]);
+        if (cards[href]) { grid.appendChild(cards[href]); listed[href] = true; }
+      });
+      Object.keys(cards).forEach(function (href) {
+        if (!listed[href]) grid.appendChild(cards[href]);
       });
     }
   })();
