@@ -432,8 +432,81 @@
       color: #6E6862;
       margin: -6px 0 12px 0;
     }
+    .lc-strip--two { grid-template-columns: repeat(2, 1fr); }
     @media (max-width: 860px) {
-      .lc-strip { grid-template-columns: 1fr; gap: 40px; }
+      .lc-strip, .lc-strip--two { grid-template-columns: 1fr; gap: 40px; }
+    }
+
+    /* ── Redeem Your Dream: fact table and social feed ── */
+    .lc-meta {
+      font-family: 'DM Sans', system-ui, sans-serif;
+      font-size: 13px;
+      letter-spacing: 0.04em;
+      line-height: 1.7;
+      color: #6E6862;
+      margin: -20px 0 clamp(28px, 3.5vw, 44px) 0;
+    }
+    .lc-facts {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 0 clamp(24px, 4vw, 64px);
+      margin: 0;
+    }
+    .lc-facts dt {
+      font-family: 'DM Sans', system-ui, sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #6E6862;
+      padding: 22px 0 0;
+      border-top: 1px solid var(--rule);
+    }
+    .lc-facts dd {
+      margin: 0;
+      padding: 18px 0 22px;
+      border-top: 1px solid var(--rule);
+      font-family: 'DM Sans', system-ui, sans-serif;
+      font-size: 18px;
+      line-height: 1.75;
+      color: var(--ink-light);
+      max-width: 680px;
+    }
+    .lc-facts dd.lead {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(22px, 2.4vw, 30px);
+      line-height: 1.35;
+      color: var(--ink);
+    }
+    .lc-sublabel {
+      font-family: 'DM Sans', system-ui, sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #6E6862;
+      margin: clamp(40px, 5vw, 64px) 0 18px 0;
+    }
+    .lc-embeds {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(14px, 1.8vw, 24px);
+      align-items: start;
+      justify-items: center;
+    }
+    .lc-embeds .instagram-media { margin: 0 !important; min-width: 0 !important; width: 100% !important; }
+    .lc-embeds iframe {
+      width: 100%;
+      max-width: 340px;
+      aspect-ratio: 9 / 16;
+      height: auto;
+      border: 0;
+      border-radius: 8px;
+      background: #111;
+    }
+    @media (max-width: 820px) {
+      .lc-facts { grid-template-columns: 1fr; }
+      .lc-facts dt { padding-top: 18px; }
+      .lc-facts dd { border-top: 0; padding-top: 6px; }
+      .lc-embeds { grid-template-columns: 1fr; max-width: 360px; margin: 0 auto; }
     }
 
     /* ── Small stat/result lines ────────────────── */
@@ -644,11 +717,36 @@
 
       </section>
 
+      <!-- ── 6b. REDEEM YOUR DREAM. Fact table and feed, same structure
+           as the Barbarian page version. ── -->
+      <section class="lc-section" id="redeem">
+        <h2 class="lc-h2">Redeem Your Dream.</h2>
+        <p class="lc-meta">Lincoln Access Rewards &nbsp;&middot;&nbsp; Hudson Rouge (WPP) &nbsp;&middot;&nbsp; Creative Director, Copy</p>
+
+        <dl class="lc-facts">
+          <dt>Insight</dt>
+          <dd class="lead">Most Lincoln owners don&rsquo;t realize how close their points already put them to something lavish. They just need someone to show them.</dd>
+          <dt>Idea</dt>
+          <dd>Ask members what they would do with up to 800,000 points. The best dreams get redeemed.</dd>
+          <dt>How it showed up</dt>
+          <dd>A sweepstakes built for social first, across Instagram, Facebook, and TikTok, then lincoln.com.</dd>
+          <dt>My role</dt>
+          <dd>I conceived it, named it, and led the writing across social and .com.</dd>
+        </dl>
+
+        <p class="lc-sublabel">In the feed</p>
+        <div class="lc-embeds">
+          <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DRho1OGkeZm/" data-instgrm-version="14"><a href="https://www.instagram.com/reel/DRho1OGkeZm/">Redeem Your Dream on Instagram</a></blockquote>
+          <iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1579256776430966&amp;show_text=false&amp;width=340" title="Redeem Your Dream reel on Facebook" scrolling="no" loading="lazy" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+          <iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F947875008056052&amp;show_text=false&amp;width=340" title="Redeem Your Dream reel on Facebook" scrolling="no" loading="lazy" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+        </div>
+      </section>
+
       <!-- ── 7. THE CAMPAIGNS. Compressed to a strip. ── -->
       <section class="lc-section">
         <h2 class="lc-h2">The campaigns.</h2>
 
-        <div class="lc-strip">
+        <div class="lc-strip lc-strip--two">
 
           <div class="lc-strip-item">
             <h3 class="lc-strip-title">100 Years of Lincoln.</h3>
@@ -660,11 +758,6 @@
           </div>
 
           <div class="lc-strip-item">
-            <h3 class="lc-strip-title">Redeem Your Dream.</h3>
-            <p class="lc-strip-body">I led the writing: the name, the platform line, campaign voice, social, and .com expressions.</p>
-          </div>
-
-          <div class="lc-strip-item">
             <h3 class="lc-strip-title">100 Faces of Lincoln.</h3>
             <p class="lc-strip-body">A year-long creator platform: 100 owners, their stories in their words. I shaped the voice and editorial framework, with the Hudson Rouge team.</p>
             <p class="lc-stat-line">52M impressions, 7.6% engagement, Silver Shorty Honor.</p>
@@ -673,8 +766,8 @@
         </div>
 
         <!-- The three files are named redeemthedream*.png but carry 100 Faces
-             alt text, so they are shown as one row for both campaigns rather
-             than split between them on a guess. -->
+             alt text, so they sit under the campaigns strip rather than the
+             Redeem Your Dream section on a guess. -->
         <div class="lc-artifact-row lc-artifact-row--even">
           <img src="../images/lincoln/redeemthedream1.png" alt="Redeem Your Dream and 100 Faces of Lincoln" class="zoomable" onclick="lb(this.src)">
           <img src="../images/lincoln/redeemthedream2.png" alt="Redeem Your Dream and 100 Faces of Lincoln" class="zoomable" onclick="lb(this.src)">
@@ -727,6 +820,7 @@
   </div><!-- /#site -->
 
   <script src="../js/main.js"></script>
+  <script async src="https://www.instagram.com/embed.js"></script>
   <div id="lb-overlay" onclick="this.classList.remove('open')"><img id="lb-img" src="" alt=""></div>
   <script>
     function lb(src){document.getElementById('lb-img').src=src;document.getElementById('lb-overlay').classList.add('open');}

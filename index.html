@@ -358,6 +358,69 @@
     </footer>
 
   </div><!-- /#site -->
+  <!-- AUDIENCE VERSIONS. ?v=ux, ?v=brand, or ?v=ai swaps the hero paragraph,
+       the call to action, and the order of the work cards. No parameter, or
+       ?v=default, leaves the page as written. The choice is kept for the
+       visit in sessionStorage. Runs before js/main.js reveals the page, so
+       nothing flashes. Edit the copy in the AUDIENCES object below. -->
+  <script>
+  (function () {
+    var link = function (href, label) {
+      return '<a href="' + href + '" class="hero-inline">' + label + '</a>';
+    };
+    var AUDIENCES = {
+      brand: {
+        sub: "I've solved them for " + link('/work/lincoln', 'Lincoln') + ", " + link('/work/pepsi', 'Pepsi') + ", " + link('/work/airco', 'Air Co.') + ", and " + link('/work/fourseasons', 'Four Seasons') + ". I've led campaigns across film, social, and .com, and built the brand voices that held them together. Now I train AI models on writing quality and build the systems that keep them on voice.",
+        order: ['/work/lincoln', '/work/pepsi', '/work/airco', '/work/area15', '/work/fourseasons', '/work/american-express', '/work/pantone-connect', '/work/soundcloud', '/work/goldman-sachs']
+      },
+      ux: {
+        sub: "I've solved them inside the product for " + link('/work/goldman-sachs', 'Goldman Sachs') + ", " + link('/work/soundcloud', 'SoundCloud') + ", Verizon, and Better.com: design system content, subscription flows, and the error states nobody else wants to write. I've also led campaigns, and I train AI models on writing quality.",
+        cta: { text: 'See the UX work →', href: '/ux' },
+        order: ['/work/goldman-sachs', '/work/soundcloud', '/work/american-express', '/work/lincoln', '/work/area15', '/work/airco', '/work/fourseasons', '/work/pantone-connect', '/work/pepsi']
+      },
+      ai: {
+        sub: "I've solved them for " + link('/work/lincoln', 'Lincoln') + ", " + link('/work/area15', 'AREA15') + ", and " + link('/work/goldman-sachs', 'Goldman Sachs') + " by writing the voice down precisely enough that a model can run it. I train and evaluate AI models on writing quality, and I build the systems that keep them on voice.",
+        cta: { text: 'See Voice Systems →', href: '/voice-systems' },
+        order: ['/work/area15', '/work/lincoln', '/work/goldman-sachs', '/work/soundcloud', '/work/airco', '/work/american-express', '/work/fourseasons', '/work/pantone-connect', '/work/pepsi']
+      }
+    };
+
+    var key = null;
+    try {
+      var asked = new URLSearchParams(window.location.search).get('v');
+      if (asked) {
+        asked = asked.toLowerCase();
+        if (AUDIENCES[asked]) { key = asked; sessionStorage.setItem('audience', asked); }
+        else { sessionStorage.removeItem('audience'); }
+      } else {
+        var kept = sessionStorage.getItem('audience');
+        if (kept && AUDIENCES[kept]) key = kept;
+      }
+    } catch (e) {
+      var m = /[?&]v=([a-z]+)/i.exec(window.location.search);
+      if (m && AUDIENCES[m[1].toLowerCase()]) key = m[1].toLowerCase();
+    }
+    if (!key) return;
+    var a = AUDIENCES[key];
+
+    var sub = document.querySelector('.hero-statement-sub');
+    if (sub && a.sub) sub.innerHTML = a.sub;
+
+    var cta = document.querySelector('.hero-statement-links a');
+    if (cta && a.cta) { cta.textContent = a.cta.text; cta.setAttribute('href', a.cta.href); }
+
+    var grid = document.getElementById('work');
+    if (grid && a.order) {
+      var cards = {};
+      Array.prototype.forEach.call(grid.querySelectorAll('a.work-card'), function (c) {
+        cards[c.getAttribute('href')] = c;
+      });
+      a.order.forEach(function (href) {
+        if (cards[href]) grid.appendChild(cards[href]);
+      });
+    }
+  })();
+  </script>
   <script src="js/main.js"></script>
 <script>
 document.querySelectorAll('a[href*="cdn-cgi"]').forEach(function(a) {
