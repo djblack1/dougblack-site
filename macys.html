@@ -117,6 +117,18 @@
     .bb-lane a { color: var(--ink-light); }
     .bb-lane a:hover { color: var(--amber); }
 
+    .bb-more { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(28px, 3vw, 44px) clamp(20px, 2.4vw, 32px); margin-top: clamp(28px, 3.5vw, 44px); }
+    .bb-more-item { display: block; color: inherit; text-decoration: none; }
+    .bb-more-item img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: #F1F1F1; margin-bottom: 16px; transition: opacity .2s; }
+    .bb-more-item:hover img { opacity: .85; }
+    .bb-more-item h3 { margin: 0 0 6px; }
+    .bb-more-meta { font-family: 'DM Sans', system-ui, sans-serif; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-faint); margin: 0 0 10px; }
+    .bb-more-item p:not(.bb-more-meta) { margin: 0 0 10px; color: var(--ink-light); }
+    .bb-more-link { font-family: 'DM Sans', system-ui, sans-serif; font-size: 13px; color: var(--amber); }
+    .bb-more-note { align-self: end; border-top: 1px solid rgba(0,0,0,.12); padding-top: 16px; }
+    @media (max-width: 980px) { .bb-more { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 600px) { .bb-more { grid-template-columns: 1fr; } }
+
     @media (max-width: 820px) {
       .bb-pov, .bb-facts, .bb-why, .bb-more { grid-template-columns: 1fr; }
       .bb-facts dt { padding-top: 18px; }
@@ -169,7 +181,7 @@
         <p class="bb-num">01</p>
         <h2 class="bb-h2">Target</h2>
         <p class="bb-sub">Be Yourself, Together</p>
-        <p class="bb-meta">Digital wedding catalog and registry &nbsp;&middot;&nbsp; With Huge &nbsp;&middot;&nbsp; Writer &nbsp;&middot;&nbsp; 2012</p>
+        <p class="bb-meta">Digital wedding catalog and registry &nbsp;&middot;&nbsp; With Huge &nbsp;&middot;&nbsp; Writer</p>
 
         <dl class="bb-facts">
           <dt>Insight</dt>
@@ -181,7 +193,7 @@
           <dt>My role</dt>
           <dd>I was the writer on the Huge team. I wrote the headlines, the couples&rsquo; stories, and the registry flow.</dd>
           <dt>Recognition</dt>
-          <dd>Best Consumer Goods Online Campaign at the 2013 Internet Advertising Competition, and a Communication Arts Webpick.</dd>
+          <dd>Best Consumer Goods Online Campaign at the Internet Advertising Competition, and a Communication Arts Webpick.</dd>
         </dl>
 
         <p class="bb-line">&ldquo;Be yourself, together.&rdquo;</p>
@@ -230,7 +242,7 @@
         <p class="bb-num">02</p>
         <h2 class="bb-h2">Target</h2>
         <p class="bb-sub">REDperks</p>
-        <p class="bb-meta">Loyalty program launch &nbsp;&middot;&nbsp; With Work &amp; Co &nbsp;&middot;&nbsp; Writer &nbsp;&middot;&nbsp; 2015</p>
+        <p class="bb-meta">Loyalty program launch &nbsp;&middot;&nbsp; With Work &amp; Co &nbsp;&middot;&nbsp; Writer</p>
 
         <dl class="bb-facts">
           <dt>Insight</dt>
@@ -279,7 +291,7 @@
         <p class="bb-num">03</p>
         <h2 class="bb-h2">Lincoln</h2>
         <p class="bb-sub">Redeem Your Dream</p>
-        <p class="bb-meta">Lincoln Access Rewards &nbsp;&middot;&nbsp; Hudson Rouge (WPP) &nbsp;&middot;&nbsp; Creative Director, Copy, 2021 to 2026</p>
+        <p class="bb-meta">Lincoln Access Rewards &nbsp;&middot;&nbsp; Hudson Rouge (WPP) &nbsp;&middot;&nbsp; Creative Director, Copy</p>
 
         <dl class="bb-facts">
           <dt>Insight</dt>
@@ -319,7 +331,7 @@
         <p class="bb-num">04</p>
         <h2 class="bb-h2">Barneys New York</h2>
         <p class="bb-sub">Favorites</p>
-        <p class="bb-meta">Ecommerce feature and site copy &nbsp;&middot;&nbsp; With Huge &nbsp;&middot;&nbsp; Senior Copywriter &nbsp;&middot;&nbsp; 2011</p>
+        <p class="bb-meta">Ecommerce feature and site copy &nbsp;&middot;&nbsp; With Huge &nbsp;&middot;&nbsp; Senior Copywriter</p>
 
         <dl class="bb-facts">
           <dt>Insight</dt>
@@ -351,7 +363,7 @@
         <p class="bb-num">05</p>
         <h2 class="bb-h2">Louis Vuitton</h2>
         <p class="bb-sub">Travel Light</p>
-        <p class="bb-meta">Horizon Soft luggage launch &nbsp;&middot;&nbsp; With Wednesday &nbsp;&middot;&nbsp; Copy and strategy &nbsp;&middot;&nbsp; 2018</p>
+        <p class="bb-meta">Horizon Soft luggage launch &nbsp;&middot;&nbsp; With Wednesday &nbsp;&middot;&nbsp; Copy and strategy</p>
 
         <dl class="bb-facts">
           <dt>My role</dt>
@@ -380,12 +392,47 @@
 
       <!-- MORE -->
       <section class="bb-lane">
-        <p class="bb-label">More retail, fashion, and luxury</p>
-        <div class="bb-lane-grid">
-          <div><h3>Kashiyama</h3><p>Made-to-measure suiting, with MRM. I wrote the ecommerce site and the suit configurator, and learned enough tailoring to decide which terms to cut and which to define.</p></div>
-          <div><h3>Four Seasons</h3><p>I built the editorial framework for the rebrand and reported the stories that filled it. <a href="/work/fourseasons">See the work &rarr;</a></p></div>
-          <div><h3>Pantone Connect</h3><p>Launch films with Collina Strada, Studio Guapo, and W&Oslash;RKS. I interviewed the artists and wrote the films. <a href="/work/pantone-connect">See the work &rarr;</a></p></div>
-          <div><h3>Air Co.</h3><p>Brand voice, manifesto, and taglines for a vodka distilled from carbon pulled out of the air. <a href="/work/airco">See the work &rarr;</a></p></div>
+        <p class="bb-label">More fashion, luxury, and culture</p>
+        <div class="bb-more">
+          <a class="bb-more-item" href="/work/fourseasons">
+            <img src="/images/fourseasons/milan-hero.png" alt="The Four Seasons Milan property page." loading="lazy">
+            <h3>Four Seasons</h3>
+            <p class="bb-more-meta">Editorial framework &nbsp;&middot;&nbsp; With Huge</p>
+            <p>Luxury hotel copy describes the marble. I interviewed managers, chefs, and groundskeepers instead, and built a framework for reported stories across more than 30 properties in 36 countries.</p>
+            <span class="bb-more-link">See the work &rarr;</span>
+          </a>
+          <a class="bb-more-item" href="/ux#more">
+            <img src="/images/kashiyama-fabric-picker.jpg" alt="The Kashiyama suit fabric picker." loading="lazy">
+            <h3>Kashiyama</h3>
+            <p class="bb-more-meta">Made-to-measure suiting &nbsp;&middot;&nbsp; With MRM//McCann</p>
+            <p>I wrote the ecommerce site and a suit configurator with more than a million combinations, and learned enough tailoring to decide which terms to define and which to cut.</p>
+            <span class="bb-more-link">See the work &rarr;</span>
+          </a>
+          <a class="bb-more-item" href="/work/pantone-connect">
+            <img src="/images/pantone/card-works.webp" alt="A still from the Pantone Connect launch films." loading="lazy">
+            <h3>Pantone Connect</h3>
+            <p class="bb-more-meta">Launch films and live event &nbsp;&middot;&nbsp; With Present</p>
+            <p>Instead of listing features, we handed the product to three New York studios, including the fashion label Collina Strada. I interviewed the artists, wrote the films, helped shoot them, and wrote the live launch.</p>
+            <span class="bb-more-link">See the work &rarr;</span>
+          </a>
+          <a class="bb-more-item" href="/work/airco">
+            <img src="/images/airco/airco-back-label.webp" alt="The back label of an Air Co. vodka bottle." loading="lazy">
+            <h3>Air Co.</h3>
+            <p class="bb-more-meta">Brand launch and packaging copy</p>
+            <p>A luxury vodka made from carbon pulled out of the air. I wrote everything: the concept and tagline, the manifesto, the bottle&rsquo;s label, the brand book, and the site. It made Fast Company&rsquo;s Top 10 Product Launches of 2019.</p>
+            <span class="bb-more-link">See the work &rarr;</span>
+          </a>
+          <a class="bb-more-item" href="/work/milkintel">
+            <img src="/images/milkintel/installation.webp" alt="The Adorned installation at Milk Gallery." loading="lazy">
+            <h3>Intel and Milk Studios</h3>
+            <p class="bb-more-meta">Exhibition films &nbsp;&middot;&nbsp; With Milk Studios</p>
+            <p>Adorned, a gallery show in the Meatpacking District on how people have always worn technology. I did creative direction and wrote the film scripts for a fashion audience that hadn&rsquo;t come for a product demo.</p>
+            <span class="bb-more-link">See the work &rarr;</span>
+          </a>
+          <div class="bb-more-item bb-more-note">
+            <h3>Also</h3>
+            <p>A Sally Hansen gel nail campaign, with Huge. Site and ad copy for Corro, with Red Antler. Bedding for Buffy.</p>
+          </div>
         </div>
       </section>
 
