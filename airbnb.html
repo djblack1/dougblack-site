@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selected work for Airbnb · Doug Black</title>
+  <meta name="description" content="Four projects, chosen with Airbnb Partnerships in mind.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <style>
+    .bb { max-width: var(--max-width); margin: 0 auto; padding: 0 var(--gutter); }
+    .bb-sans { font-family: 'DM Sans', system-ui, sans-serif; }
+
+    /* Hero */
+    .bb-hero { padding: clamp(120px, 14vw, 180px) 0 clamp(40px, 5vw, 64px); }
+    .bb-eyebrow { font-family: 'DM Sans', system-ui, sans-serif; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--amber); margin: 0 0 22px; }
+    .bb-h1 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(38px, 6vw, 80px); font-weight: 400; line-height: 1.05; letter-spacing: -0.01em; color: var(--ink); margin: 0 0 28px; max-width: 14ch; text-wrap: balance; }
+    .bb-h1 em { font-style: italic; color: var(--amber); }
+    .bb-dek { font-family: 'DM Sans', system-ui, sans-serif; font-size: clamp(17px, 1.4vw, 20px); line-height: 1.7; color: var(--ink-light); max-width: 620px; margin: 0; }
+
+    /* Index */
+    .bb-index { list-style: none; padding: 0; margin: clamp(40px, 5vw, 64px) 0 0; border-top: 1px solid var(--rule); }
+    .bb-index li { border-bottom: 1px solid var(--rule); }
+    .bb-index a { display: grid; grid-template-columns: 48px 1fr auto; align-items: baseline; gap: 16px; padding: 18px 0; text-decoration: none; color: var(--ink); transition: color .2s; }
+    .bb-index a:hover { color: var(--amber); }
+    .bb-index .n { font-family: 'DM Sans', system-ui, sans-serif; font-size: 12px; letter-spacing: 0.1em; color: var(--ink-faint); }
+    .bb-index .t { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(22px, 2.4vw, 30px); }
+    .bb-index .s { font-family: 'DM Sans', system-ui, sans-serif; font-size: 14px; color: var(--ink-faint); }
+
+    /* Philosophy */
+    .bb-pov { display: grid; grid-template-columns: 220px 1fr; gap: clamp(24px, 4vw, 64px); padding: clamp(64px, 8vw, 112px) 0; border-bottom: 1px solid var(--rule); }
+    .bb-label { font-family: 'DM Sans', system-ui, sans-serif; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-faint); margin: 6px 0 0; }
+    .bb-why .bb-label { margin-top: 8px; }
+    .bb-pov p.big { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(24px, 2.8vw, 36px); line-height: 1.35; color: var(--ink); margin: 0 0 22px; max-width: 30ch; }
+    .bb-pov p.body { font-family: 'DM Sans', system-ui, sans-serif; font-size: 18px; line-height: 1.8; color: var(--ink-light); margin: 0; max-width: 640px; }
+
+    /* Case */
+    .bb-case { padding: clamp(72px, 9vw, 128px) 0; border-bottom: 1px solid var(--rule); scroll-margin-top: 80px; }
+    .bb-num { font-family: 'DM Sans', system-ui, sans-serif; font-size: 12px; letter-spacing: 0.14em; color: var(--amber); margin: 0 0 14px; }
+    .bb-h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(36px, 5vw, 64px); font-weight: 600; line-height: 1.05; color: var(--ink); margin: 0; }
+    .bb-sub { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: clamp(24px, 3vw, 38px); color: var(--ink-light); margin: 4px 0 18px; }
+    .bb-meta { font-family: 'DM Sans', system-ui, sans-serif; font-size: 13px; letter-spacing: 0.04em; line-height: 1.7; color: #6E6862; margin: 0 0 clamp(36px, 4.5vw, 56px); }
+    .bb-meta em { font-style: normal; color: var(--amber); }
+
+    .bb-facts { display: grid; grid-template-columns: 220px 1fr; gap: 0 clamp(24px, 4vw, 64px); margin: 0; }
+    .bb-facts dt { font-family: 'DM Sans', system-ui, sans-serif; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-faint); padding: 22px 0 0; border-top: 1px solid var(--rule); }
+    .bb-facts dd { margin: 0; padding: 18px 0 22px; border-top: 1px solid var(--rule); font-family: 'DM Sans', system-ui, sans-serif; font-size: 18px; line-height: 1.75; color: var(--ink-light); max-width: 680px; }
+    .bb-facts dd.lead { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(22px, 2.4vw, 30px); line-height: 1.35; color: var(--ink); }
+
+    .bb-line { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(26px, 3.4vw, 46px); line-height: 1.25; color: var(--ink); margin: clamp(40px, 5vw, 64px) 0 8px; max-width: 24ch; }
+    .bb-line-note { font-family: 'DM Sans', system-ui, sans-serif; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #6E6862; margin: 0; }
+
+    .bb-media { margin: clamp(40px, 5vw, 64px) 0 0; }
+    .bb-media figure { margin: 0; }
+    .bb-media img { width: 100%; height: auto; display: block; border-radius: 3px; cursor: zoom-in; }
+    .bb-media figcaption, .bb-cap { font-family: 'DM Sans', system-ui, sans-serif; font-size: 13px; line-height: 1.6; color: #6E6862; margin: 12px 0 0; }
+    .bb-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(16px, 2vw, 28px); margin-top: clamp(16px, 2vw, 28px); }
+    .bb-video { position: relative; aspect-ratio: 16 / 9; border-radius: 3px; overflow: hidden; background: #111; }
+    .bb-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    #soundcloud .bb-grid-2 img { aspect-ratio: 3 / 2; object-fit: contain; background: #ECE8E1; }
+    .bb-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(14px, 1.8vw, 24px); align-items: start; }
+
+    .bb-sublabel { font-family: 'DM Sans', system-ui, sans-serif; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-faint); margin: clamp(48px, 6vw, 72px) 0 18px; }
+
+    /* Embeds */
+    .bb-embeds { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 1.8vw, 24px); align-items: start; justify-items: center; }
+    .bb-embeds .instagram-media { margin: 0 !important; min-width: 0 !important; width: 100% !important; }
+    .bb-embeds iframe { width: 100%; max-width: 340px; aspect-ratio: 9 / 16; height: auto; border: 0; border-radius: 8px; background: #111; }
+    .bb-embeds--feed { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+    /* Film chips */
+    .bb-chip { position: relative; display: block; padding: 0; border: 0; background: none; cursor: pointer; width: 100%; text-align: left; }
+    .bb-chip img { width: 100%; height: auto; display: block; border-radius: 3px; cursor: pointer; }
+    .bb-chip .play { position: absolute; left: 12px; bottom: 12px; background: rgba(26,23,20,.82); color: #F5F2EC; font-family: 'DM Sans', system-ui, sans-serif; font-size: 12px; letter-spacing: .04em; padding: 8px 12px; border-radius: 999px; }
+    .bb-chip:hover .play { background: var(--amber); }
+
+    /* Stats */
+    .bb-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(16px, 2vw, 32px); margin: clamp(48px, 6vw, 72px) 0 0; }
+    .bb-stat { border-top: 1px solid var(--ink); padding-top: 16px; }
+    .bb-stat b { display: block; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: clamp(34px, 4vw, 52px); line-height: 1; color: var(--ink); margin-bottom: 10px; font-variant-numeric: lining-nums; }
+    .bb-stat span { font-family: 'DM Sans', system-ui, sans-serif; font-size: 13px; line-height: 1.55; color: #6E6862; }
+
+    .bb-prose { font-family: 'DM Sans', system-ui, sans-serif; font-size: 18px; line-height: 1.8; color: var(--ink-light); max-width: 680px; margin: 20px 0 0; }
+
+    .bb-lines { margin: clamp(40px, 5vw, 64px) 0 0; }
+    .bb-lines p { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(30px, 4.2vw, 56px); line-height: 1.12; color: var(--ink); margin: 0; }
+    .bb-lines p.sign { color: var(--amber); font-style: italic; margin-top: 14px; }
+
+    .bb-why { display: grid; grid-template-columns: 220px 1fr; gap: clamp(24px, 4vw, 64px); margin: clamp(48px, 6vw, 72px) 0 0; padding: 22px 0 0; border-top: 1px solid var(--ink); }
+    .bb-why p:not(.bb-label) { margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(21px, 2.2vw, 27px); line-height: 1.4; color: var(--ink); max-width: 36ch; }
+
+    /* Lane */
+    .bb-lane { padding: clamp(72px, 9vw, 128px) 0; border-bottom: 1px solid var(--rule); }
+    .bb-lane-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: clamp(28px, 3.5vw, 48px) clamp(24px, 3vw, 48px); margin-top: clamp(32px, 4vw, 48px); }
+    .bb-lane h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 26px; font-weight: 600; color: var(--ink); margin: 0 0 10px; }
+    .bb-lane p:not(.bb-label) { font-family: 'DM Sans', system-ui, sans-serif; font-size: 16px; line-height: 1.75; color: var(--ink-light); margin: 0; }
+    .bb-more { padding: clamp(48px, 6vw, 72px) 0; display: grid; grid-template-columns: 220px 1fr; gap: clamp(24px, 4vw, 64px); }
+    .bb-more p:not(.bb-label) { margin: 0; font-family: 'DM Sans', system-ui, sans-serif; font-size: 17px; line-height: 1.8; color: var(--ink-light); max-width: 720px; }
+
+    .bb-cta { border-top: 1px solid var(--rule); padding: clamp(44px, 6vw, 72px) var(--gutter); max-width: var(--max-width); margin: 0 auto; display: flex; align-items: center; justify-content: center; gap: 28px; flex-wrap: wrap; font-family: 'DM Sans', system-ui, sans-serif; font-size: 15px; }
+    .bb-cta a { color: var(--ink-light); text-decoration: none; }
+    .bb-cta a:hover { color: var(--amber); }
+    .bb-cta span { color: var(--rule); }
+
+    /* Lightbox */
+    #bb-lb { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.93); z-index: 9999; align-items: center; justify-content: center; cursor: zoom-out; }
+    #bb-lb.open { display: flex; }
+    #bb-lb img, #bb-lb video { max-width: 94vw; max-height: 90vh; object-fit: contain; }
+    #bb-lb video { cursor: default; }
+
+    @media (max-width: 820px) {
+      .bb-pov, .bb-facts, .bb-why, .bb-more { grid-template-columns: 1fr; }
+      .bb-facts dt { padding-top: 18px; }
+      .bb-facts dd { border-top: 0; padding-top: 6px; }
+      .bb-why { gap: 10px; }
+      .bb-grid-2, .bb-stats { grid-template-columns: 1fr; }
+      .bb-embeds, .bb-embeds--feed { grid-template-columns: 1fr; max-width: 360px; margin: 0 auto; }
+      .bb-grid-3 { grid-template-columns: 1fr; }
+      .bb-index a { grid-template-columns: 36px 1fr; }
+      .bb-index .s { grid-column: 2; }
+    }
+  
+    /* Airbnb page additions */
+    .ab-voices { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(20px, 2.6vw, 40px); }
+    .ab-voices > div { border-top: 1px solid var(--ink); padding-top: 16px; }
+    .ab-who { font-family: 'DM Sans', system-ui, sans-serif; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #6E6862; margin: 0 0 12px; }
+    .ab-line { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(21px, 2.1vw, 27px); line-height: 1.3; color: var(--ink); margin: 0 0 10px; }
+    .ab-note { font-family: 'DM Sans', system-ui, sans-serif; font-size: 14px; line-height: 1.6; color: #6E6862; margin: 0; }
+    .bb-grid-2.ab-anywell { grid-template-columns: 1fr 2fr; }
+    .bb-pov > div { min-width: 0; }
+    #lincoln .bb-line { font-size: clamp(22px, 2.6vw, 34px); max-width: 34ch; }
+    @media (max-width: 820px) {
+      .ab-voices { grid-template-columns: 1fr; }
+      .bb-grid-2.ab-anywell { grid-template-columns: 1fr; }
+    }
+  </style>
+<!-- Google tag (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-F7FDMVTG1S"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-F7FDMVTG1S');</script>
+</head>
+<body data-gate="off">
+
+  <div id="site" class="hidden">
+
+    <nav>
+      <a href="https://doug.black/" class="nav-name">Doug Black, Creative Director and Writer</a>
+      <div class="nav-links">
+        <a class="nav-link" href="/">Work</a>
+        <a class="nav-link" href="/ux">UX</a>
+        <a class="nav-link" href="/voice-systems">Voice Systems</a>
+        <a class="nav-link" href="/film">Film</a>
+        <a class="nav-link" href="/about">About</a>
+      </div>
+    </nav>
+
+    <main class="bb">
+
+      <!-- HERO -->
+      <header class="bb-hero">
+        <h1 class="bb-h1">Selected work for <em>Airbnb</em></h1>
+        <p class="bb-dek">Four projects where the writing had to work for more than one reader at a time.</p>
+
+        <ol class="bb-index">
+          <li><a href="#anywell"><span class="n">01</span><span class="t">Anywell</span><span class="s">Three audiences, one app</span></a></li>
+          <li><a href="#better"><span class="n">02</span><span class="t">Better.com</span><span class="s">A second service, inside the main task</span></a></li>
+          <li><a href="#lincoln"><span class="n">03</span><span class="t">Lincoln Access Rewards</span><span class="s">Dozens of partners, one voice</span></a></li>
+          <li><a href="#fourseasons"><span class="n">04</span><span class="t">Four Seasons</span><span class="s">30+ properties, dozens of languages</span></a></li>
+        </ol>
+      </header>
+
+      <!-- POV -->
+      <section class="bb-pov">
+        <p class="bb-label">The job, as I see it</p>
+        <div>
+          <p class="big">Partnership copy always has more than one reader: the guest, the brand, and the partner. Often the partner&rsquo;s legal team, too.</p>
+          <p class="body">The guest has to trust it, the partner has to recognize itself in it, and the brand has to sound like itself the whole way through. The hardest lines sit at the handoffs, where someone leaves one company&rsquo;s product for another&rsquo;s, pays someone new, or starts playing by different rules. Those are the moments the writing has to make obvious.</p>
+        </div>
+      </section>
+
+      <!-- 01 ANYWELL -->
+      <section class="bb-case" id="anywell">
+        <p class="bb-num">01</p>
+        <h2 class="bb-h2">Anywell</h2>
+        <p class="bb-sub">Three audiences, one app</p>
+        <p class="bb-meta">Workspace booking, app and web &nbsp;&middot;&nbsp; 2021 to 2022 &nbsp;&middot;&nbsp; Sole writer</p>
+
+        <dl class="bb-facts">
+          <dt>Insight</dt>
+          <dd class="lead">The person booking the seat was never the person paying for it.</dd>
+          <dt>The setup</dt>
+          <dd>Anywell let companies pay for remote employees to work from caf&eacute;s, hotels, and galleries near home. Members wanted a good place to work tomorrow morning. Employers wanted budgets, limits, and a usage report. Hosts wanted reliable revenue without giving up control of the room.</dd>
+          <dt>The approach</dt>
+          <dd>Keep the three conversations apart. A member should never feel like an expense line, and a finance lead should never have to read about ambience. I proposed the naming and the search categories, and we argued them out with the founders.</dd>
+          <dt>My role</dt>
+          <dd>Every word in the member app, the website, the employer and host pages, and the App Store listing.</dd>
+          <dt>Result</dt>
+          <dd>A 5.0 rating on the App Store by May 2022.</dd>
+        </dl>
+
+        <p class="bb-sublabel">One product, three vocabularies</p>
+        <div class="ab-voices">
+          <div><p class="ab-who">Members</p><p class="ab-line">&ldquo;All paid for by your employer.&rdquo;</p><p class="ab-note">Money comes up once, as someone else&rsquo;s.</p></div>
+          <div><p class="ab-who">Employers</p><p class="ab-line">&ldquo;Control access and set limits.&rdquo;</p><p class="ab-note">Control first. The perks come later on the page.</p></div>
+          <div><p class="ab-who">Hosts</p><p class="ab-line">&ldquo;Welcome anywell members on your terms.&rdquo;</p><p class="ab-note">Their space, their hours, their call.</p></div>
+        </div>
+
+        <div class="bb-media">
+          <figure>
+            <img src="/images/anywell-app-store.jpg" loading="lazy" alt="Four App Store screens for anywell: Explore inspiring workspaces nearby, a cafe interior, Book a local workspace that suits your needs over a map, and Walk in, get to work. Walk out, hassle-free." onclick="bbImg(this.src)">
+            <figcaption>The App Store listing, in the order a member moves. The last line covers payment without mentioning money, because the employer pays.</figcaption>
+          </figure>
+          <div class="bb-grid-2 ab-anywell">
+            <figure>
+              <img src="/images/anywell-home.jpg" loading="lazy" alt="The anywell app home screen: Find the perfect workspace, with filters for Quiet and good wifi and Solo work." onclick="bbImg(this.src)">
+              <figcaption>Search by what you came to do, not by the features of the room.</figcaption>
+            </figure>
+            <figure>
+              <img src="/images/anywell-workspace.jpg" loading="lazy" alt="An anywell workspace page for Apostrophe Cafe in Tel Aviv, for a group of four tomorrow, with a Select a seating area row." onclick="bbImg(this.src)">
+              <figcaption>A host&rsquo;s space, presented on the member&rsquo;s terms: who it suits and when, then where you&rsquo;ll sit.</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="bb-why">
+          <p class="bb-label">Why it&rsquo;s here</p>
+          <p>Every partnership adds a party to the conversation. Anywell had three, and each needed its own vocabulary without the product splitting in pieces.</p>
+        </div>
+      </section>
+
+      <!-- 02 BETTER -->
+      <section class="bb-case" id="better">
+        <p class="bb-num">02</p>
+        <h2 class="bb-h2">Better.com</h2>
+        <p class="bb-sub">A second service, inside the main task</p>
+        <p class="bb-meta">Mortgage and title &nbsp;&middot;&nbsp; 2020 &nbsp;&middot;&nbsp; Contract writer with Better&rsquo;s in-house Creative Studio, in Figma alongside design</p>
+
+        <dl class="bb-facts">
+          <dt>Insight</dt>
+          <dd class="lead">Most buyers meet title insurance as a line on a form, under &ldquo;services you can shop for,&rdquo; with no idea what it is.</dd>
+          <dt>The approach</dt>
+          <dd>Explain Better Settlement Services in the language of the form the buyer had already seen, and tell them when it will matter: once they are far enough along to think about third-party closing costs.</dd>
+          <dt>Around it</dt>
+          <dd>I wrote across onboarding, the loan application, document upload, rate lock, error states, and the emails in between.</dd>
+        </dl>
+
+        <div class="bb-media">
+          <figure>
+            <img src="/images/better-settlement-hero.jpg" loading="lazy" alt="The Better Settlement Services page, headed We&rsquo;re making title insurance more efficient, with a Read our guide button." onclick="bbImg(this.src)">
+            <figcaption>Better Settlement Services. Title insurance, explained as part of the mortgage rather than as a separate purchase.</figcaption>
+          </figure>
+        </div>
+
+        <p class="bb-sublabel">In the flow</p>
+        <div class="ab-voices">
+          <div><p class="ab-who">Document upload</p><p class="ab-line">&ldquo;This is the part most lenders make complicated. We&rsquo;re going to make it a checklist.&rdquo;</p></div>
+          <div><p class="ab-who">Rate lock</p><p class="ab-line">&ldquo;Your rate is locked. That means it won&rsquo;t change no matter what happens to the market while your loan is processing.&rdquo;</p></div>
+          <div><p class="ab-who">Underwriting delay</p><p class="ab-line">&ldquo;We didn&rsquo;t hear back from the underwriter. That&rsquo;s normal, we&rsquo;ll ping them again tomorrow.&rdquo;</p></div>
+        </div>
+
+        <div class="bb-why">
+          <p class="bb-label">Why it&rsquo;s here</p>
+          <p>An add-on offered in the middle of someone&rsquo;s main task has to explain itself without interrupting it, and say when it will matter.</p>
+        </div>
+      </section>
+
+      <!-- 03 LINCOLN ACCESS REWARDS -->
+      <section class="bb-case" id="lincoln">
+        <p class="bb-num">03</p>
+        <h2 class="bb-h2">Lincoln Access Rewards</h2>
+        <p class="bb-sub">Dozens of partners, one voice</p>
+        <p class="bb-meta">Luxury loyalty program &nbsp;&middot;&nbsp; Hudson Rouge (WPP) &nbsp;&middot;&nbsp; Creative Director, Copy, 2021 to 2026</p>
+
+        <dl class="bb-facts">
+          <dt>Insight</dt>
+          <dd class="lead">Owners didn&rsquo;t know how close their points already put them to something lavish. The copy&rsquo;s job was to make each reward concrete enough to want.</dd>
+          <dt>The partners</dt>
+          <dd>Nine collections, from Culinary and Travel to Wellness, Pets, and Black Label Exclusive, built from dozens of partner brands: Tao Group Hospitality, Stein Eriksen Lodge, Casa Cipriani, SiriusXM, Atlas Obscura, Oura, Away, and many more. Each partner has its own voice. The collection needed one.</dd>
+          <dt>The handoffs</dt>
+          <dd>Many rewards are arranged by a concierge. The copy tells members exactly what happens after they redeem: an email, a few questions about their tastes, then a set of options.</dd>
+          <dt>My role</dt>
+          <dd>I wrote the site, the emails, the direct mail, and a printed collection book for dealerships, including every reward description and the explanations of how points, tiers, and redemption work. I also named and led Redeem Your Dream, a sweepstakes that asked members what they would do with up to 800,000 points.</dd>
+        </dl>
+
+        <p class="bb-line">&ldquo;When you select this reward, you&rsquo;ll receive an email from our concierge who&rsquo;ll ask a few questions to get a sense of your tastes and interests.&rdquo;</p>
+        <p class="bb-line-note">The handoff, in the reward copy</p>
+
+        <div class="bb-media">
+          <figure>
+            <img src="/images/lincoln/access-rewards-book.png" loading="lazy" alt="Two spreads of a Lincoln Access Rewards collection book: Spring 2026 Collection over a vineyard, and Rewards That Inspire You beside a Lincoln SUV." onclick="bbImg(this.src)">
+            <figcaption>The collection book made for Lincoln dealerships.</figcaption>
+          </figure>
+          <div class="bb-grid-2">
+            <figure>
+              <img src="/images/lar-book-stein-eriksen.jpg" loading="lazy" alt="A collection book spread: Stein Eriksen Lincoln Luxury Escape, beside a photo of the lodge and its pool in Deer Valley." onclick="bbImg(this.src)">
+              <figcaption>Inside the book: a partner resort, with a Navigator test drive written into the stay.</figcaption>
+            </figure>
+            <figure>
+              <img src="/images/lar-book-casa-cipriani.jpg" loading="lazy" alt="A collection book spread: Casa Cipriani New York Experience, beside a view of the Brooklyn Bridge from a hotel lounge." onclick="bbImg(this.src)">
+              <figcaption>A partner hotel, described through its building and its view.</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="bb-stats">
+          <div class="bb-stat"><b>9</b><span>Reward collections, each with its own partners</span></div>
+          <div class="bb-stat"><b>3</b><span>Membership tiers, with benefits that change by tier</span></div>
+          <div class="bb-stat"><b>4</b><span>Channels: site, email, direct mail, and print</span></div>
+        </div>
+
+        <div class="bb-why">
+          <p class="bb-label">Why it&rsquo;s here</p>
+          <p>A loyalty program is a partnership program with a points balance. The work is making dozens of other companies&rsquo; offers read as one brand&rsquo;s invitation.</p>
+        </div>
+      </section>
+
+      <!-- 04 FOUR SEASONS -->
+      <section class="bb-case" id="fourseasons">
+        <p class="bb-num">04</p>
+        <h2 class="bb-h2">Four Seasons</h2>
+        <p class="bb-sub">30+ properties, dozens of languages</p>
+        <p class="bb-meta">Hotels and resorts &nbsp;&middot;&nbsp; With Huge, 2012 to 2014 &nbsp;&middot;&nbsp; Editorial voice and content framework<br><em>Gold, Website Design, International Design Awards</em></p>
+
+        <dl class="bb-facts">
+          <dt>Insight</dt>
+          <dd class="lead">Luxury hotel copy describes. Every property had a story only it could tell, and finding it took reporting.</dd>
+          <dt>The approach</dt>
+          <dd>I interviewed hotel managers, chefs, concierges, and groundskeepers, and wrote long-form stories property by property: the resident water buffalo in Chiang Mai, the pink dolphins off Hong Kong. Then I built the editorial framework that let Four Seasons keep finding and telling those stories after I left.</dd>
+          <dt>Languages</dt>
+          <dd>Everything was written to be translated. I worked directly with the translation agency, and the framework was built for a global team working in dozens of languages and markets.</dd>
+        </dl>
+
+        <div class="bb-media">
+          <div class="bb-grid-3">
+            <figure>
+              <img src="/images/fourseasons/resident-buffalo.png" loading="lazy" alt="A Four Seasons Chiang Mai story page headed Resident Buffalo, with a photo of a water buffalo in a field." onclick="bbImg(this.src)">
+              <figcaption>Chiang Mai: the resident buffalo who tends the rice paddy.</figcaption>
+            </figure>
+            <figure>
+              <img src="/images/fourseasons/pink-dolphins.jpeg" loading="lazy" alt="A Four Seasons Hong Kong story page headed Pink Dolphins." onclick="bbImg(this.src)">
+              <figcaption>Hong Kong: the city&rsquo;s pink dolphins.</figcaption>
+            </figure>
+            <figure>
+              <img src="/images/fourseasons/milan-ourmilan.jpeg" loading="lazy" alt="A Four Seasons Milan page headed Our Milan, with three story tiles including The Trouble with Truffles." onclick="bbImg(this.src)">
+              <figcaption>Milan: the city through the hotel&rsquo;s own stories.</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="bb-stats">
+          <div class="bb-stat"><b>30+</b><span>Properties with original, reported stories</span></div>
+          <div class="bb-stat"><b>36</b><span>Countries the editorial framework was built to cover</span></div>
+          <div class="bb-stat"><b>Gold</b><span>Website Design, International Design Awards</span></div>
+        </div>
+
+        <div class="bb-why">
+          <p class="bb-label">Why it&rsquo;s here</p>
+          <p>Partners and places have their own stories. The job is finding the specific, true detail, then making it hold up in every language.</p>
+        </div>
+      </section>
+
+      <!-- ALSO -->
+      <section class="bb-lane">
+        <p class="bb-label">Also relevant</p>
+        <div class="bb-lane-grid">
+          <div><h3>Many offers, one pattern</h3><p>At GoDaddy, through Critical Mass, I wrote the copy for their many top-level domains, each with its own audience, explained in a line or two and in one consistent pattern.</p></div>
+          <div><h3>Writing to the partner side</h3><p>For Sharebite, a corporate meal-ordering platform, the site spoke to three audiences at once: office managers, the companies paying, and the restaurants joining the network.</p></div>
+          <div><h3>Legal, early</h3><p>At Goldman Sachs I brought the compliance officer in at the draft stage, batching feedback before anything was built. I also wrote the Private Wealth Management voice guidelines.</p></div>
+          <div><h3>Inside someone else&rsquo;s world</h3><p>Audi&rsquo;s documentary, shot at the Newport Folk Festival, and Pantone Connect&rsquo;s launch with featured artists and a live event: a brand telling its story through other people&rsquo;s work.</p></div>
+          <div><h3>AI</h3><p>I evaluate model writing quality for a frontier AI lab and use models in my own writing, with the final call always mine. On Lincoln, I built the voice rules into a model as an instruction set.</p></div>
+          <div><h3>The host side</h3><p>I&rsquo;m a Superhost in the Catskills, so I read Airbnb&rsquo;s host messages as a user.</p></div>
+        </div>
+      </section>
+
+    </main>
+
+    <div class="bb-cta">
+      <a href="/ux">The full UX portfolio &rarr;</a>
+      <span>&middot;</span>
+      <a href="/work/fourseasons">Four Seasons, in depth &rarr;</a>
+      <span>&middot;</span>
+      <a href="/work/lincoln">Lincoln, in depth &rarr;</a>
+      <span>&middot;</span>
+      <a href="mailto:dougblack1@gmail.com">dougblack1@gmail.com</a>
+    </div>
+
+    <footer>
+      <div class="footer-left">
+        <span class="footer-name">Doug Black</span>
+      </div>
+      <div class="footer-right">
+        <a href="mailto:dougblack1@gmail.com">dougblack1@gmail.com</a>
+        <a href="https://linkedin.com/in/douglasblack/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="/doug-black-resume.pdf">Resume</a>
+      </div>
+    </footer>
+
+  </div>
+
+  <div id="bb-lb" role="dialog" aria-modal="true" aria-label="Viewer"></div>
+
+  <script src="/js/main.js"></script>
+  <script>
+    (function () {
+      var lb = document.getElementById('bb-lb');
+      function close() { lb.classList.remove('open'); lb.innerHTML = ''; document.body.style.overflow = ''; }
+      window.bbImg = function (src) {
+        lb.innerHTML = '<img alt="" src="' + src + '">';
+        lb.classList.add('open'); document.body.style.overflow = 'hidden';
+      };
+      lb.addEventListener('click', close);
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+    })();
+  </script>
+</body>
+</html>
