@@ -16,3 +16,6 @@
 /ux-product    /ux        301
 /ux-product/   /ux        301
 /ux.html       /ux        301
+# Unfinished placeholder page; send visitors home until it is built.
+/work/google        /    301!
+/work/google.html   /    301!
