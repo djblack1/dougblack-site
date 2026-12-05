@@ -137,7 +137,17 @@
       .ab-voices { grid-template-columns: 1fr; }
       .bb-grid-2.ab-anywell { grid-template-columns: 1fr; }
     }
-  </style>
+      .fs-stories { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(18px, 2.2vw, 32px); align-items: start; }
+    .fs-story { margin: 0; }
+    .fs-frame { aspect-ratio: 7 / 8; overflow: hidden; background: #fff; border: 1px solid var(--rule); border-radius: 3px; }
+    .bb-media .fs-frame img { width: 100%; height: 100%; object-fit: cover; object-position: top center; border-radius: 0; transition: transform .4s ease; }
+    .fs-frame:hover img { transform: scale(1.02); }
+    .fs-story figcaption { margin: 16px 0 0; }
+    .fs-city { display: block; font-family: 'DM Sans', system-ui, sans-serif; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-faint); }
+    .fs-title { display: block; font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(21px, 1.9vw, 25px); line-height: 1.2; color: var(--ink); margin-top: 6px; }
+    .fs-note { display: block; font-family: 'DM Sans', system-ui, sans-serif; font-size: 14px; line-height: 1.6; color: var(--ink-light); margin-top: 6px; }
+    @media (max-width: 820px) { .fs-stories { grid-template-columns: 1fr; gap: 40px; } }
+</style>
 <!-- Google tag (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-F7FDMVTG1S"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-F7FDMVTG1S');</script>
@@ -390,31 +400,34 @@
           <dt>Insight</dt>
           <dd class="lead">Luxury hotel copy describes. A place feels known when you&rsquo;re told the one true thing only it has.</dd>
           <dt>The approach</dt>
-          <dd>I interviewed hotel managers, chefs, concierges, and groundskeepers at more than 30 properties, and wrote the details no other hotel could claim: the resident water buffalo in Chiang Mai, the pink dolphins off Hong Kong. Then I built the editorial framework that let Four Seasons keep finding and telling those stories after I left.</dd>
+          <dd>I interviewed hotel managers, chefs, concierges, and groundskeepers at more than 30 properties, and wrote the details no other hotel could claim: the resident water buffalo in Chiang Mai, the opera sketches on a Milan lounge wall that most guests walk past, the hotel&rsquo;s place in the city&rsquo;s furniture fair. Then I built the editorial framework that let Four Seasons keep finding and telling those stories after I left.</dd>
           <dt>Languages</dt>
           <dd>Everything was written to be translated. I worked directly with the translation agency, and the framework was built for a global team working in dozens of languages and markets.</dd>
         </dl>
 
+        <p class="bb-line">&ldquo;Those who care to look a little closer will find that they&rsquo;re the work of Filippo Peroni&hellip;&rdquo;</p>
+        <p class="bb-line-note">From the Milan story about the sketches on a lounge wall</p>
+
         <div class="bb-media">
-          <div class="bb-grid-3">
-            <figure>
-              <img src="/images/fourseasons/resident-buffalo.png" loading="lazy" alt="A Four Seasons Chiang Mai story page headed Resident Buffalo, with a photo of a water buffalo in a field." onclick="bbImg(this.src)">
-              <figcaption>Chiang Mai: the resident buffalo who tends the rice paddy.</figcaption>
+          <div class="fs-stories">
+            <figure class="fs-story">
+              <div class="fs-frame"><img src="/images/fourseasons/resident-buffalo.png" loading="lazy" alt="A Four Seasons Chiang Mai story page headed Resident Buffalo, with a photo of a water buffalo in a field." onclick="bbImg(this.src)"></div>
+              <figcaption><span class="fs-city">Chiang Mai</span><span class="fs-title">Resident Buffalo</span><span class="fs-note">The resort&rsquo;s most visible team member is a water buffalo who tends the rice paddy.</span></figcaption>
             </figure>
-            <figure>
-              <img src="/images/fourseasons/pink-dolphins.jpeg" loading="lazy" alt="A Four Seasons Hong Kong story page headed Pink Dolphins." onclick="bbImg(this.src)">
-              <figcaption>Hong Kong: the city&rsquo;s pink dolphins.</figcaption>
+            <figure class="fs-story">
+              <div class="fs-frame"><img src="/images/fourseasons/milan-drink-sketch-story.jpg" loading="lazy" alt="The opening of a Four Seasons Milan story about framed sketches on the walls of the Il Foyer lounge, the work of La Scala set designer Filippo Peroni." onclick="bbImg(this.src)"></div>
+              <figcaption><span class="fs-city">Milan</span><span class="fs-title">A Drink. A Sketch. A Story.</span><span class="fs-note">The sketches on the lounge wall that most guests walk past, by La Scala&rsquo;s nineteenth-century set designer.</span></figcaption>
             </figure>
-            <figure>
-              <img src="/images/fourseasons/milan-ourmilan.jpeg" loading="lazy" alt="A Four Seasons Milan page headed Our Milan, with three story tiles including The Trouble with Truffles." onclick="bbImg(this.src)">
-              <figcaption>Milan: the city through the hotel&rsquo;s own stories.</figcaption>
+            <figure class="fs-story">
+              <div class="fs-frame"><img src="/images/fourseasons/milan-chairs-rock-stars.jpg" loading="lazy" alt="A Four Seasons Milan story page headed Where Chairs Become Rock Stars, about the Salone del Mobile furniture fair." onclick="bbImg(this.src)"></div>
+              <figcaption><span class="fs-city">Milan</span><span class="fs-title">Where Chairs Become Rock Stars</span><span class="fs-note">The city&rsquo;s biggest week, the furniture fair, told from the hotel down the street.</span></figcaption>
             </figure>
           </div>
         </div>
 
         <div class="bb-why">
           <p class="bb-label">Why it&rsquo;s here</p>
-          <p>A listing does the same job: make a place feel known before anyone arrives. True, specific details do it, in every language.</p>
+          <p>A listing does the same job: make a place feel known before anyone arrives. The furniture fair story is the event problem in miniature: a week-long moment, told from where you&rsquo;re staying.</p>
         </div>
       </section>
 
