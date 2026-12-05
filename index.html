@@ -363,8 +363,8 @@
   </div><!-- /#site -->
   <!-- AUDIENCE VERSIONS. ?v=ux, ?v=brand, or ?v=ai swaps the hero paragraph,
        the call to action, and the order of the work cards. No parameter, or
-       ?v=default, leaves the page as written. The choice is kept for the
-       visit in sessionStorage. Runs before js/main.js reveals the page, so
+       ?v=default, leaves the page as written. The choice applies only to
+       that link; typing doug.black shows the default. Runs before js/main.js reveals the page, so
        nothing flashes. Edit the copy in the AUDIENCES object below. -->
   <script>
   (function () {
@@ -390,15 +390,9 @@
 
     var key = null;
     try {
+      sessionStorage.removeItem('audience');
       var asked = new URLSearchParams(window.location.search).get('v');
-      if (asked) {
-        asked = asked.toLowerCase();
-        if (AUDIENCES[asked]) { key = asked; sessionStorage.setItem('audience', asked); }
-        else { sessionStorage.removeItem('audience'); }
-      } else {
-        var kept = sessionStorage.getItem('audience');
-        if (kept && AUDIENCES[kept]) key = kept;
-      }
+      if (asked && AUDIENCES[asked.toLowerCase()]) key = asked.toLowerCase();
     } catch (e) {
       var m = /[?&]v=([a-z]+)/i.exec(window.location.search);
       if (m && AUDIENCES[m[1].toLowerCase()]) key = m[1].toLowerCase();
