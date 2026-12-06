@@ -131,6 +131,8 @@
     .ab-line { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(21px, 2.1vw, 27px); line-height: 1.3; color: var(--ink); margin: 0 0 10px; }
     .ab-note { font-family: 'DM Sans', system-ui, sans-serif; font-size: 14px; line-height: 1.6; color: #6E6862; margin: 0; }
     .bb-grid-2.ab-anywell { grid-template-columns: 1fr 2fr; }
+    .bb-sublabel + .bb-stats { margin-top: 0; }
+    .bb-facts + .bb-sublabel { margin-top: clamp(40px, 5vw, 64px); }
     .ai-pair { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(20px, 3vw, 48px); }
     .ai-pair > div { border-top: 1px solid var(--ink); padding-top: 16px; }
     .ai-pair .ab-line { margin-bottom: 14px; }
@@ -192,49 +194,21 @@
         </ol>
       </header>
 
-      <!-- POV -->
-      <section class="bb-pov">
-        <p class="bb-label">The job, as I see it</p>
-        <div>
-          <p class="big">Partnership copy has more than one reader: the guest, the partner, and the brand. Often the partner&rsquo;s legal team, too. None of them is moved by a claim.</p>
-          <p class="body">The guest believes other guests. The partner recognizes itself in specifics. The brand earns trust by never needing to say the word. So I write proof: a member&rsquo;s own words beside the card, a calm sentence instead of the word calm, a reward described closely enough to want. The hardest lines sit at the handoffs, where someone leaves one company&rsquo;s product for another&rsquo;s, pays someone new, or starts playing by different rules. Those are the moments the writing has to make obvious.</p>
-        </div>
-      </section>
-
-      <!-- 01 LINCOLN -->
+            <!-- 01 LINCOLN -->
       <section class="bb-case" id="lincoln">
         <p class="bb-num">01</p>
         <h2 class="bb-h2">Lincoln</h2>
         <p class="bb-sub">Dozens of partners, one voice</p>
-        <p class="bb-meta">Lincoln.com and Lincoln Access Rewards &nbsp;&middot;&nbsp; Hudson Rouge (WPP) &nbsp;&middot;&nbsp; Creative Director, Copy, 2021 to 2026</p>
+        <p class="bb-meta">Lincoln.com and Lincoln Access Rewards &nbsp;&middot;&nbsp; Hudson Rouge (WPP) &nbsp;&middot;&nbsp; Creative Director, Copy</p>
 
         <dl class="bb-facts">
+          <dt>Business goal</dt>
+          <dd>Lift Lincoln.com against louder competitors, and keep owners engaged between purchases.</dd>
           <dt>Insight</dt>
           <dd class="lead">You can&rsquo;t tell someone a car is calm. You make the writing calm and let them feel it.</dd>
-          <dt>Lincoln.com</dt>
-          <dd>Every competitor was getting louder: more features, more adjectives, more noise. I led the voice for the Lincoln.com rebuild around presence instead of specs. Fewer adjectives, more silence, and sentences that sound the way the vehicles feel. Moving the spec tables deeper into the site was a business argument, made against comparison shoppers, SEO, and strategy. We won it.</dd>
-          <dt>The partners</dt>
-          <dd>Lincoln Access Rewards has nine collections, from Culinary and Travel to Wellness, Pets, and Black Label Exclusive, built from dozens of partner brands: Tao Group Hospitality, Stein Eriksen Lodge, Casa Cipriani, SiriusXM, Atlas Obscura, Oura, Away, and many more. Each partner has its own voice. The collection needed one, and it had to be the same voice as the site.</dd>
-          <dt>The specifics</dt>
-          <dd>Owners didn&rsquo;t know how close their points already put them to something lavish. So every reward is described in particulars, concretely enough to want, rather than as a benefit.</dd>
-          <dt>The handoffs</dt>
-          <dd>Many rewards are arranged by a concierge. The copy tells members exactly what happens after they redeem: an email, a few questions about their tastes, then a set of options.</dd>
-          <dt>My role</dt>
-          <dd>I owned the New York side of the voice system across .com, four vehicle launches, CRM, and campaigns. For Access Rewards I wrote the site, the emails, the direct mail, and a printed collection book for dealerships, including every reward description and the explanations of how points, tiers, and redemption work. I also named and led Redeem Your Dream, a sweepstakes that asked members what they would do with up to 800,000 points.</dd>
+          <dt>Process</dt>
+          <dd>I led the Lincoln voice across Lincoln.com, four vehicle launches, CRM, and Lincoln Access Rewards, the owner loyalty program. I argued the spec tables a step deeper into the site, and wrote every partner reward in particulars, concretely enough to want, across nine collections and dozens of brands.</dd>
         </dl>
-
-        <div class="bb-media">
-          <div class="bb-grid-2">
-            <figure>
-              <img src="/images/lincoln/hybrid_vehicles.png" loading="lazy" alt="A Lincoln.com hybrid page headed The road goes further now., over a Lincoln SUV at night." onclick="bbImg(this.src)">
-              <figcaption>Lincoln.com. Five words, and the performance claim is left to the photograph.</figcaption>
-            </figure>
-            <figure>
-              <img src="/images/lincoln/lincoln-rejuvenate-tablet.webp" loading="lazy" alt="The Lincoln Rejuvenate experience on a tablet: Introducing Lincoln Rejuvenate, Engineered for the exhale, above a forest scene playing across the Navigator's dashboard screen." onclick="bbImg(this.src)">
-              <figcaption>Lincoln Rejuvenate. A wellness feature introduced as a feeling, not a spec: &ldquo;Engineered for the exhale.&rdquo;</figcaption>
-            </figure>
-          </div>
-        </div>
 
         <p class="bb-line">&ldquo;When you select this reward, you&rsquo;ll receive an email from our concierge who&rsquo;ll ask a few questions to get a sense of your tastes and interests.&rdquo;</p>
         <p class="bb-line-note">The handoff, in the reward copy</p>
@@ -242,29 +216,30 @@
         <div class="bb-media">
           <figure>
             <img src="/images/lincoln/lar-partner-benefits.webp" loading="lazy" alt="The Lincoln Access Rewards page on Lincoln.com, headed Complements to Membership, with four partner benefit cards: Calm Membership, Fuel Rewards with Shell, SiriusXM, and TFL Live Event Tickets, each with a one-line description and a single action." onclick="bbImg(this.src)">
-            <figcaption>Lincoln Access Rewards on Lincoln.com. Four partners, one pattern: what the member gets, in a line, then one action.</figcaption>
+            <figcaption>Four partners, one pattern: what the member gets, in a line, then one action.</figcaption>
           </figure>
           <div class="bb-grid-2">
             <figure>
-              <img src="/images/lar-book-stein-eriksen.jpg" loading="lazy" alt="A collection book spread: Stein Eriksen Lincoln Luxury Escape, beside a photo of the lodge and its pool in Deer Valley." onclick="bbImg(this.src)">
-              <figcaption>From the printed collection book for dealerships: a partner resort, with a Navigator test drive written into the stay.</figcaption>
+              <img src="/images/lincoln/hybrid_vehicles.png" loading="lazy" alt="A Lincoln.com hybrid page headed The road goes further now., over a Lincoln SUV at night." onclick="bbImg(this.src)">
+              <figcaption>Lincoln.com. Five words, and the performance claim is left to the photograph.</figcaption>
             </figure>
             <figure>
-              <img src="/images/lar-book-casa-cipriani.jpg" loading="lazy" alt="A collection book spread: Casa Cipriani New York Experience, beside a view of the Brooklyn Bridge from a hotel lounge." onclick="bbImg(this.src)">
-              <figcaption>A partner hotel, described through its building and its view.</figcaption>
+              <img src="/images/lar-book-stein-eriksen.jpg" loading="lazy" alt="A collection book spread: Stein Eriksen Lincoln Luxury Escape, beside a photo of the lodge and its pool in Deer Valley." onclick="bbImg(this.src)">
+              <figcaption>A partner resort in the printed collection book, with a Navigator test drive written into the stay.</figcaption>
             </figure>
           </div>
         </div>
 
+        <p class="bb-sublabel">Results</p>
         <div class="bb-stats">
-          <div class="bb-stat"><b>16 &rarr; 6</b><span>Lincoln.com in the J.D. Power Manufacturer Website Evaluation Study, 2024 to 2025</span></div>
-          <div class="bb-stat"><b>9</b><span>Reward collections, each with its own partners</span></div>
-          <div class="bb-stat"><b>5 years</b><span>One voice, across two offices and every agency partner</span></div>
+          <div class="bb-stat"><b>16 &rarr; 6</b><span>Lincoln.com in J.D. Power&rsquo;s Manufacturer Website Evaluation Study</span></div>
+          <div class="bb-stat"><b>9</b><span>Reward collections, dozens of partners, one voice</span></div>
+          <div class="bb-stat"><b>5 years</b><span>Leading the voice across two offices and every agency partner</span></div>
         </div>
 
         <div class="bb-why">
-          <p class="bb-label">Why it&rsquo;s here</p>
-          <p>A partner program is dozens of other companies&rsquo; offers made to read as one brand&rsquo;s invitation. The restraint is what makes them believable.</p>
+          <p class="bb-label">The lesson</p>
+          <p>Restraint is what makes a partner offer believable. A partner program is other companies&rsquo; offers made to read as one brand&rsquo;s invitation.</p>
         </div>
       </section>
 
@@ -273,50 +248,40 @@
         <p class="bb-num">02</p>
         <h2 class="bb-h2">Anywell</h2>
         <p class="bb-sub">Three audiences, one app</p>
-        <p class="bb-meta">Workspace booking, app and web &nbsp;&middot;&nbsp; 2021 to 2022 &nbsp;&middot;&nbsp; Sole writer</p>
+        <p class="bb-meta">Workspace booking, app and web &nbsp;&middot;&nbsp; Sole writer</p>
 
         <dl class="bb-facts">
+          <dt>Business goal</dt>
+          <dd>Get employers to adopt it, members to use it, and hosts to open their doors.</dd>
           <dt>Insight</dt>
           <dd class="lead">One person booked the seat, another provided it, and a third paid for it.</dd>
-          <dt>The setup</dt>
-          <dd>Anywell let companies pay for remote employees to work from caf&eacute;s, hotels, and galleries near home. Members wanted a good place to work tomorrow morning. Employers wanted budgets, limits, and a usage report. Hosts wanted reliable revenue without giving up control of the room.</dd>
-          <dt>The hosts</dt>
-          <dd>The hosts were partners we had to recruit: caf&eacute;s, hotels, and galleries asked to open their space to other companies&rsquo; employees. For them the writing was a business pitch: what they would earn, what they needed to have, how we would get them set up, and the promise that the room stayed theirs.</dd>
-          <dt>The approach</dt>
-          <dd>Keep the three conversations apart. A member should never feel like an expense line, and a finance lead should never have to read about ambience. I proposed the naming and the search categories, and we argued them out with the founders.</dd>
-          <dt>My role</dt>
-          <dd>Every word in the member app, the website, the employer and host pages, and the App Store listing.</dd>
-          <dt>Result</dt>
-          <dd>By its $10M Series A in March 2022, Anywell had 200+ hospitality partners and enterprise customers including Wix, Next Insurance, and ironSource. The app held a 5.0 rating on the App Store.</dd>
+          <dt>Process</dt>
+          <dd>I wrote every word of the app, the website, the employer and host pages, and the App Store listing, and kept the three conversations apart. The hosts were partners we had to recruit, so their pages were a business pitch: what they&rsquo;d earn, what they needed to have, and the promise that the room stayed theirs.</dd>
         </dl>
 
-        <p class="bb-sublabel">One product, three vocabularies</p>
         <div class="ab-voices">
           <div><p class="ab-who">Members</p><p class="ab-line">&ldquo;All paid for by your employer.&rdquo;</p><p class="ab-note">Money comes up once, as someone else&rsquo;s.</p></div>
-          <div><p class="ab-who">Employers</p><p class="ab-line">&ldquo;Control access and set limits.&rdquo;</p><p class="ab-note">Control first. The perks come later on the page.</p></div>
+          <div><p class="ab-who">Employers</p><p class="ab-line">&ldquo;Control access and set limits.&rdquo;</p><p class="ab-note">Control first. The perks come later.</p></div>
           <div><p class="ab-who">Hosts</p><p class="ab-line">&ldquo;Welcome anywell members on your terms.&rdquo;</p><p class="ab-note">Their space, their hours, their call.</p></div>
         </div>
 
         <div class="bb-media">
           <figure>
             <img src="/images/anywell-app-store.jpg" loading="lazy" alt="Four App Store screens for anywell: Explore inspiring workspaces nearby, a cafe interior, Book a local workspace that suits your needs over a map, and Walk in, get to work. Walk out, hassle-free." onclick="bbImg(this.src)">
-            <figcaption>The App Store listing, in the order a member moves. The last line covers payment without mentioning money, because the employer pays.</figcaption>
+            <figcaption>The last line covers payment without mentioning money, because the employer pays.</figcaption>
           </figure>
-          <div class="bb-grid-2 ab-anywell">
-            <figure>
-              <img src="/images/anywell-home.jpg" loading="lazy" alt="The anywell app home screen: Find the perfect workspace, with filters for Quiet and good wifi and Solo work." onclick="bbImg(this.src)">
-              <figcaption>Search by what you came to do, not by the features of the room.</figcaption>
-            </figure>
-            <figure>
-              <img src="/images/anywell-workspace.jpg" loading="lazy" alt="An anywell workspace page for Apostrophe Cafe in Tel Aviv, for a group of four tomorrow, with a Select a seating area row." onclick="bbImg(this.src)">
-              <figcaption>A host&rsquo;s space, presented on the member&rsquo;s terms: who it suits and when, then where you&rsquo;ll sit.</figcaption>
-            </figure>
-          </div>
+        </div>
+
+        <p class="bb-sublabel">Results</p>
+        <div class="bb-stats">
+          <div class="bb-stat"><b>200+</b><span>Hospitality partners, with enterprise customers including Wix, Next Insurance, and ironSource</span></div>
+          <div class="bb-stat"><b>$10M</b><span>Series A, led by Pitango and Viola Ventures</span></div>
+          <div class="bb-stat"><b>5.0</b><span>App Store rating</span></div>
         </div>
 
         <div class="bb-why">
-          <p class="bb-label">Why it&rsquo;s here</p>
-          <p>Every partnership adds a party to the conversation. Anywell had three, and the hosts were businesses we had to win over before anyone could book a seat. Each needed its own vocabulary without the product splitting in pieces.</p>
+          <p class="bb-label">The lesson</p>
+          <p>When the payer, the provider, and the person using it differ, decide whose words each screen uses before you write it. Every partnership adds a party to the conversation.</p>
         </div>
       </section>
 
@@ -325,44 +290,43 @@
         <p class="bb-num">03</p>
         <h2 class="bb-h2">American Express</h2>
         <p class="bb-sub">Let cardmembers prove it</p>
-        <p class="bb-meta">Cardmember acquisition, mobile &nbsp;&middot;&nbsp; With Huge &nbsp;&middot;&nbsp; Senior copywriter, sole writer<br><em>Silver, Best Mobile Marketing Campaign, NYC Design Awards</em></p>
+        <p class="bb-meta">Cardmember acquisition, mobile &nbsp;&middot;&nbsp; With Huge &nbsp;&middot;&nbsp; Sole writer</p>
 
         <dl class="bb-facts">
+          <dt>Business goal</dt>
+          <dd>Win new cardmembers on a phone, where people compare twenty cards and have heard every promise.</dd>
           <dt>Insight</dt>
-          <dd class="lead">Someone choosing between twenty cards has heard every brand promise. They believe other members.</dd>
-          <dt>The idea</dt>
-          <dd>Member Because. Instead of telling people why a card was right for them, we let real cardmembers say it, by name, in their own words, right where people choose a card.</dd>
-          <dt>The approach</dt>
-          <dd>I interviewed cardmembers and built the personas from the transcripts rather than from a segmentation deck. Their quotes and ratings ran inside the shopping flow, not on a testimonials page nobody visits.</dd>
-          <dt>The system</dt>
-          <dd>Twenty products needed one way to name, order, and compare them on a phone. I tested the language in the flow with Huge&rsquo;s UX and visual designers. On a phone, the campaign line and the interface label were often the same words.</dd>
-          <dt>Result</dt>
-          <dd>Forrester ranked American Express first among major card issuers for its online credit-card sales experience.</dd>
+          <dd class="lead">People choosing a card don&rsquo;t believe the brand. They believe other members.</dd>
+          <dt>Process</dt>
+          <dd>I interviewed cardmembers, built the personas from the transcripts, and ran members&rsquo; own words and ratings inside the shopping flow, beside the card each one carries. Twenty cards got one way to name, order, and compare them on a phone.</dd>
         </dl>
 
         <p class="bb-line">&ldquo;Real Cardmembers. Real Reviews.&rdquo;</p>
         <p class="bb-line-note">The campaign line</p>
 
         <div class="bb-media">
-          <figure>
-            <img src="/images/amex-cardmembers.jpg" loading="lazy" alt="A page headed Real Cardmembers. Real Reviews., showing cardmember portraits beside the card each one holds." onclick="bbImg(this.src)">
-            <figcaption>Eight of the cardmembers whose interviews became the campaign.</figcaption>
-          </figure>
           <div class="bb-grid-2">
             <figure>
               <img src="/images/amex-reviews.jpg" loading="lazy" alt="A card benefits panel carrying a cardmember quote about hotel upgrades and international travel agents." onclick="bbImg(this.src)">
-              <figcaption>The member, the quote, and the rating, on the same screen as the card.</figcaption>
+              <figcaption>The member&rsquo;s words and rating, on the same screen as the card.</figcaption>
             </figure>
             <figure>
               <img src="/images/amex-cards.jpg" loading="lazy" alt="The American Express personal cards browser: a filterable grid with ratings, compare, and apply actions." onclick="bbImg(this.src)">
-              <figcaption>The card browser. Twenty products, one way to compare them, with members&rsquo; ratings built in.</figcaption>
+              <figcaption>The card browser. Twenty products, one way to compare them.</figcaption>
             </figure>
           </div>
         </div>
 
+        <p class="bb-sublabel">Results</p>
+        <div class="bb-stats">
+          <div class="bb-stat"><b>#1</b><span>Forrester&rsquo;s ranking for online credit-card sales experience, among major issuers</span></div>
+          <div class="bb-stat"><b>20</b><span>Cards, one system for naming and comparing them</span></div>
+          <div class="bb-stat"><b>Silver</b><span>Best Mobile Marketing Campaign, NYC Design Awards</span></div>
+        </div>
+
         <div class="bb-why">
-          <p class="bb-label">Why it&rsquo;s here</p>
-          <p>Airbnb runs on the same idea: guests trust other guests more than any description. And Amex Card Members now book Airbnb through Amex Travel.</p>
+          <p class="bb-label">The lesson</p>
+          <p>Put the proof where the decision happens. Airbnb runs on the same idea, and Amex Card Members now book Airbnb through Amex Travel.</p>
         </div>
       </section>
 
@@ -371,15 +335,15 @@
         <p class="bb-num">04</p>
         <h2 class="bb-h2">Verizon</h2>
         <p class="bb-sub">One offer slot, any plan</p>
-        <p class="bb-meta">VerizonWireless.com and the MyVerizon app &nbsp;&middot;&nbsp; With AKQA &nbsp;&middot;&nbsp; Voice, tone, and language system<br><em>Webby Award Honoree, Mobile Sites and Apps, Services and Utilities</em></p>
+        <p class="bb-meta">VerizonWireless.com and the MyVerizon app &nbsp;&middot;&nbsp; With AKQA &nbsp;&middot;&nbsp; Voice, tone, and language system</p>
 
         <dl class="bb-facts">
+          <dt>Business goal</dt>
+          <dd>Get 113 million subscribers to manage their own accounts in the app, across every plan and add-on.</dd>
           <dt>Insight</dt>
-          <dd class="lead">Nobody opens a carrier app for pleasure. They open it to do one thing, so anything else on the screen has to earn its place.</dd>
-          <dt>The idea</dt>
-          <dd>Write the rule, not the line. Headlines were specified as patterns, so one slot could fill itself against whatever plan each customer already had.</dd>
-          <dt>The system</dt>
-          <dd>One vocabulary replaced years of conflicting conventions written by different teams, across navigation, product pages, onboarding, support, account management, and transactional messages. Add-ons got a single naming construction: what it does for you, then its name.</dd>
+          <dd class="lead">Nobody opens a carrier app for pleasure. Anything on the screen beyond the task has to earn its place.</dd>
+          <dt>Process</dt>
+          <dd>I replaced years of conflicting conventions with one vocabulary across the site and the app. Headlines were written as patterns that filled in against each customer&rsquo;s plan, and add-ons got one naming construction.</dd>
         </dl>
 
         <div class="bb-lines">
@@ -392,19 +356,20 @@
         <div class="bb-media">
           <figure>
             <img src="/images/verizon-spec-clean.webp" loading="lazy" alt="A MyVerizon copy spec for exploring multi-line plan sizes: plan cards headed Switch to a 4 GB data limit to save $60/mo., Switch to an 8 GB data limit to save $40/mo., and Say goodbye to data limits with unlimited data, beside annotations for the dynamic headline, the plan carousel, and the Continue action." onclick="bbImg(this.src)">
-            <figcaption>A copy spec, not a screenshot. One headline slot on every plan card, filled by rule with the difference from what the customer already pays.</figcaption>
+            <figcaption>One headline slot on every plan card, filled by rule with the difference from what the customer already pays.</figcaption>
           </figure>
         </div>
 
+        <p class="bb-sublabel">Results</p>
         <div class="bb-stats">
-          <div class="bb-stat"><b>113M</b><span>Subscribers managing their own accounts</span></div>
           <div class="bb-stat"><b>68% &rarr; 85%</b><span>In-app bill payment, within seven months of launch</span></div>
           <div class="bb-stat"><b>+27%</b><span>Autopay enrollment</span></div>
+          <div class="bb-stat"><b>Webby</b><span>Honoree, Mobile Sites and Apps, Services and Utilities</span></div>
         </div>
 
         <div class="bb-why">
-          <p class="bb-label">Why it&rsquo;s here</p>
-          <p>A partner offer sits in a slot that thousands of different trips pass through. It has to read correctly for whoever is looking, whatever they already have, and every new partner has to fit the same pattern.</p>
+          <p class="bb-label">The lesson</p>
+          <p>Write the rule, not the line. A partner slot sees thousands of different trips, and every new partner has to fit the same pattern.</p>
         </div>
       </section>
 
@@ -413,46 +378,44 @@
         <p class="bb-num">05</p>
         <h2 class="bb-h2">Four Seasons</h2>
         <p class="bb-sub">Reported, not described</p>
-        <p class="bb-meta">Hotels and resorts &nbsp;&middot;&nbsp; With Huge &nbsp;&middot;&nbsp; Editorial voice and content framework<br><em>Gold, Website Design, International Design Awards</em></p>
+        <p class="bb-meta">Hotels and resorts &nbsp;&middot;&nbsp; With Huge &nbsp;&middot;&nbsp; Editorial voice and content framework</p>
 
         <dl class="bb-facts">
+          <dt>Business goal</dt>
+          <dd>Stand out from every other luxury hotel brand, across 30+ properties and dozens of languages.</dd>
           <dt>Insight</dt>
           <dd class="lead">Hotel copy describes the room. Luxury copy tells the story only that property has.</dd>
-          <dt>The approach</dt>
-          <dd>I interviewed hotel managers, chefs, concierges, and groundskeepers at more than 30 properties, and wrote the details no other hotel could claim: the resident water buffalo in Chiang Mai, the opera sketches on a Milan lounge wall that most guests walk past, the hotel&rsquo;s place in the city&rsquo;s furniture fair. Then I built the editorial framework that let Four Seasons keep finding and telling those stories after I left.</dd>
-          <dt>Languages</dt>
-          <dd>Everything was written to be translated. I worked directly with the translation agency, and the framework was built for a global team working in dozens of languages and markets.</dd>
+          <dt>Process</dt>
+          <dd>I interviewed managers, chefs, concierges, and groundskeepers, wrote the details no other hotel could claim, and built the editorial framework that kept the stories coming after I left. Everything was written for translation, working directly with the translation agency.</dd>
         </dl>
-
-        <p class="bb-line">&ldquo;Those who care to look a little closer will find that they&rsquo;re the work of Filippo Peroni&hellip;&rdquo;</p>
-        <p class="bb-line-note">From the Milan story about the sketches on a lounge wall</p>
 
         <div class="bb-media">
           <div class="fs-stories">
             <figure class="fs-story">
               <div class="fs-frame"><img src="/images/fourseasons/resident-buffalo.png" loading="lazy" alt="A Four Seasons Chiang Mai story page headed Resident Buffalo, with a photo of a water buffalo in a field." onclick="bbImg(this.src)"></div>
-              <figcaption><span class="fs-city">Chiang Mai</span><span class="fs-title">Resident Buffalo</span><span class="fs-note">The resort&rsquo;s most visible team member is a water buffalo who tends the rice paddy.</span></figcaption>
+              <figcaption><span class="fs-city">Chiang Mai</span><span class="fs-title">Resident Buffalo</span><span class="fs-note">The resort&rsquo;s most visible team member tends the rice paddy.</span></figcaption>
             </figure>
             <figure class="fs-story">
               <div class="fs-frame"><img src="/images/fourseasons/milan-drink-sketch-story.jpg" loading="lazy" alt="The opening of a Four Seasons Milan story about framed sketches on the walls of the Il Foyer lounge, the work of La Scala set designer Filippo Peroni." onclick="bbImg(this.src)"></div>
-              <figcaption><span class="fs-city">Milan</span><span class="fs-title">A Drink. A Sketch. A Story.</span><span class="fs-note">The sketches on the lounge wall that most guests walk past, by La Scala&rsquo;s nineteenth-century set designer.</span></figcaption>
+              <figcaption><span class="fs-city">Milan</span><span class="fs-title">A Drink. A Sketch. A Story.</span><span class="fs-note">The sketches on the lounge wall that most guests walk past.</span></figcaption>
             </figure>
             <figure class="fs-story">
               <div class="fs-frame"><img src="/images/fourseasons/milan-chairs-rock-stars.jpg" loading="lazy" alt="A Four Seasons Milan story page headed Where Chairs Become Rock Stars, about the Salone del Mobile furniture fair." onclick="bbImg(this.src)"></div>
-              <figcaption><span class="fs-city">Milan</span><span class="fs-title">Where Chairs Become Rock Stars</span><span class="fs-note">The city&rsquo;s biggest week, the furniture fair, told from the hotel down the street.</span></figcaption>
+              <figcaption><span class="fs-city">Milan</span><span class="fs-title">Where Chairs Become Rock Stars</span><span class="fs-note">The city&rsquo;s biggest week, told from the hotel down the street.</span></figcaption>
             </figure>
           </div>
         </div>
 
+        <p class="bb-sublabel">Results</p>
         <div class="bb-stats">
           <div class="bb-stat"><b>+40%</b><span>Time on site after the redesign, from five minutes to seven</span></div>
           <div class="bb-stat"><b>#1</b><span>Digital IQ Index, among 52 hotel brands</span></div>
-          <div class="bb-stat"><b>30+</b><span>Properties reported, story by story</span></div>
+          <div class="bb-stat"><b>Gold</b><span>Website Design, International Design Awards</span></div>
         </div>
 
         <div class="bb-why">
-          <p class="bb-label">Why it&rsquo;s here</p>
-          <p>A listing does the same job: make a place feel known before anyone arrives. The furniture fair story is the event problem in miniature: a week-long moment, told from where you&rsquo;re staying.</p>
+          <p class="bb-label">The lesson</p>
+          <p>A listing does the same job: make a place feel known before anyone arrives.</p>
         </div>
       </section>
 
@@ -464,46 +427,42 @@
         <p class="bb-meta">Model evaluation for a frontier AI lab &nbsp;&middot;&nbsp; Voice instruction sets for Lincoln and AREA15</p>
 
         <dl class="bb-facts">
+          <dt>Business goal</dt>
+          <dd>Keep one voice when people who aren&rsquo;t writers, and models, do much of the drafting.</dd>
           <dt>Insight</dt>
           <dd class="lead">A style guide for people leans on judgment. A model has none to borrow, so every judgment has to become a rule, an example, or a test.</dd>
-          <dt>Evaluation</dt>
-          <dd>I evaluate model writing quality for a frontier AI lab and use models in my own writing deliberately. Most of the job is catching fluent lines that say nothing, then saying exactly why they fail, precisely enough that the fix can be built.</dd>
-          <dt>Lincoln</dt>
-          <dd>I turned the Lincoln voice into an instruction set for a working model: the voice, the vocabulary, the patterns, the things the brand never says, and a strict, steadily growing list of guardrails. Product owners who weren&rsquo;t writers could describe a scenario and get back a draft on brand. Nothing reached the client without a writer reading it first.</dd>
-          <dt>AREA15</dt>
-          <dd>No voice guide existed, so I wrote the rules and the instruction set at the same time, during a ten-week launch sprint. The model holds the voice rules and every approved line of site copy, so a new attraction can enter its own specifics and get back a draft in the AREA15 voice, which a person still reviews.</dd>
+          <dt>Process</dt>
+          <dd>I evaluate model writing quality for a frontier AI lab and use models in my own writing deliberately. On Lincoln and AREA15, I built the voice into a working model as an instruction set, with a growing list of guardrails. Nothing reached the client without a writer reading it first.</dd>
         </dl>
 
-        <p class="bb-sublabel">One rule, written twice</p>
-        <div class="ai-pair">
+        <div class="ai-pair" style="margin-top:clamp(40px,5vw,64px)">
           <div>
             <p class="ab-who">Written for a person</p>
             <p class="ab-line">Confident, not arrogant.</p>
             <p class="ab-note">We are self-assured without boasting. State what we know. Do not oversell.</p>
-            <p class="ab-note" style="margin-top:14px">Two writers read this and write two different lines. Both can defend theirs.</p>
           </div>
           <div>
             <p class="ab-who">Written for a model</p>
             <dl class="ai-rule">
               <dt>Rule</dt><dd>State capability as fact. No superlatives, no comparison against a competitor.</dd>
-              <dt>Boundary</dt><dd>Never &ldquo;best,&rdquo; &ldquo;leading,&rdquo; or &ldquo;unmatched.&rdquo; Never a comparison against a rival, named or implied.</dd>
               <dt>Pass</dt><dd class="pass">&ldquo;Runs at 42 decibels.&rdquo;</dd>
               <dt>Fail</dt><dd class="pass">&ldquo;The quietest in its class.&rdquo;</dd>
-              <dt>Why</dt><dd>The near miss makes a comparison the reader can&rsquo;t check, which is the boast the rule exists to prevent.</dd>
+              <dt>Why</dt><dd>The near miss makes a comparison the reader can&rsquo;t check.</dd>
             </dl>
           </div>
         </div>
         <p class="ai-pair-note">Same rule. Now it can be followed, tested, and graded.</p>
 
-        <p class="bb-sublabel">From a reaction to a rule</p>
-        <div class="ai-pair">
-          <div><p class="ab-who">A reaction</p><p class="ab-line">&ldquo;Too clinical.&rdquo;</p></div>
-          <div><p class="ab-who">A rule an engineer can build against</p><p class="ab-line">&ldquo;Shifts to third person in the second sentence. Register holds at second person throughout. Rule: never change person inside one response.&rdquo;</p></div>
+        <p class="bb-sublabel">Results</p>
+        <div class="bb-stats">
+          <div class="bb-stat"><b>30</b><span>Pages in ten weeks at AREA15, with the voice and the instruction set written together</span></div>
+          <div class="bb-stat"><b>40+</b><span>Attractions rewritten, with new ones drafted in the same voice</span></div>
+          <div class="bb-stat"><b>2</b><span>Brand voices rebuilt as model instruction sets</span></div>
         </div>
 
         <div class="bb-why">
-          <p class="bb-label">Why it&rsquo;s here</p>
-          <p>Partnership copy and generated copy share a problem: dozens of surfaces, one voice, and more output than any one writer can read. Both hold up only when the standard is precise enough to follow, and to grade, without me in the room.</p>
+          <p class="bb-label">The lesson</p>
+          <p>Partnership copy and generated copy share a problem: many surfaces, one voice. Both hold up only when the standard is precise enough to follow, and to grade, without me in the room.</p>
         </div>
       </section>
 
