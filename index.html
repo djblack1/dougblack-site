@@ -8,8 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-<link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="icon" type="image/svg+xml" href="favicon.svg">  <style>
+  <link rel="stylesheet" href="/css/style.css">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/svg+xml" href="/favicon.svg">  <style>
     /* Homepage rebuild — left-aligned hero, card proof/links, client line */
     /* LEFT-ALIGNED HERO.
        .hero-statement-inner must be geometrically identical to .work-section
@@ -184,6 +184,19 @@
       .hero-statement-inner { grid-template-columns: 1fr; gap: 40px; }
       .hero-availability { padding-top: 0; }
     }
+    /* Lens chips and client links */
+    .lens-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 0 0 20px; }
+    .lens-label { font-family: var(--font-body); font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-faint); margin-right: 6px; }
+    .lens-chip { font-family: var(--font-body); font-size: 15px; line-height: 1; color: var(--ink-light); background: transparent; border: 1px solid var(--rule); border-radius: 999px; padding: 10px 18px; cursor: pointer; transition: border-color .15s, color .15s, background .15s; }
+    .lens-chip:hover { border-color: var(--amber); color: var(--ink); }
+    .lens-chip:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+    .lens-chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--cream); }
+    .lens-note { font-family: var(--font-body); font-size: 16px; line-height: 1.5; color: var(--ink-light); margin: 0 0 56px; min-height: 24px; }
+    .lens-note a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+    .lens-note a:hover { color: var(--amber); }
+    .client-banner { font-family: var(--font-body); font-size: 16px; color: var(--ink); margin: 0 0 20px; padding-left: 14px; border-left: 2px solid var(--amber); }
+    .work-card[hidden] { display: none !important; }
+    .work-card.is-last { margin-bottom: 0; }
   </style>
 <!-- Google tag (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-F7FDMVTG1S"></script>
@@ -242,7 +255,9 @@
 
     <!-- MAIN CONTENT: WORK GRID + SIDEBAR -->
     <div class="work-section" id="work">
-      <a class="work-card" href="/work/lincoln">
+      <div class="lens-bar" id="lens-bar" role="group" aria-label="Filter the work"></div>
+      <p class="lens-note" id="lens-note" aria-live="polite"></p>
+      <a class="work-card" href="/work/lincoln" data-key="lincoln" data-lens="campaign voice product film">
         <div class="work-card__media">
           <img src="/images/lincoln/lincoln-sketch.jpeg" alt="Lincoln Motor Company">
         </div>
@@ -253,7 +268,7 @@
         </div>
       </a>
 
-      <a class="work-card" href="/work/area15">
+      <a class="work-card" href="/work/area15" data-key="area15" data-lens="voice">
         <div class="work-card__media">
           <img src="/images/area15-thumb.jpg" alt="AREA15">
         </div>
@@ -264,7 +279,7 @@
         </div>
       </a>
 
-      <a class="work-card" href="/work/soundcloud">
+      <a class="work-card" href="/work/soundcloud" data-key="soundcloud" data-lens="campaign voice product">
         <div class="work-card__media">
           <img src="/images/soundcloud-headphones.png" alt="SoundCloud Go">
         </div>
@@ -275,7 +290,7 @@
         </div>
       </a>
 
-      <a class="work-card" href="/work/goldman-sachs">
+      <a class="work-card" href="/work/goldman-sachs" data-key="goldman-sachs" data-lens="voice product">
         <div class="work-card__media">
           <img src="/images/goldman-thumb-2026.jpg" alt="The Goldman Sachs wordmark on a glass office facade against a bright sky." width="1200" height="675" loading="lazy" decoding="async">
         </div>
@@ -286,7 +301,7 @@
         </div>
       </a>
 
-      <a class="work-card" href="/work/airco">
+      <a class="work-card" href="/work/airco" data-key="airco" data-lens="campaign voice">
         <div class="work-card__media">
           <img src="/images/airco/airco-vodka.webp" alt="Air Co.">
         </div>
@@ -297,7 +312,7 @@
         </div>
       </a>
 
-      <a class="work-card" href="/work/pantone-connect">
+      <a class="work-card" href="/work/pantone-connect" data-key="pantone-connect" data-lens="campaign film">
         <div class="work-card__media">
           <img src="/images/pantone/pantone-card.webp" alt="A Pantone color-matching card, a grid of color chips with the Pantone wordmark beneath." width="1600" height="1000" loading="lazy" decoding="async">
         </div>
@@ -308,7 +323,7 @@
         </div>
       </a>
 
-      <a class="work-card" href="/work/pepsi">
+      <a class="work-card" href="/work/pepsi" data-key="pepsi" data-lens="campaign">
         <div class="work-card__media">
           <img src="/images/pepsi/pepsi-refresh-card.webp" alt="Pepsi Refresh Project">
         </div>
@@ -319,7 +334,7 @@
         </div>
       </a>
 
-      <a class="work-card" href="/work/american-express">
+      <a class="work-card" href="/work/american-express" data-key="american-express" data-lens="campaign product">
         <div class="work-card__media">
           <img src="/images/amex-card.webp" alt="An American Express sign mounted on a wall of green foliage." width="1920" height="1200" loading="lazy" decoding="async">
         </div>
@@ -330,7 +345,7 @@
         </div>
       </a>
 
-      <a class="work-card" href="/work/fourseasons">
+      <a class="work-card" href="/work/fourseasons" data-key="fourseasons" data-lens="campaign product voice">
         <div class="work-card__media">
           <img src="/images/fourseasons/fourseasons-thumb.jpg" alt="Four Seasons">
         </div>
@@ -338,6 +353,36 @@
           <h2 class="work-card__title">Four Seasons</h2>
           <p class="work-card__desc">I built the editorial framework for the rebrand and reported the stories that filled it.</p>
           <p class="work-card__metric">Time on site up 40%. #1 Digital IQ among 52 hotel brands. 30+ properties, dozens of languages.</p>
+        </div>
+      </a>
+      <a class="work-card" href="/ux#anywell" data-key="anywell" data-lens="product" data-only="1" hidden>
+        <div class="work-card__media">
+          <img src="/images/anywell-home.jpg" alt="Anywell">
+        </div>
+        <div class="work-card__text">
+          <h2 class="work-card__title">Anywell</h2>
+          <p class="work-card__desc">One product, three audiences: the member, the employer, and the host. I wrote every word and kept the three conversations apart.</p>
+          <p class="work-card__metric">Sole writer. $10M Series A in March 2022, with 200+ hospitality partners.</p>
+        </div>
+      </a>
+      <a class="work-card" href="/ux#better" data-key="better" data-lens="product" data-only="1" hidden>
+        <div class="work-card__media">
+          <img src="/images/better-hero.png" alt="Better.com">
+        </div>
+        <div class="work-card__text">
+          <h2 class="work-card__title">Better.com</h2>
+          <p class="work-card__desc">Product copy for one of the most anxiety-inducing processes in American life, moved entirely online.</p>
+          <p class="work-card__metric">Onboarding, the loan application, document upload, rate lock, and the error and delay states.</p>
+        </div>
+      </a>
+      <a class="work-card" href="/ux#verizon" data-key="verizon" data-lens="product voice" data-only="1" hidden>
+        <div class="work-card__media">
+          <img src="/images/verizon-app.jpg" alt="Verizon Wireless">
+        </div>
+        <div class="work-card__text">
+          <h2 class="work-card__title">Verizon Wireless</h2>
+          <p class="work-card__desc">A voice, tone, and language system for one of the highest-traffic consumer sites in the United States.</p>
+          <p class="work-card__metric">113M subscribers. In-app bill payment rose from 68% to 85% within seven months of launch.</p>
         </div>
       </a>
     </div>
@@ -422,7 +467,144 @@
     }
   })();
   </script>
-  <script src="js/main.js"></script>
+  <script>
+  /* LENSES AND CLIENT LINKS.
+     1. The chips under the hero filter the work by lens. Each card carries
+        data-key and data-lens in the markup. A card marked data-only is
+        left out of the default view and appears only under a lens that
+        lists it. ?lens=product opens the page with a lens already chosen.
+     2. doug.black/for/<name> (see _redirects) shows one client's selection:
+        their line above the chips, only their tiles, in their order, and
+        the page's links unlocked so they never meet the password gate.
+        To add a client, add an entry to CLIENTS below.
+     3. The old ?v=ux, ?v=brand, and ?v=ai links still work as before and
+        are separate from this. */
+  (function () {
+    var LENSES = [
+      ['all', 'All'], ['campaign', 'Campaigns'], ['product', 'Product'],
+      ['voice', 'Brand voice'], ['film', 'Film']
+    ];
+    var NOTES = {
+      campaign: 'Campaigns: ideas that ran across film, social, and the web.',
+      product: 'Product: the language inside apps, sites, and design systems.',
+      voice: 'Brand voice: the voice, and the system that keeps everything on it.',
+      film: 'Film: scripts, interviews, and editorial for films.'
+    };
+    var CLIENTS = {
+      criterion: {
+        line: 'Selected for Criterion: brand voice systems and film.',
+        tiles: ['soundcloud', 'lincoln', 'pantone-connect', 'area15', 'airco', 'goldman-sachs'],
+        lenses: ['voice', 'campaign', 'film']
+      }
+    };
+    var UNLOCK = 'greatwork';
+
+    var grid = document.getElementById('work');
+    var bar = document.getElementById('lens-bar');
+    var note = document.getElementById('lens-note');
+    if (!grid || !bar || !note) return;
+    var cards = Array.prototype.slice.call(grid.querySelectorAll('a.work-card'));
+
+    function param(name) {
+      try { return new URLSearchParams(window.location.search).get(name); } catch (e) { return null; }
+    }
+
+    var clientKey = null;
+    var m = /^\/for\/([a-z0-9-]+)\/?$/i.exec(window.location.pathname);
+    if (m) clientKey = m[1].toLowerCase();
+    else if (param('c')) clientKey = String(param('c')).toLowerCase();
+    var client = clientKey && CLIENTS.hasOwnProperty(clientKey) ? CLIENTS[clientKey] : null;
+
+    if (client) {
+      var byKey = {};
+      cards.forEach(function (c) { byKey[c.getAttribute('data-key')] = c; });
+      client.tiles.forEach(function (k) { if (byKey[k]) grid.appendChild(byKey[k]); });
+      cards.forEach(function (c) {
+        var h = c.getAttribute('href');
+        var i = h.indexOf('#');
+        var base = i < 0 ? h : h.slice(0, i);
+        var hash = i < 0 ? '' : h.slice(i);
+        c.setAttribute('href', base + (base.indexOf('?') < 0 ? '?' : '&') + 'k=' + UNLOCK + hash);
+      });
+      var intro = document.createElement('p');
+      intro.className = 'client-banner';
+      intro.textContent = client.line;
+      bar.parentNode.insertBefore(intro, bar);
+      cards = Array.prototype.slice.call(grid.querySelectorAll('a.work-card'));
+    }
+
+    function listed(c) {
+      return !client || client.tiles.indexOf(c.getAttribute('data-key')) > -1;
+    }
+    function matches(c, l) {
+      if (l === 'all') return !c.hasAttribute('data-only') || !!client;
+      return (c.getAttribute('data-lens') || '').split(' ').indexOf(l) > -1;
+    }
+    function count(l) {
+      return cards.filter(function (c) { return listed(c) && matches(c, l); }).length;
+    }
+
+    var options = LENSES.filter(function (o) {
+      if (o[0] === 'all') return true;
+      if (client && client.lenses && client.lenses.indexOf(o[0]) < 0) return false;
+      return count(o[0]) > 0;
+    });
+    function available(l) { return options.some(function (o) { return o[0] === l; }); }
+
+    function apply(l) {
+      var lastVisible = null;
+      cards.forEach(function (c) {
+        c.classList.remove('is-last');
+        if (listed(c) && matches(c, l)) { c.removeAttribute('hidden'); lastVisible = c; }
+        else c.setAttribute('hidden', '');
+      });
+      if (lastVisible) lastVisible.classList.add('is-last');
+      Array.prototype.forEach.call(bar.querySelectorAll('button'), function (b) {
+        b.setAttribute('aria-pressed', b.getAttribute('data-lens') === l ? 'true' : 'false');
+      });
+      note.textContent = NOTES[l] || '';
+      if (l === 'product' && !client) {
+        var more = document.createElement('a');
+        more.href = '/ux#more';
+        more.textContent = 'More product work, including Wickr, H&R Block, Kashiyama, Barneys, and Evercore';
+        note.appendChild(document.createTextNode(' '));
+        note.appendChild(more);
+      }
+    }
+
+    function syncUrl(l) {
+      if (!window.history || !window.history.replaceState) return;
+      try {
+        var u = new URL(window.location.href);
+        if (l === 'all') u.searchParams.delete('lens'); else u.searchParams.set('lens', l);
+        window.history.replaceState(null, '', u.pathname + u.search + u.hash);
+      } catch (e) {}
+    }
+
+    var label = document.createElement('span');
+    label.className = 'lens-label';
+    label.textContent = 'Show me';
+    bar.appendChild(label);
+    options.forEach(function (o) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'lens-chip';
+      b.setAttribute('data-lens', o[0]);
+      b.textContent = o[1];
+      b.addEventListener('click', function () {
+        apply(o[0]);
+        syncUrl(o[0]);
+        try { if (window.gtag) window.gtag('event', 'lens_select', { lens: o[0] }); } catch (e) {}
+      });
+      bar.appendChild(b);
+    });
+
+    var start = param('lens');
+    start = start ? start.toLowerCase() : 'all';
+    apply(available(start) ? start : 'all');
+  })();
+  </script>
+  <script src="/js/main.js"></script>
 <script>
 document.querySelectorAll('a[href*="cdn-cgi"]').forEach(function(a) {
   a.href = 'mailto:dougblack1@gmail.com';

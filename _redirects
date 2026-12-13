@@ -19,3 +19,7 @@
 # Unfinished placeholder page; send visitors home until it is built.
 /work/google        /    301!
 /work/google.html   /    301!
+# Client links: doug.black/for/<name> serves the homepage, which reads the
+# name from the path and shows that client's selection. Add clients to
+# CLIENTS in index.html.
+/for/*   /index.html   200
