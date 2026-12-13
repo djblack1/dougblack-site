@@ -185,15 +185,12 @@
       .hero-availability { padding-top: 0; }
     }
     /* Lens chips and client links */
-    .lens-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 0 0 20px; }
+    .lens-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 0 0 56px; }
     .lens-label { font-family: var(--font-body); font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-faint); margin-right: 6px; }
     .lens-chip { font-family: var(--font-body); font-size: 15px; line-height: 1; color: var(--ink-light); background: transparent; border: 1px solid var(--rule); border-radius: 999px; padding: 10px 18px; cursor: pointer; transition: border-color .15s, color .15s, background .15s; }
     .lens-chip:hover { border-color: var(--amber); color: var(--ink); }
     .lens-chip:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
     .lens-chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--cream); }
-    .lens-note { font-family: var(--font-body); font-size: 16px; line-height: 1.5; color: var(--ink-light); margin: 0 0 56px; min-height: 24px; }
-    .lens-note a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
-    .lens-note a:hover { color: var(--amber); }
     .client-banner { font-family: var(--font-body); font-size: 16px; color: var(--ink); margin: 0 0 20px; padding-left: 14px; border-left: 2px solid var(--amber); }
     .work-card[hidden] { display: none !important; }
     .work-card.is-last { margin-bottom: 0; }
@@ -256,7 +253,6 @@
     <!-- MAIN CONTENT: WORK GRID + SIDEBAR -->
     <div class="work-section" id="work">
       <div class="lens-bar" id="lens-bar" role="group" aria-label="Filter the work"></div>
-      <p class="lens-note" id="lens-note" aria-live="polite"></p>
       <a class="work-card" href="/work/lincoln" data-key="lincoln" data-lens="campaign voice product film">
         <div class="work-card__media">
           <img src="/images/lincoln/lincoln-sketch.jpeg" alt="Lincoln Motor Company">
@@ -357,7 +353,7 @@
       </a>
       <a class="work-card" href="/ux#anywell" data-key="anywell" data-lens="product" data-only="1" hidden>
         <div class="work-card__media">
-          <img src="/images/anywell-home.jpg" alt="Anywell">
+          <img src="/images/anywell-logo.jpg" alt="Anywell">
         </div>
         <div class="work-card__text">
           <h2 class="work-card__title">Anywell</h2>
@@ -367,7 +363,7 @@
       </a>
       <a class="work-card" href="/ux#better" data-key="better" data-lens="product" data-only="1" hidden>
         <div class="work-card__media">
-          <img src="/images/better-hero.png" alt="Better.com">
+          <img src="/images/better-logo.jpg" alt="Better.com">
         </div>
         <div class="work-card__text">
           <h2 class="work-card__title">Better.com</h2>
@@ -377,7 +373,7 @@
       </a>
       <a class="work-card" href="/ux#verizon" data-key="verizon" data-lens="product voice" data-only="1" hidden>
         <div class="work-card__media">
-          <img src="/images/verizon-app.jpg" alt="Verizon Wireless">
+          <img src="/images/verizon-store.jpg" alt="Verizon Wireless">
         </div>
         <div class="work-card__text">
           <h2 class="work-card__title">Verizon Wireless</h2>
@@ -484,11 +480,11 @@
       ['all', 'All'], ['campaign', 'Campaigns'], ['product', 'Product'],
       ['voice', 'Brand voice'], ['film', 'Film']
     ];
-    var NOTES = {
-      campaign: 'Campaigns: ideas that ran across film, social, and the web.',
-      product: 'Product: the language inside apps, sites, and design systems.',
-      voice: 'Brand voice: the voice, and the system that keeps everything on it.',
-      film: 'Film: scripts, interviews, and editorial for films.'
+    /* Order of tiles under a lens, most compelling first. Tiles not listed
+       follow in their page order. Client links keep the client's own order. */
+    var ORDER = {
+      product: ['verizon', 'anywell', 'goldman-sachs', 'soundcloud', 'better', 'american-express', 'fourseasons', 'lincoln'],
+      voice: ['lincoln', 'soundcloud', 'goldman-sachs', 'verizon', 'area15', 'airco', 'fourseasons']
     };
     var CLIENTS = {
       criterion: {
@@ -501,9 +497,9 @@
 
     var grid = document.getElementById('work');
     var bar = document.getElementById('lens-bar');
-    var note = document.getElementById('lens-note');
-    if (!grid || !bar || !note) return;
+    if (!grid || !bar) return;
     var cards = Array.prototype.slice.call(grid.querySelectorAll('a.work-card'));
+    var pageOrder = cards.slice();
 
     function param(name) {
       try { return new URLSearchParams(window.location.search).get(name); } catch (e) { return null; }
@@ -533,6 +529,8 @@
       cards = Array.prototype.slice.call(grid.querySelectorAll('a.work-card'));
     }
 
+    pageOrder = cards.slice();
+
     function listed(c) {
       return !client || client.tiles.indexOf(c.getAttribute('data-key')) > -1;
     }
@@ -547,13 +545,25 @@
     var options = LENSES.filter(function (o) {
       if (o[0] === 'all') return true;
       if (client && client.lenses && client.lenses.indexOf(o[0]) < 0) return false;
-      return count(o[0]) > 0;
+      return o[0] === 'film' || count(o[0]) > 0;
     });
-    function available(l) { return options.some(function (o) { return o[0] === l; }); }
+    function available(l) {
+      if (l === 'film') return false; return options.some(function (o) { return o[0] === l; }); }
 
     function apply(l) {
+      var seq = pageOrder.slice();
+      if (!client && ORDER[l]) {
+        var o = ORDER[l];
+        seq.sort(function (x, y) {
+          var i = o.indexOf(x.getAttribute('data-key')), j = o.indexOf(y.getAttribute('data-key'));
+          if (i < 0) i = 1000 + pageOrder.indexOf(x);
+          if (j < 0) j = 1000 + pageOrder.indexOf(y);
+          return i - j;
+        });
+      }
+      if (!client) seq.forEach(function (c) { grid.appendChild(c); });
       var lastVisible = null;
-      cards.forEach(function (c) {
+      seq.forEach(function (c) {
         c.classList.remove('is-last');
         if (listed(c) && matches(c, l)) { c.removeAttribute('hidden'); lastVisible = c; }
         else c.setAttribute('hidden', '');
@@ -562,14 +572,6 @@
       Array.prototype.forEach.call(bar.querySelectorAll('button'), function (b) {
         b.setAttribute('aria-pressed', b.getAttribute('data-lens') === l ? 'true' : 'false');
       });
-      note.textContent = NOTES[l] || '';
-      if (l === 'product' && !client) {
-        var more = document.createElement('a');
-        more.href = '/ux#more';
-        more.textContent = 'More product work, including Wickr, H&R Block, Kashiyama, Barneys, and Evercore';
-        note.appendChild(document.createTextNode(' '));
-        note.appendChild(more);
-      }
     }
 
     function syncUrl(l) {
@@ -592,6 +594,11 @@
       b.setAttribute('data-lens', o[0]);
       b.textContent = o[1];
       b.addEventListener('click', function () {
+        if (o[0] === 'film') {
+          try { if (window.gtag) window.gtag('event', 'lens_select', { lens: 'film' }); } catch (e) {}
+          window.location.href = client ? '/film?k=' + UNLOCK : '/film';
+          return;
+        }
         apply(o[0]);
         syncUrl(o[0]);
         try { if (window.gtag) window.gtag('event', 'lens_select', { lens: o[0] }); } catch (e) {}
