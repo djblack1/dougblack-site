@@ -191,7 +191,7 @@
     .lens-chip:hover { border-color: var(--amber); color: var(--ink); }
     .lens-chip:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
     .lens-chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--cream); }
-    .client-banner { font-family: var(--font-body); font-size: 16px; color: var(--ink); margin: 0 0 20px; padding-left: 14px; border-left: 2px solid var(--amber); }
+    .client-banner { font-family: var(--font-body); font-size: 16px; color: var(--ink); margin: 0 0 56px; padding-left: 14px; border-left: 2px solid var(--amber); }
     .work-card[hidden] { display: none !important; }
     .work-card.is-last { margin-bottom: 0; }
   </style>
@@ -581,6 +581,13 @@
         if (l === 'all') u.searchParams.delete('lens'); else u.searchParams.set('lens', l);
         window.history.replaceState(null, '', u.pathname + u.search + u.hash);
       } catch (e) {}
+    }
+
+    /* A client link is one fixed selection, so it gets no filter chips. */
+    if (client) {
+      bar.style.display = 'none';
+      apply('all');
+      return;
     }
 
     var label = document.createElement('span');
