@@ -22,4 +22,5 @@
 # Client links: doug.black/for/<name> serves the homepage, which reads the
 # name from the path and shows that client's selection. Add clients to
 # CLIENTS in index.html.
+/for/harvey   /harvey.html   200
 /for/*   /index.html   200
