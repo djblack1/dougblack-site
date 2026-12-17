@@ -264,6 +264,18 @@
     .gs-row div { display: flex; flex-wrap: wrap; gap: 8px; }
     .gs-row span { font-family: 'DM Sans', system-ui, sans-serif; font-size: 13px; color: var(--ink); background: #EBDDB8; padding: 5px 12px; border-radius: 99px; }
     @media (max-width: 820px) { .gs-step { grid-template-columns: 1fr; gap: 6px; margin-left: 0 !important; } .gs-redlines { grid-template-columns: 1fr; } .gs-row { grid-template-columns: 1fr; gap: 8px; } }
+
+    .hv-idx { list-style: none; margin: clamp(36px, 4vw, 56px) 0 0; padding: 0; border-top: 1px solid var(--ink); }
+    .hv-idx li { border-bottom: 1px solid var(--rule); }
+    .hv-idx a { display: grid; grid-template-columns: 44px minmax(0, 1.1fr) minmax(0, 1.4fr) minmax(0, 1.3fr); column-gap: 20px; align-items: center; padding: 20px 0; text-decoration: none; color: inherit; }
+    .hv-idx .n { font-family: 'DM Sans', system-ui, sans-serif; font-size: 12px; letter-spacing: 0.1em; color: var(--ink-faint); }
+    .hv-idx .t { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.1; color: var(--ink); }
+    .hv-idx .s { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: clamp(17px, 1.6vw, 21px); line-height: 1.3; color: var(--ink-light); }
+    .hv-idx .c { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; }
+    .hv-idx .c i { font-style: normal; font-family: 'DM Sans', system-ui, sans-serif; font-size: 12px; color: var(--ink); background: #EBDDB8; padding: 4px 10px; border-radius: 99px; }
+    .hv-idx a:hover .t { color: var(--amber); }
+    .hv-idx-cap { font-family: 'DM Sans', system-ui, sans-serif; font-size: 12px; color: var(--ink-faint); margin: 12px 0 0; }
+    @media (max-width: 900px) { .hv-idx a { grid-template-columns: 34px 1fr; row-gap: 6px; padding: 18px 0; } .hv-idx .s, .hv-idx .c { grid-column: 2; } .hv-idx .c { justify-content: flex-start; margin-top: 4px; } }
 </style>
 <!-- Google tag (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-F7FDMVTG1S"></script>
@@ -289,15 +301,15 @@
       <header class="bb-hero bb">
         <h1 class="bb-h1">Selected work for <em>Harvey</em></h1>
         <p class="hv-hero-dek">Six projects, chosen with Harvey&rsquo;s first content designer role in mind. In each one I defined the voice, tone, and content principles, across interfaces and AI responses, and wrote them so teams can use them without me.</p>
-        <ol class="bb-index">
-          <li><a href="#goldman"><span class="n">01</span><span class="t">Goldman Sachs</span><span class="s">A standard is finished when someone else can follow it.</span></a></li>
-          <li><a href="#ai"><span class="n">02</span><span class="t">AI writing</span><span class="s">Write rules a model can follow.</span></a></li>
-          <li><a href="#verizon"><span class="n">03</span><span class="t">Verizon</span><span class="s">Settle the words before the screens.</span></a></li>
-          <li><a href="#anywell"><span class="n">04</span><span class="t">Anywell</span><span class="s">Write each audience in its own words.</span></a></li>
-          <li><a href="#better"><span class="n">05</span><span class="t">Better.com</span><span class="s">Don&rsquo;t say sorry. Give them the information.</span></a></li>
-          <li><a href="#lincoln"><span class="n">06</span><span class="t">Lincoln</span><span class="s">Say what&rsquo;s true, and stop there.</span></a></li>
-          </ol>
-        <div class="gs-defined"><p class="cap">What I defined, by project</p><div class="gs-row"><b>Goldman Sachs</b><div><span>Principles</span><span>Voice</span><span>Tone</span><span>Vocabulary</span><span>Patterns</span></div></div><div class="gs-row"><b>AI writing</b><div><span>Principles</span><span>Voice</span><span>Patterns</span><span>Model rules</span></div></div><div class="gs-row"><b>Verizon</b><div><span>Principles</span><span>Vocabulary</span><span>Patterns</span></div></div><div class="gs-row"><b>Anywell</b><div><span>Voice</span><span>Tone</span><span>Vocabulary</span></div></div><div class="gs-row"><b>Better.com</b><div><span>Voice</span><span>Tone</span><span>Vocabulary</span><span>Patterns</span></div></div><div class="gs-row"><b>Lincoln</b><div><span>Principles</span><span>Voice</span><span>Vocabulary</span></div></div></div>
+        <ol class="hv-idx">
+          <li><a href="#goldman"><span class="n">01</span><span class="t">Goldman Sachs</span><span class="s">A standard is finished when someone else can follow it.</span><span class="c"><i>Principles</i><i>Voice</i><i>Tone</i><i>Vocabulary</i><i>Patterns</i></span></a></li>
+          <li><a href="#verizon"><span class="n">02</span><span class="t">Verizon</span><span class="s">Settle the words before the screens.</span><span class="c"><i>Principles</i><i>Vocabulary</i><i>Patterns</i></span></a></li>
+          <li><a href="#anywell"><span class="n">03</span><span class="t">Anywell</span><span class="s">Write each audience in its own words.</span><span class="c"><i>Voice</i><i>Tone</i><i>Vocabulary</i></span></a></li>
+          <li><a href="#better"><span class="n">04</span><span class="t">Better.com</span><span class="s">Don&rsquo;t say sorry. Give them the information.</span><span class="c"><i>Voice</i><i>Tone</i><i>Vocabulary</i><i>Patterns</i></span></a></li>
+          <li><a href="#lincoln"><span class="n">05</span><span class="t">Lincoln</span><span class="s">Say what&rsquo;s true, and stop there.</span><span class="c"><i>Principles</i><i>Voice</i><i>Vocabulary</i></span></a></li>
+          <li><a href="#ai"><span class="n">06</span><span class="t">AI writing</span><span class="s">Write rules a model can follow.</span><span class="c"><i>Principles</i><i>Voice</i><i>Patterns</i><i>Model rules</i></span></a></li>
+        </ol>
+        <p class="hv-idx-cap">Tags show what I defined on each project.</p>
       </header>
 
 
@@ -344,52 +356,12 @@
       </section>
       </div>
 
-      <!-- 02 AI WRITING -->
-      <div class="hv-band hv-dark">
-      <section class="bb-case bb" id="ai">
-        <p class="bb-num">02</p>
-        <h2 class="bb-h2">AI writing</h2>
-        <p class="bb-sub hv-beliefline">Write rules a model can follow.</p>
-        <p class="bb-meta">Model evaluation for a frontier AI lab &nbsp;&middot;&nbsp; Voice instruction sets for Lincoln and AREA15</p>
-<dl class="bb-facts">
-          <dt>The problem</dt>
-          <dd>Keep one consistent voice, especially where non-writers and AI models draft the copy.</dd>
-          <dt>The decision</dt>
-          <dd class="lead">A style guide for people leans on judgment. A model writes fluently but reads literally, so every judgment has to become a rule, an example, or a test.</dd>
-          <dt>What I made</dt>
-          <dd>I evaluate model writing quality for a frontier AI lab. On Lincoln and AREA15 I built the voice into a working model as an instruction set, with a growing list of guardrails. Nothing reached the client without a writer approving it first.</dd>
-        </dl>
+      
 
-        <div class="ai-pair" style="margin-top:clamp(40px,5vw,64px)">
-          <div>
-            <p class="ab-who">Written for a person</p>
-            <p class="ab-line">Confident, not arrogant.</p>
-            <p class="ab-note">We are self-assured without boasting. State what we know. Do not oversell.</p>
-          </div>
-          <div>
-            <p class="ab-who">Written for a model</p>
-            <dl class="ai-rule">
-              <dt>Rule</dt><dd>State capability as fact. No superlatives, no comparison against a competitor.</dd>
-              <dt>Pass</dt><dd class="pass">&ldquo;Runs at 42 decibels.&rdquo;</dd>
-              <dt>Fail</dt><dd class="pass">&ldquo;The quietest in its class.&rdquo;</dd>
-              <dt>Why</dt><dd>The near miss makes a comparison the reader can&rsquo;t check.</dd>
-            </dl>
-          </div>
-        </div>
-        <p class="ai-pair-note">The same rule, written for a very different reader.</p>
-<p class="bb-sublabel">Results</p>
-        <div class="bb-stats">
-          <div class="bb-stat"><b>30</b><span>Pages in ten weeks at AREA15, with the voice and the instruction set written together</span></div>
-          <div class="bb-stat"><b>40+</b><span>Attractions rewritten, with new ones drafted in the same voice</span></div>
-          <div class="bb-stat"><b>2</b><span>Brand voices rebuilt as model instruction sets</span></div>
-        </div>
-      </section>
-      </div>
-
-      <!-- 03 VERIZON -->
+      <!-- 02 VERIZON -->
       <div class="hv-band ">
       <section class="bb-case bb" id="verizon">
-        <p class="bb-num">03</p>
+        <p class="bb-num">02</p>
         <h2 class="bb-h2">Verizon</h2>
         <p class="bb-sub hv-beliefline">Settle the words before the screens.</p>
         <p class="bb-meta">VerizonWireless.com and the MyVerizon app &nbsp;&middot;&nbsp; AKQA &nbsp;&middot;&nbsp; Voice, tone, and language system &nbsp;&middot;&nbsp; Webby Honoree, 2017</p>
@@ -414,10 +386,10 @@
       </section>
       </div>
 
-      <!-- 04 ANYWELL -->
+      <!-- 03 ANYWELL -->
       <div class="hv-band hv-tint">
       <section class="bb-case bb" id="anywell">
-        <p class="bb-num">04</p>
+        <p class="bb-num">03</p>
         <h2 class="bb-h2">Anywell</h2>
         <p class="bb-sub hv-beliefline">Write each audience in its own words.</p>
         <p class="bb-meta">Workspace booking, app and web &nbsp;&middot;&nbsp; 2021&ndash;2022 &nbsp;&middot;&nbsp; Content designer and sole writer</p>
@@ -452,10 +424,10 @@
       </section>
       </div>
 
-      <!-- 05 BETTER.COM -->
+      <!-- 04 BETTER.COM -->
       <div class="hv-band ">
       <section class="bb-case bb" id="better">
-        <p class="bb-num">05</p>
+        <p class="bb-num">04</p>
         <h2 class="bb-h2">Better.com</h2>
         <p class="bb-sub hv-beliefline">Don&rsquo;t say sorry. Give them the information.</p>
         <p class="bb-meta">Mortgage and title &nbsp;&middot;&nbsp; 2020 &nbsp;&middot;&nbsp; Contract writer, Creative Studio</p>
@@ -480,10 +452,10 @@
       </section>
       </div>
 
-      <!-- 06 LINCOLN -->
+      <!-- 05 LINCOLN -->
       <div class="hv-band hv-tint">
       <section class="bb-case bb" id="lincoln">
-        <p class="bb-num">06</p>
+        <p class="bb-num">05</p>
         <h2 class="bb-h2">Lincoln</h2>
         <p class="bb-sub hv-beliefline">Say what&rsquo;s true, and stop there.</p>
         <p class="bb-meta">Lincoln.com and Lincoln Access Rewards &nbsp;&middot;&nbsp; Hudson Rouge (WPP) &nbsp;&middot;&nbsp; Creative Director, Copy</p>
@@ -505,6 +477,48 @@
           <div class="bb-stat"><b>16 &rarr; 6</b><span>Lincoln.com in J.D. Power&rsquo;s Manufacturer Website Evaluation Study</span></div>
           <div class="bb-stat"><b>9</b><span>Reward collections, dozens of partners, one voice</span></div>
           <div class="bb-stat"><b>5 years</b><span>Leading the voice across two offices and every agency partner</span></div>
+        </div>
+      </section>
+      </div>
+
+      <!-- 06 AI WRITING -->
+      <div class="hv-band hv-dark">
+      <section class="bb-case bb" id="ai">
+        <p class="bb-num">06</p>
+        <h2 class="bb-h2">AI writing</h2>
+        <p class="bb-sub hv-beliefline">Write rules a model can follow.</p>
+        <p class="bb-meta">Model evaluation for a frontier AI lab &nbsp;&middot;&nbsp; Voice instruction sets for Lincoln and AREA15</p>
+<dl class="bb-facts">
+          <dt>The problem</dt>
+          <dd>Keep one consistent voice, especially where non-writers and AI models draft the copy.</dd>
+          <dt>The decision</dt>
+          <dd class="lead">A style guide for people leans on judgment. A model writes fluently but reads literally, so every judgment has to become a rule, an example, or a test.</dd>
+          <dt>What I made</dt>
+          <dd>I evaluate model writing quality for a frontier AI lab. On Lincoln and AREA15 I built the voice into a working model as an instruction set, with a growing list of guardrails. Nothing reached the client without a writer approving it first.</dd>
+        </dl>
+
+        <div class="ai-pair" style="margin-top:clamp(40px,5vw,64px)">
+          <div>
+            <p class="ab-who">Written for a person</p>
+            <p class="ab-line">Confident, not arrogant.</p>
+            <p class="ab-note">We are self-assured without boasting. State what we know. Do not oversell.</p>
+          </div>
+          <div>
+            <p class="ab-who">Written for a model</p>
+            <dl class="ai-rule">
+              <dt>Rule</dt><dd>State capability as fact. No superlatives, no comparison against a competitor.</dd>
+              <dt>Pass</dt><dd class="pass">&ldquo;Runs at 42 decibels.&rdquo;</dd>
+              <dt>Fail</dt><dd class="pass">&ldquo;The quietest in its class.&rdquo;</dd>
+              <dt>Why</dt><dd>The near miss makes a comparison the reader can&rsquo;t check.</dd>
+            </dl>
+          </div>
+        </div>
+        <p class="ai-pair-note">The same rule, written for a very different reader.</p>
+<p class="bb-sublabel">Results</p>
+        <div class="bb-stats">
+          <div class="bb-stat"><b>30</b><span>Pages in ten weeks at AREA15, with the voice and the instruction set written together</span></div>
+          <div class="bb-stat"><b>40+</b><span>Attractions rewritten, with new ones drafted in the same voice</span></div>
+          <div class="bb-stat"><b>2</b><span>Brand voices rebuilt as model instruction sets</span></div>
         </div>
       </section>
       </div>
