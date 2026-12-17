@@ -201,6 +201,36 @@
     .bb-media figure + figure { margin-top: clamp(24px, 3vw, 40px); }
     .hv-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(16px, 2vw, 28px); margin-top: clamp(16px, 2vw, 28px); }
     @media (max-width: 820px) { .hv-pov { grid-template-columns: 1fr; gap: 8px; } .hv-trio, .hv-grid-2 { grid-template-columns: 1fr; } }
+
+    /* Goldman system visuals */
+    .gs-system { margin-top: clamp(32px, 4vw, 56px); }
+    .gs-stack { border: 1px solid var(--ink); background: var(--cream); }
+    .gs-layer { display: grid; grid-template-columns: 180px 1fr; border-top: 1px solid var(--rule); }
+    .gs-layer:first-child { border-top: 0; }
+    .gs-layer dt, .gs-layer dd { margin: 0; padding: 16px 20px; }
+    .gs-layer dt { font-family: 'DM Sans', system-ui, sans-serif; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-faint); border-right: 1px solid var(--rule); }
+    .gs-layer dd { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(19px, 1.8vw, 23px); line-height: 1.35; color: var(--ink); }
+    .gs-layer.top dt { color: var(--amber); }
+    .gs-chan { display: flex; flex-wrap: wrap; gap: 8px; padding: 14px 20px; border-top: 1px solid var(--rule); background: #EEE8DD; }
+    .gs-chan span { font-family: 'DM Sans', system-ui, sans-serif; font-size: 13px; color: var(--ink-light); border: 1px solid var(--rule); background: var(--cream); padding: 5px 11px; border-radius: 99px; }
+    .gs-note { font-family: 'DM Sans', system-ui, sans-serif; font-size: 13px; line-height: 1.6; color: var(--ink-faint); margin: 12px 0 0; max-width: 680px; }
+    .gs-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: clamp(16px, 2vw, 28px); margin-top: 20px; }
+    .gs-card { background: var(--cream); border: 1px solid var(--rule); border-radius: 3px; padding: 22px 24px; }
+    .gs-card h4 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 26px; font-weight: 600; margin: 0 0 14px; color: var(--ink); }
+    .gs-card p { font-family: 'DM Sans', system-ui, sans-serif; font-size: 15px; line-height: 1.6; margin: 0 0 8px; color: var(--ink-light); }
+    .gs-card p b { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; display: block; color: var(--ink-faint); font-weight: 500; margin-bottom: 2px; }
+    .gs-card p.yes { color: var(--ink); }
+    .gs-card p.yes b { color: var(--amber); }
+    .gs-matrix-wrap { overflow-x: auto; margin-top: clamp(32px, 4vw, 48px); }
+    .gs-matrix { border-collapse: collapse; width: 100%; min-width: 560px; font-family: 'DM Sans', system-ui, sans-serif; }
+    .gs-matrix caption { text-align: left; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-faint); padding-bottom: 10px; }
+    .gs-matrix th { font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-faint); font-weight: 500; text-align: center; padding: 8px 6px; border-bottom: 1px solid var(--ink); }
+    .gs-matrix th:first-child, .gs-matrix td:first-child { text-align: left; }
+    .gs-matrix td { text-align: center; padding: 11px 6px; border-bottom: 1px solid var(--rule); font-size: 15px; color: var(--ink); }
+    .gs-matrix td:first-child { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 21px; }
+    .gs-matrix .on { color: var(--amber); }
+    .gs-matrix .off { color: #CFC8BC; }
+    @media (max-width: 820px) { .gs-layer { grid-template-columns: 1fr; } .gs-layer dt { border-right: 0; padding-bottom: 0; } .gs-layer dd { padding-top: 6px; } .gs-cards { grid-template-columns: 1fr; } }
 </style>
 <!-- Google tag (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-F7FDMVTG1S"></script>
@@ -225,15 +255,16 @@
 
       <header class="bb-hero bb">
         <h1 class="bb-h1">Selected work for <em>Harvey</em></h1>
-        <p class="hv-hero-dek">Six projects, chosen with Harvey&rsquo;s first content designer role in mind: systems teams can use without me, expert audiences, and rules a model can follow.</p>
+        <p class="hv-hero-dek">Six projects, chosen with Harvey&rsquo;s first content designer role in mind. In each one I defined the voice, tone, and content principles, across interfaces and AI responses, and wrote them so teams can use them without me.</p>
         <ol class="bb-index">
           <li><a href="#goldman"><span class="n">01</span><span class="t">Goldman Sachs</span><span class="s">A standard is finished when someone else can follow it.</span></a></li>
-          <li><a href="#verizon"><span class="n">02</span><span class="t">Verizon</span><span class="s">Settle the words before the screens.</span></a></li>
-          <li><a href="#anywell"><span class="n">03</span><span class="t">Anywell</span><span class="s">Write each audience in its own words.</span></a></li>
-          <li><a href="#better"><span class="n">04</span><span class="t">Better.com</span><span class="s">Don&rsquo;t say sorry. Give them the information.</span></a></li>
-          <li><a href="#lincoln"><span class="n">05</span><span class="t">Lincoln</span><span class="s">Say what&rsquo;s true, and stop there.</span></a></li>
-          <li><a href="#ai"><span class="n">06</span><span class="t">AI writing</span><span class="s">Write rules a model can follow.</span></a></li>
-        </ol>
+          <li><a href="#ai"><span class="n">02</span><span class="t">AI writing</span><span class="s">Write rules a model can follow.</span></a></li>
+          <li><a href="#verizon"><span class="n">03</span><span class="t">Verizon</span><span class="s">Settle the words before the screens.</span></a></li>
+          <li><a href="#anywell"><span class="n">04</span><span class="t">Anywell</span><span class="s">Write each audience in its own words.</span></a></li>
+          <li><a href="#better"><span class="n">05</span><span class="t">Better.com</span><span class="s">Don&rsquo;t say sorry. Give them the information.</span></a></li>
+          <li><a href="#lincoln"><span class="n">06</span><span class="t">Lincoln</span><span class="s">Say what&rsquo;s true, and stop there.</span></a></li>
+          </ol>
+        <div class="gs-matrix-wrap"><table class="gs-matrix"><caption>What I defined, by project</caption><thead><tr><th></th><th>Principles</th><th>Voice</th><th>Tone</th><th>Vocabulary</th><th>Patterns</th><th>Model rules</th></tr></thead><tbody><tr><td>Goldman Sachs</td><td class="on">&#9679;</td><td class="on">&#9679;</td><td class="on">&#9679;</td><td class="on">&#9679;</td><td class="on">&#9679;</td><td class="off">&#9675;</td></tr><tr><td>AI writing</td><td class="on">&#9679;</td><td class="on">&#9679;</td><td class="off">&#9675;</td><td class="off">&#9675;</td><td class="on">&#9679;</td><td class="on">&#9679;</td></tr><tr><td>Verizon</td><td class="on">&#9679;</td><td class="off">&#9675;</td><td class="off">&#9675;</td><td class="on">&#9679;</td><td class="on">&#9679;</td><td class="off">&#9675;</td></tr><tr><td>Anywell</td><td class="off">&#9675;</td><td class="on">&#9679;</td><td class="on">&#9679;</td><td class="on">&#9679;</td><td class="off">&#9675;</td><td class="off">&#9675;</td></tr><tr><td>Better.com</td><td class="off">&#9675;</td><td class="on">&#9679;</td><td class="on">&#9679;</td><td class="on">&#9679;</td><td class="on">&#9679;</td><td class="off">&#9675;</td></tr><tr><td>Lincoln</td><td class="on">&#9679;</td><td class="on">&#9679;</td><td class="off">&#9675;</td><td class="on">&#9679;</td><td class="off">&#9675;</td><td class="off">&#9675;</td></tr></tbody></table></div>
       </header>
 
 
@@ -254,14 +285,29 @@
           <dd>I wrote the brand voice guidelines for the Private Wealth Management platform: the persona, the principles, and the terminology. I led the copy on the language layer of Goldman&rsquo;s public design system, about 40 components across 60 pages, with every label, empty state, and error message written once for product teams to use. Compliance came in at the draft stage, with their feedback batched, before anything was built. I also recruited junior writers, onboarded them, and managed their daily work.</dd>
         </dl>
 
-        <div class="bb-media">
-          <figure><img src="/images/goldman/gs-design-hero.webp" loading="lazy" alt="The Goldman Sachs Design home page: the Goldman Sachs Design lockup on a blue field beside the line Building digital products that put clients first, with phone screens showing trading grids, a donut chart of total assets, and a research article." onclick="bbImg(this.src)"><figcaption>Goldman Sachs Design, the firm&rsquo;s public design system. Launched February 2020, taken offline in 2024. I wrote the copy; the design and the product screens are not mine. <a href="https://web.archive.org/web/20210413032934/https://design.gs.com/home" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Read it in the Internet Archive &rarr;</a></figcaption></figure>
+        <div class="gs-system">
+          <p class="bb-sublabel">The system I defined</p>
+          <dl class="gs-stack">
+            <div class="gs-layer top"><dt>Principles</dt><dd>Objective, brand principles, and the persona the writing sounds like</dd></div>
+            <div class="gs-layer"><dt>Voice and tone</dt><dd>Four voice traits, with a yes and a no for each. Five tone rules for how the voice shifts with the moment.</dd></div>
+            <div class="gs-layer"><dt>Style and usage</dt><dd>Abbreviations, capitalization, dates, numbers, punctuation, and the words we use for the same thing every time</dd></div>
+            <div class="gs-layer"><dt>Forms of copy</dt><dd>Static copy, and copy the product generates on demand</dd></div>
+            <div class="gs-layer"><dt>Where it applies</dt><dd>Fifteen sections in one living guide, for writers, designers, and product teams, and the first thing a new hire reads</dd></div>
+            <div class="gs-chan"><span>Web</span><span>Components</span><span>Email</span><span>Blogs and newsletters</span><span>Translation</span><span>Accessibility</span><span>Legal considerations</span></div>
+          </dl>
+          <p class="gs-note">The structure of the Private Wealth Management writing guide. The guide itself is internal to Goldman Sachs, so the contents are not shown.</p>
+
+          <p class="bb-sublabel" style="margin-top:clamp(32px,4vw,48px)">The rules, at work</p>
+          <div class="gs-cards">
+            <div class="gs-card"><h4>Tell, don&rsquo;t plead</h4><p><b>Avoid</b>&ldquo;Please choose a username.&rdquo;</p><p class="yes"><b>Write</b>&ldquo;To register your account, choose a username.&rdquo;</p></div>
+            <div class="gs-card"><h4>Help, don&rsquo;t apologize</h4><p><b>Avoid</b>&ldquo;Sorry, we couldn&rsquo;t load your statement.&rdquo;</p><p class="yes"><b>Write</b>&ldquo;Your statement posts on the 5th.&rdquo;</p></div>
+            <div class="gs-card"><h4>Take meaningful actions</h4><p><b>Avoid</b>&ldquo;Configure your preferences.&rdquo;</p><p class="yes"><b>Write</b>&ldquo;Choose what you see.&rdquo;</p></div>
+            <div class="gs-card"><h4>Concision is key</h4><p><b>Avoid</b>&ldquo;In order to view your holdings, you will need to sign in.&rdquo;</p><p class="yes"><b>Write</b>&ldquo;Sign in to see your holdings.&rdquo;</p></div>
+          </div>
+          <p class="gs-note">Illustrative lines in the spirit of the guide, written for this page. They are not taken from Goldman Sachs copy.</p>
         </div>
         <p class="hv-quote">&ldquo;Financial tools are rarely simple. But they can always be clear.&rdquo;</p>
-        <p class="bb-line-note">Clarify complexity, one of five design principles I wrote. Goldman Sachs Design System, February 2020</p>
-        <div class="bb-media">
-          <figure><img src="/images/goldman/gs-foundation-writing-guidelines.webp" loading="lazy" alt="A Foundation page of the Goldman Sachs design system. The left sidebar lists Accessibility, Color System, Dark Mode, Design System Concepts, Elevation, Iconography, Imagery, Interaction States, Layout, Mobile, Spacing, Typography, and Writing Guidelines." onclick="bbImg(this.src)"><figcaption>Writing Guidelines sat in the Foundation nav, beside color, typography, and spacing.</figcaption></figure>
-        </div>
+        <p class="bb-line-note">Clarify complexity, one of five design principles I wrote. Goldman Sachs Design System, February 2020. <a href="https://web.archive.org/web/20210413032934/https://design.gs.com/home" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Read it in the Internet Archive &rarr;</a></p>
 <p class="bb-sublabel">Scope</p>
         <div class="bb-stats">
           <div class="bb-stat"><b>~40</b><span>Components given a language layer, across 60 pages</span></div>
@@ -271,133 +317,10 @@
       </section>
       </div>
 
-      <!-- 02 VERIZON -->
-      <div class="hv-band ">
-      <section class="bb-case bb" id="verizon">
-        <p class="bb-num">02</p>
-        <h2 class="bb-h2">Verizon</h2>
-        <p class="bb-sub hv-beliefline">Settle the words before the screens.</p>
-        <p class="bb-meta">VerizonWireless.com and the MyVerizon app &nbsp;&middot;&nbsp; AKQA &nbsp;&middot;&nbsp; Voice, tone, and language system &nbsp;&middot;&nbsp; Webby Honoree, 2017</p>
-<dl class="bb-facts">
-          <dt>The problem</dt>
-          <dd>One of the highest-traffic consumer sites in the United States had accumulated years of copy written by different teams to different conventions.</dd>
-          <dt>The decision</dt>
-          <dd class="lead">Nobody opens a carrier app for pleasure. They open it to do one thing, and the writing either gets them through it or it does not.</dd>
-          <dt>What I made</dt>
-          <dd>A system in place of the accumulation: vocabulary, nomenclature standards, and copy patterns governing navigation, product pages, onboarding, support, account management, and transactional messaging. Dynamic headlines were specified as patterns rather than finished lines, so the system could assemble them against whatever plan the customer already had.</dd>
-        </dl>
-
-        <div class="bb-media">
-          <figure><img src="/images/verizon-copy-spec-crop.webp" loading="lazy" alt="A MyVerizon copy spec: the 8GB plan card reading Switch to an 8 GB data limit to save $40 a month, the unlimited plan screen reading Say goodbye to data limits, and the rule that fills one headline slot against the plan the customer already has." onclick="bbImg(this.src)"><figcaption>A copy spec, not a screenshot. Two plans, one headline slot, filled by rule against whatever the customer is already paying.</figcaption></figure>
-        </div>
-<p class="bb-sublabel">Results</p>
-        <div class="bb-stats">
-          <div class="bb-stat"><b>15.6x</b><span>Mobile sales conversion within seven months of the app&rsquo;s launch, as AKQA published it</span></div>
-          <div class="bb-stat"><b>68% &rarr; 85%</b><span>In-app bill payment, helped by a 27% lift in autopay enrollment</span></div>
-          <div class="bb-stat"><b>113M</b><span>Customers managing their own accounts</span></div>
-        </div>
-      </section>
-      </div>
-
-      <!-- 03 ANYWELL -->
-      <div class="hv-band hv-tint">
-      <section class="bb-case bb" id="anywell">
-        <p class="bb-num">03</p>
-        <h2 class="bb-h2">Anywell</h2>
-        <p class="bb-sub hv-beliefline">Write each audience in its own words.</p>
-        <p class="bb-meta">Workspace booking, app and web &nbsp;&middot;&nbsp; 2021&ndash;2022 &nbsp;&middot;&nbsp; Content designer and sole writer</p>
-<dl class="bb-facts">
-          <dt>The problem</dt>
-          <dd>One product, three audiences asking three different questions. The member wanted a good place to work tomorrow morning. The employer wanted a budget, limits, and a usage report. The host wanted reliable revenue without giving up control of the room.</dd>
-          <dt>The decision</dt>
-          <dd class="lead">A member should never feel like an expense line, and a finance lead should never have to read about ambience.</dd>
-          <dt>What I made</dt>
-          <dd>Sole writer and content designer: every word in the member app, the website, the employer and host pages, and the App Store listing. I proposed the naming and the search categories, and we argued them out with the founders.</dd>
-        </dl>
-
-        <p class="bb-sublabel">One product, three vocabularies</p>
-        <div class="hv-trio">
-          <div><p class="ab-who">Members</p><p class="ab-line">&ldquo;All paid for by your employer.&rdquo;</p><p class="ab-note">Money comes up once, as someone else&rsquo;s.</p></div>
-          <div><p class="ab-who">Employers</p><p class="ab-line">&ldquo;Control access and set limits.&rdquo;</p><p class="ab-note">Control first. The perks come later on the page.</p></div>
-          <div><p class="ab-who">Hosts</p><p class="ab-line">&ldquo;Welcome anywell members on your terms.&rdquo;</p><p class="ab-note">Their space, their hours, their call.</p></div>
-        </div>
-        <div class="bb-media">
-          <figure><img src="/images/anywell-app-store.jpg" loading="lazy" alt="Four App Store screens for anywell: Explore inspiring workspaces nearby, a cafe interior, Book a local workspace that suits your needs over a map, and Walk in, get to work. Walk out, hassle-free." onclick="bbImg(this.src)"><figcaption>The App Store listing, in the order a member moves: explore, book, arrive, leave. The last line covers payment without mentioning money, because the employer pays.</figcaption></figure>
-          <div class="bb-grid-2 ab-anywell">
-            <figure><img src="/images/anywell-home.jpg" loading="lazy" alt="The anywell app home screen: Find the perfect workspace, with filters for Quiet and good wifi and Solo work." onclick="bbImg(this.src)"><figcaption>Search by what you came to do, not by the features of the room.</figcaption></figure>
-            <figure><img src="/images/anywell-workspace.jpg" loading="lazy" alt="An anywell workspace page for Apostrophe Cafe in Tel Aviv, for a group of four tomorrow, with a Select a seating area row." onclick="bbImg(this.src)"><figcaption>A host&rsquo;s space, presented on the member&rsquo;s terms: who it suits and when, then where you&rsquo;ll sit.</figcaption></figure>
-          </div>
-        </div>
-<p class="bb-sublabel">Results</p>
-        <div class="bb-stats">
-          <div class="bb-stat"><b>200+</b><span>Hospitality partners, with enterprise customers including Wix, Next Insurance, and ironSource</span></div>
-          <div class="bb-stat"><b>$10M</b><span>Series A, March 2022, led by Pitango and Viola Ventures</span></div>
-          <div class="bb-stat"><b>5.0</b><span>App Store rating</span></div>
-        </div>
-      </section>
-      </div>
-
-      <!-- 04 BETTER.COM -->
-      <div class="hv-band ">
-      <section class="bb-case bb" id="better">
-        <p class="bb-num">04</p>
-        <h2 class="bb-h2">Better.com</h2>
-        <p class="bb-sub hv-beliefline">Don&rsquo;t say sorry. Give them the information.</p>
-        <p class="bb-meta">Mortgage and title &nbsp;&middot;&nbsp; 2020 &nbsp;&middot;&nbsp; Contract writer, Creative Studio</p>
-<dl class="bb-facts">
-          <dt>The problem</dt>
-          <dd>One of the most anxiety-inducing processes in American life, moved entirely online.</dd>
-          <dt>The decision</dt>
-          <dd class="lead">Error and delay states are the hardest copy in a mortgage flow. The customer is already worried, the news is rarely good, and the line has to stay calm without lying to them.</dd>
-          <dt>What I made</dt>
-          <dd>Contract writer with Better&rsquo;s in-house Creative Studio, working in Figma alongside design: onboarding, the loan application, document upload, rate lock, error states, and the emails in between. I also wrote the Settlement Services page.</dd>
-        </dl>
-
-        <p class="bb-sublabel">Three moments in the flow</p>
-        <div class="hv-trio">
-          <div><p class="ab-who">Document upload</p><p class="ab-line">&ldquo;This is the part most lenders make complicated. We&rsquo;re going to make it a checklist.&rdquo;</p><p class="ab-note">The step people dread most, turned into a list they can finish.</p></div>
-          <div><p class="ab-who">Rate lock</p><p class="ab-line">&ldquo;Your rate is locked. That means it won&rsquo;t change no matter what happens to the market while your loan is processing.&rdquo;</p><p class="ab-note">Not just that it happened, but what it means for them.</p></div>
-          <div><p class="ab-who">Underwriting delay</p><p class="ab-line">&ldquo;We didn&rsquo;t hear back from the underwriter. That&rsquo;s normal, we&rsquo;ll ping them again tomorrow.&rdquo;</p><p class="ab-note">Bad news, stated as normal, with the next step attached.</p></div>
-        </div>
-        <div class="bb-media">
-          <figure><img src="/images/better-settlement-hero.jpg" loading="lazy" alt="The Better Settlement Services page, headed We&rsquo;re making title insurance more efficient, with a Read our guide button beside an aerial photo of a neighborhood." onclick="bbImg(this.src)"><figcaption>Better Settlement Services. Title insurance shows up on the Loan Estimate as a service you can shop for, and most buyers have no idea what it is. The page explains it in the language of the form they had already seen.</figcaption></figure>
-        </div>
-      </section>
-      </div>
-
-      <!-- 05 LINCOLN -->
-      <div class="hv-band hv-tint">
-      <section class="bb-case bb" id="lincoln">
-        <p class="bb-num">05</p>
-        <h2 class="bb-h2">Lincoln</h2>
-        <p class="bb-sub hv-beliefline">Say what&rsquo;s true, and stop there.</p>
-        <p class="bb-meta">Lincoln.com and Lincoln Access Rewards &nbsp;&middot;&nbsp; Hudson Rouge (WPP) &nbsp;&middot;&nbsp; Creative Director, Copy</p>
-<dl class="bb-facts">
-          <dt>The problem</dt>
-          <dd>Keep one voice across Lincoln.com, four vehicle launches, CRM, and a loyalty program with dozens of partners, written by two offices and every agency partner.</dd>
-          <dt>The decision</dt>
-          <dd class="lead">Restraint and proof, not volume. Legal couldn&rsquo;t approve a range comparison with gas models, so the headline says only what was true.</dd>
-          <dt>What I made</dt>
-          <dd>The voice guidelines and templates, and a Lincoln brand voice model built on OpenAI so drafts from any team started on voice. I wrote the image alt text for every email and most Lincoln.com pages. I mentored the writers working in the voice and ran the writing critiques. I also wrote the whole of Lincoln Access Rewards, including the explanations of its many partners.</dd>
-        </dl>
-
-        <div class="bb-media">
-          <figure><img src="/images/lincoln/hybrid_vehicles.png" loading="lazy" alt="A Lincoln.com hybrid page headed The road goes further now., over a Lincoln SUV at night." onclick="bbImg(this.src)"><figcaption>Lincoln.com. The headline says only what Legal could approve, and it still sounds like Lincoln.</figcaption></figure>
-          <figure><img src="/images/lincoln/lar-partner-benefits.webp" loading="lazy" alt="The Lincoln Access Rewards page on Lincoln.com, headed Complements to Membership, with four partner benefit cards: Calm Membership, Fuel Rewards with Shell, SiriusXM, and TFL Live Event Tickets, each with a one-line description and a single action." onclick="bbImg(this.src)"><figcaption>Lincoln Access Rewards on Lincoln.com. Four partners, one pattern: what the member gets, in a line, then one action.</figcaption></figure>
-        </div>
-<p class="bb-sublabel">Results</p>
-        <div class="bb-stats">
-          <div class="bb-stat"><b>16 &rarr; 6</b><span>Lincoln.com in J.D. Power&rsquo;s Manufacturer Website Evaluation Study</span></div>
-          <div class="bb-stat"><b>9</b><span>Reward collections, dozens of partners, one voice</span></div>
-          <div class="bb-stat"><b>5 years</b><span>Leading the voice across two offices and every agency partner</span></div>
-        </div>
-      </section>
-      </div>
-
-      <!-- 06 AI WRITING -->
+      <!-- 02 AI WRITING -->
       <div class="hv-band hv-dark">
       <section class="bb-case bb" id="ai">
-        <p class="bb-num">06</p>
+        <p class="bb-num">02</p>
         <h2 class="bb-h2">AI writing</h2>
         <p class="bb-sub hv-beliefline">Write rules a model can follow.</p>
         <p class="bb-meta">Model evaluation for a frontier AI lab &nbsp;&middot;&nbsp; Voice instruction sets for Lincoln and AREA15</p>
@@ -435,6 +358,131 @@
         </div>
       </section>
       </div>
+
+      <!-- 03 VERIZON -->
+      <div class="hv-band ">
+      <section class="bb-case bb" id="verizon">
+        <p class="bb-num">03</p>
+        <h2 class="bb-h2">Verizon</h2>
+        <p class="bb-sub hv-beliefline">Settle the words before the screens.</p>
+        <p class="bb-meta">VerizonWireless.com and the MyVerizon app &nbsp;&middot;&nbsp; AKQA &nbsp;&middot;&nbsp; Voice, tone, and language system &nbsp;&middot;&nbsp; Webby Honoree, 2017</p>
+<dl class="bb-facts">
+          <dt>The problem</dt>
+          <dd>One of the highest-traffic consumer sites in the United States had accumulated years of copy written by different teams to different conventions.</dd>
+          <dt>The decision</dt>
+          <dd class="lead">Nobody opens a carrier app for pleasure. They open it to do one thing, and the writing either gets them through it or it does not.</dd>
+          <dt>What I made</dt>
+          <dd>A system in place of the accumulation: vocabulary, nomenclature standards, and copy patterns governing navigation, product pages, onboarding, support, account management, and transactional messaging. Dynamic headlines were specified as patterns rather than finished lines, so the system could assemble them against whatever plan the customer already had.</dd>
+        </dl>
+
+        <div class="bb-media">
+          <figure><img src="/images/verizon-copy-spec-crop.webp" loading="lazy" alt="A MyVerizon copy spec: the 8GB plan card reading Switch to an 8 GB data limit to save $40 a month, the unlimited plan screen reading Say goodbye to data limits, and the rule that fills one headline slot against the plan the customer already has." onclick="bbImg(this.src)"><figcaption>A copy spec, not a screenshot. Two plans, one headline slot, filled by rule against whatever the customer is already paying.</figcaption></figure>
+        </div>
+<p class="bb-sublabel">Results</p>
+        <div class="bb-stats">
+          <div class="bb-stat"><b>15.6x</b><span>Mobile sales conversion within seven months of the app&rsquo;s launch, as AKQA published it</span></div>
+          <div class="bb-stat"><b>68% &rarr; 85%</b><span>In-app bill payment, helped by a 27% lift in autopay enrollment</span></div>
+          <div class="bb-stat"><b>113M</b><span>Customers managing their own accounts</span></div>
+        </div>
+      </section>
+      </div>
+
+      <!-- 04 ANYWELL -->
+      <div class="hv-band hv-tint">
+      <section class="bb-case bb" id="anywell">
+        <p class="bb-num">04</p>
+        <h2 class="bb-h2">Anywell</h2>
+        <p class="bb-sub hv-beliefline">Write each audience in its own words.</p>
+        <p class="bb-meta">Workspace booking, app and web &nbsp;&middot;&nbsp; 2021&ndash;2022 &nbsp;&middot;&nbsp; Content designer and sole writer</p>
+<dl class="bb-facts">
+          <dt>The problem</dt>
+          <dd>One product, three audiences asking three different questions. The member wanted a good place to work tomorrow morning. The employer wanted a budget, limits, and a usage report. The host wanted reliable revenue without giving up control of the room.</dd>
+          <dt>The decision</dt>
+          <dd class="lead">A member should never feel like an expense line, and a finance lead should never have to read about ambience.</dd>
+          <dt>What I made</dt>
+          <dd>Sole writer and content designer: every word in the member app, the website, the employer and host pages, and the App Store listing. I proposed the naming and the search categories, and we argued them out with the founders.</dd>
+        </dl>
+
+        <p class="bb-sublabel">One product, three vocabularies</p>
+        <div class="hv-trio">
+          <div><p class="ab-who">Members</p><p class="ab-line">&ldquo;All paid for by your employer.&rdquo;</p><p class="ab-note">Money comes up once, as someone else&rsquo;s.</p></div>
+          <div><p class="ab-who">Employers</p><p class="ab-line">&ldquo;Control access and set limits.&rdquo;</p><p class="ab-note">Control first. The perks come later on the page.</p></div>
+          <div><p class="ab-who">Hosts</p><p class="ab-line">&ldquo;Welcome anywell members on your terms.&rdquo;</p><p class="ab-note">Their space, their hours, their call.</p></div>
+        </div>
+        <div class="bb-media">
+          <figure><img src="/images/anywell-app-store.jpg" loading="lazy" alt="Four App Store screens for anywell: Explore inspiring workspaces nearby, a cafe interior, Book a local workspace that suits your needs over a map, and Walk in, get to work. Walk out, hassle-free." onclick="bbImg(this.src)"><figcaption>The App Store listing, in the order a member moves: explore, book, arrive, leave. The last line covers payment without mentioning money, because the employer pays.</figcaption></figure>
+          <div class="bb-grid-2 ab-anywell">
+            <figure><img src="/images/anywell-home.jpg" loading="lazy" alt="The anywell app home screen: Find the perfect workspace, with filters for Quiet and good wifi and Solo work." onclick="bbImg(this.src)"><figcaption>Search by what you came to do, not by the features of the room.</figcaption></figure>
+            <figure><img src="/images/anywell-workspace.jpg" loading="lazy" alt="An anywell workspace page for Apostrophe Cafe in Tel Aviv, for a group of four tomorrow, with a Select a seating area row." onclick="bbImg(this.src)"><figcaption>A host&rsquo;s space, presented on the member&rsquo;s terms: who it suits and when, then where you&rsquo;ll sit.</figcaption></figure>
+          </div>
+        </div>
+<p class="bb-sublabel">Results</p>
+        <div class="bb-stats">
+          <div class="bb-stat"><b>200+</b><span>Hospitality partners, with enterprise customers including Wix, Next Insurance, and ironSource</span></div>
+          <div class="bb-stat"><b>$10M</b><span>Series A, March 2022, led by Pitango and Viola Ventures</span></div>
+          <div class="bb-stat"><b>5.0</b><span>App Store rating</span></div>
+        </div>
+      </section>
+      </div>
+
+      <!-- 05 BETTER.COM -->
+      <div class="hv-band ">
+      <section class="bb-case bb" id="better">
+        <p class="bb-num">05</p>
+        <h2 class="bb-h2">Better.com</h2>
+        <p class="bb-sub hv-beliefline">Don&rsquo;t say sorry. Give them the information.</p>
+        <p class="bb-meta">Mortgage and title &nbsp;&middot;&nbsp; 2020 &nbsp;&middot;&nbsp; Contract writer, Creative Studio</p>
+<dl class="bb-facts">
+          <dt>The problem</dt>
+          <dd>One of the most anxiety-inducing processes in American life, moved entirely online.</dd>
+          <dt>The decision</dt>
+          <dd class="lead">Error and delay states are the hardest copy in a mortgage flow. The customer is already worried, the news is rarely good, and the line has to stay calm without lying to them.</dd>
+          <dt>What I made</dt>
+          <dd>Contract writer with Better&rsquo;s in-house Creative Studio, working in Figma alongside design: onboarding, the loan application, document upload, rate lock, error states, and the emails in between. I also wrote the Settlement Services page.</dd>
+        </dl>
+
+        <p class="bb-sublabel">Three moments in the flow</p>
+        <div class="hv-trio">
+          <div><p class="ab-who">Document upload</p><p class="ab-line">&ldquo;This is the part most lenders make complicated. We&rsquo;re going to make it a checklist.&rdquo;</p><p class="ab-note">The step people dread most, turned into a list they can finish.</p></div>
+          <div><p class="ab-who">Rate lock</p><p class="ab-line">&ldquo;Your rate is locked. That means it won&rsquo;t change no matter what happens to the market while your loan is processing.&rdquo;</p><p class="ab-note">Not just that it happened, but what it means for them.</p></div>
+          <div><p class="ab-who">Underwriting delay</p><p class="ab-line">&ldquo;We didn&rsquo;t hear back from the underwriter. That&rsquo;s normal, we&rsquo;ll ping them again tomorrow.&rdquo;</p><p class="ab-note">Bad news, stated as normal, with the next step attached.</p></div>
+        </div>
+        <div class="bb-media">
+          <figure><img src="/images/better-settlement-hero.jpg" loading="lazy" alt="The Better Settlement Services page, headed We&rsquo;re making title insurance more efficient, with a Read our guide button beside an aerial photo of a neighborhood." onclick="bbImg(this.src)"><figcaption>Better Settlement Services. Title insurance shows up on the Loan Estimate as a service you can shop for, and most buyers have no idea what it is. The page explains it in the language of the form they had already seen.</figcaption></figure>
+        </div>
+      </section>
+      </div>
+
+      <!-- 06 LINCOLN -->
+      <div class="hv-band hv-tint">
+      <section class="bb-case bb" id="lincoln">
+        <p class="bb-num">06</p>
+        <h2 class="bb-h2">Lincoln</h2>
+        <p class="bb-sub hv-beliefline">Say what&rsquo;s true, and stop there.</p>
+        <p class="bb-meta">Lincoln.com and Lincoln Access Rewards &nbsp;&middot;&nbsp; Hudson Rouge (WPP) &nbsp;&middot;&nbsp; Creative Director, Copy</p>
+<dl class="bb-facts">
+          <dt>The problem</dt>
+          <dd>Keep one voice across Lincoln.com, four vehicle launches, CRM, and a loyalty program with dozens of partners, written by two offices and every agency partner.</dd>
+          <dt>The decision</dt>
+          <dd class="lead">Restraint and proof, not volume. Legal couldn&rsquo;t approve a range comparison with gas models, so the headline says only what was true.</dd>
+          <dt>What I made</dt>
+          <dd>The voice guidelines and templates, and a Lincoln brand voice model built on OpenAI so drafts from any team started on voice. I wrote the image alt text for every email and most Lincoln.com pages. I mentored the writers working in the voice and ran the writing critiques. I also wrote the whole of Lincoln Access Rewards, including the explanations of its many partners.</dd>
+        </dl>
+
+        <div class="bb-media">
+          <figure><img src="/images/lincoln/hybrid_vehicles.png" loading="lazy" alt="A Lincoln.com hybrid page headed The road goes further now., over a Lincoln SUV at night." onclick="bbImg(this.src)"><figcaption>Lincoln.com. The headline says only what Legal could approve, and it still sounds like Lincoln.</figcaption></figure>
+          <figure><img src="/images/lincoln/lar-partner-benefits.webp" loading="lazy" alt="The Lincoln Access Rewards page on Lincoln.com, headed Complements to Membership, with four partner benefit cards: Calm Membership, Fuel Rewards with Shell, SiriusXM, and TFL Live Event Tickets, each with a one-line description and a single action." onclick="bbImg(this.src)"><figcaption>Lincoln Access Rewards on Lincoln.com. Four partners, one pattern: what the member gets, in a line, then one action.</figcaption></figure>
+        </div>
+<p class="bb-sublabel">Results</p>
+        <div class="bb-stats">
+          <div class="bb-stat"><b>16 &rarr; 6</b><span>Lincoln.com in J.D. Power&rsquo;s Manufacturer Website Evaluation Study</span></div>
+          <div class="bb-stat"><b>9</b><span>Reward collections, dozens of partners, one voice</span></div>
+          <div class="bb-stat"><b>5 years</b><span>Leading the voice across two offices and every agency partner</span></div>
+        </div>
+      </section>
+      </div>
+
+      
 
       <div class="hv-band">
       <section class="bb-lane bb">
