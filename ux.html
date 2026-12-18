@@ -817,6 +817,33 @@
           <p class="ux-case-desc">One of the highest-traffic consumer websites in the United States. The existing site had accumulated years of copy written by different teams to different conventions. I replaced that accumulation with a system: vocabulary, nomenclature standards, and copy patterns governing navigation, product pages, onboarding, support, account management, and transactional messaging. Nobody opens a carrier app for pleasure. They open it to do one thing, and the writing either gets them through it or it does not.</p>
         </div>
         <figure class="ux-shot">
+          <img src="images/verizon-app.jpg" onclick="lbux(this.src)" width="1600" height="900" loading="lazy" decoding="async" alt="A hand holding a phone that shows the MyVerizon Data Hub. The headline reads You have plenty of data remaining for the month, above a dial showing 94 percent of data remaining.">
+          <figcaption>The Data Hub in the MyVerizon app. The headline answers the question people open it with: how much data do I have left.</figcaption>
+        </figure>
+
+        <div class="vz-rule">
+          <p class="vz-cap">One headline slot, filled by rule</p>
+          <div class="vz-pattern">Switch to a <b>[data limit]</b> data limit to save <b>[price difference]</b>/mo.</div>
+          <div class="vz-outs">
+            <div class="vz-out"><small>Medium plan</small><p>Switch to a 4 GB data limit to save $60/mo.</p></div>
+            <div class="vz-out"><small>Large plan</small><p>Switch to an 8 GB data limit to save $40/mo.</p></div>
+            <div class="vz-out vz-out--fixed"><small>Unlimited, fixed</small><p>Say goodbye to data limits with unlimited data.</p></div>
+          </div>
+          <p class="vz-note">Recreated from the copy spec below. The savings are calculated against the plan each customer is already on, so the same slot reads differently for different people. Unlimited is the one headline that stays fixed.</p>
+        </div>
+
+        <div class="vz-names">
+          <p class="vz-cap">One name, one plain benefit</p>
+          <dl>
+            <div class="row"><dt>Carryover Data</dt><dd>Keep what you don&rsquo;t use.</dd></div>
+            <div class="row"><dt>Data Boost</dt><dd>Buy more anytime.</dd></div>
+            <div class="row"><dt>Safety Mode</dt><dd>Never pay an overage.</dd></div>
+            <div class="row"><dt>Mobile hotspot</dt><dd>Stay connected.</dd></div>
+          </dl>
+          <p class="vz-note">The naming pattern on the plan cards: a feature name that stays the same everywhere, followed by one line saying what it does for you. Recreated from the copy spec below.</p>
+        </div>
+
+        <figure class="ux-shot">
           <img src="images/verizon-copy-spec-crop.webp" onclick="lbux(this.src)" width="1994" height="1386" loading="lazy" decoding="async" alt="A MyVerizon copy spec: the 8GB plan card reading Switch to an 8 GB data limit to save $40 a month, the unlimited plan screen reading Say goodbye to data limits with unlimited data, and an annotation column specifying the dynamic headline rule, the multi-line carousel, and the Continue action.">
           <figcaption>A copy spec, not a screenshot. Two plans, one headline slot, filled by rule against whatever the customer is already paying.</figcaption>
         </figure>
@@ -1201,6 +1228,23 @@
     .ux-problems a:hover .ux-problems-q { text-decoration: none; }
     .ux-problems a:hover .ux-problems-c { color: #86692C; }
     .ux-problems-l { order: 4; margin-top: 10px; font-family: 'DM Sans', system-ui, sans-serif; font-size: 12px; letter-spacing: 0.10em; text-transform: uppercase; color: #86692C; }
+
+    /* Verizon: recreated rule and naming visuals */
+    .vz-rule, .vz-names { margin: clamp(32px, 4vw, 56px) 0 0; }
+    .vz-cap { font-family: 'DM Sans', system-ui, sans-serif; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #86692C; margin: 0 0 14px; }
+    .vz-pattern { background: #1A1714; color: #F5F2EC; border-radius: 3px; padding: clamp(24px, 3.4vw, 44px); font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(24px, 3.2vw, 42px); line-height: 1.2; }
+    .vz-pattern b { font-weight: 500; font-style: italic; color: #C9A55A; border-bottom: 1px solid #C9A55A; }
+    .vz-outs { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(12px, 1.6vw, 22px); margin-top: 14px; }
+    .vz-out { background: #F5F2EC; border: 1px solid var(--rule); border-radius: 3px; padding: 20px 22px; }
+    .vz-out small { display: block; font-family: 'DM Sans', system-ui, sans-serif; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #86807A; margin-bottom: 10px; }
+    .vz-out p { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(21px, 2vw, 26px); line-height: 1.22; margin: 0; color: var(--ink); }
+    .vz-out--fixed p { color: #B3201F; }
+    .vz-note { font-family: 'DM Sans', system-ui, sans-serif; font-size: 13px; line-height: 1.6; color: #6E6862; margin: 12px 0 0; max-width: 680px; }
+    .vz-names dl { margin: 0; border-top: 1px solid var(--ink); }
+    .vz-names .row { display: grid; grid-template-columns: minmax(150px, 0.8fr) 1.6fr; gap: 20px; padding: 14px 0; border-bottom: 1px solid var(--rule); align-items: baseline; }
+    .vz-names dt { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(22px, 2.2vw, 28px); font-weight: 600; color: var(--ink); }
+    .vz-names dd { margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: clamp(19px, 1.8vw, 23px); color: var(--ink-light, #4A4540); }
+    @media (max-width: 760px) { .vz-outs { grid-template-columns: 1fr; } .vz-names .row { grid-template-columns: 1fr; gap: 2px; } }
 </style>
   <div id="ux-lb" onclick="this.classList.remove('open')"><img id="ux-lb-img" src="" alt=""></div>
   <script>
