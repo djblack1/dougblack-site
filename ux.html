@@ -704,7 +704,16 @@
     .ux-vz .ux-shot img { background: #F5F2EC; }
     .ux-more-head { padding: clamp(72px, 9vw, 128px) 0 clamp(8px, 1vw, 16px); scroll-margin-top: 24px; }
     .ux-more-h2 { font-size: clamp(34px, 4.4vw, 60px); margin-bottom: clamp(32px, 4vw, 56px); }
-  </style>
+  
+    /* Rule line: each case opens with the rule it taught me */
+    .ux-case-rule { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: clamp(24px, 3vw, 38px); line-height: 1.18; color: var(--ink); margin: 6px 0 18px; max-width: 28ch; }
+    .ux-feature .ux-case-rule { color: #C9A55A; }
+    /* Redline example inside a principle */
+    .ux-rl { display: block; margin-top: 14px; padding: 16px 18px; background: #F5F2EC; border: 1px solid var(--rule); border-radius: 3px; }
+    .ux-rl-was { display: block; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 18px; line-height: 1.35; color: #86807A; }
+    .ux-rl-was span { background: linear-gradient(#B8903A, #B8903A) no-repeat 0 58% / 100% 2px; }
+    .ux-rl-now { display: block; font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(21px, 2.2vw, 26px); line-height: 1.25; color: var(--ink); margin-top: 8px; }
+</style>
 <!-- Google tag (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-F7FDMVTG1S"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-F7FDMVTG1S');</script>
@@ -763,6 +772,21 @@
     </section>
 
 
+    <!-- ── HOW I WORK: process line and principles. Titled imperatives,
+         the same form as the Goldman principles. ── -->
+    <section class="ux-section">
+      <h2 class="ux-h2">How I work.</h2>
+      <p class="ux-body-text">Most projects start the same way: audit what exists, build the glossary, write the patterns, then the screens, test them in the flow, and write the guidelines so the work holds after I leave. Six principles sit underneath it.</p>
+      <ol class="ux-principles">
+        <li><span class="ux-principles-t">Meet them at the moment.</span><span class="ux-principles-b">The right words at the wrong step are the wrong words.</span><span class="ux-principles-p">Title insurance explained when closing costs come up. Each H&amp;R Block question saying why it mattered.</span></li>
+        <li><span class="ux-principles-t">Information, not apology.</span><span class="ux-principles-b">People who trust you with their money want to know what happened and what happens next. &ldquo;Sorry&rdquo; tells them neither.</span><span class="ux-rl"><span class="ux-rl-was"><span>We&rsquo;re sorry for the delay with your application.</span></span><span class="ux-rl-now">&ldquo;We didn&rsquo;t hear back from the underwriter. That&rsquo;s normal, we&rsquo;ll ping them again tomorrow.&rdquo;</span></span></li>
+        <li><span class="ux-principles-t">One thing, one name.</span><span class="ux-principles-b">Every project gets a glossary. If two words mean the same thing, people assume they mean two things.</span><span class="ux-principles-p">Verizon, Wickr, Evercore.</span></li>
+        <li><span class="ux-principles-t">Write the rule, not just the line.</span><span class="ux-principles-b">A good line fixes one screen. A good guideline fixes every screen written after it.</span><span class="ux-principles-p">Verizon&rsquo;s headline patterns, Goldman&rsquo;s design system, Lincoln&rsquo;s instruction set.</span></li>
+        <li><span class="ux-principles-t">Know who&rsquo;s reading, and who&rsquo;s paying.</span><span class="ux-principles-b">One product can need several vocabularies.</span><span class="ux-principles-p">Anywell&rsquo;s members, employers, and hosts. SoundCloud leading with what stayed free.</span></li>
+        <li><span class="ux-principles-t">Specific beats smooth.</span><span class="ux-principles-b">Generic copy reads fine and does nothing. Specific copy names the thing, the step, and what happens next.</span><span class="ux-principles-p">Most of grading AI writing is catching fluent lines that say nothing.</span></li>
+      </ol>
+    </section>
+
     <!-- ── SECTION 4: CASE STUDIES ─────────────────── -->
     <section class="ux-section" style="padding-bottom: 0;">
       <h2 class="ux-h2">The work.</h2>
@@ -781,6 +805,7 @@
       <div class="ux-ai-inner">
         <p class="ux-kicker"><span class="ux-kicker-n">01</span>Letting millions of people manage things themselves.</p>
         <h3 class="ux-case-client">Verizon Wireless</h3>
+        <p class="ux-case-rule">Settle the words before designing the screens.</p>
         <p class="ux-case-meta">Telecom &nbsp;&middot;&nbsp; Full redesign &nbsp;&middot;&nbsp; With AKQA<br>Role: Voice, tone, and language system across VerizonWireless.com and the MyVerizon app. Dynamic headlines were specified as patterns rather than finished lines, so the system could assemble them against whatever plan the customer already had.<br><em style="color:var(--amber);font-style:normal;">Webby Award Honoree, Mobile Sites and Apps, Services and Utilities, 2017</em></p>
         <div class="ux-vz-stats">
           <div><span class="ux-proof-number">113M</span><span class="ux-vz-label">Subscribers managing their own accounts</span></div>
@@ -804,6 +829,7 @@
       <div class="ux-case" id="anywell">
         <p class="ux-kicker"><span class="ux-kicker-n">02</span>Designing for the person when someone else is paying.</p>
         <h3 class="ux-case-client">Anywell</h3>
+        <p class="ux-case-rule">Speak to each audience in its own voice.</p>
         <p class="ux-case-meta">Workspace booking, app and web &nbsp;&middot;&nbsp; 2021&ndash;2022<br>Role: Sole writer. Every word in the member app, the website, the employer and host pages, and the App Store listing. I proposed the naming and the search categories, and we argued them out with the founders.</p>
         <p class="ux-claim">One person booked the seat, another provided it, and a third paid for it.</p>
         <div class="ux-case-cols ux-case-cols--single">
@@ -873,6 +899,7 @@
       <div class="ux-case ux-case--better" id="better">
         <p class="ux-kicker"><span class="ux-kicker-n">03</span>Asking people to trust you with their money.</p>
         <h3 class="ux-case-client">Better.com</h3>
+        <p class="ux-case-rule">Don&rsquo;t apologize. Be honest and informative.</p>
         <p class="ux-case-meta">Mortgage and title &nbsp;&middot;&nbsp; 2020<br>Role: Contract writer with Better&rsquo;s in-house Creative Studio. Product, UX, and brand copy, in Figma alongside design.</p>
         <p class="ux-claim">One of the most anxiety-inducing processes in American life, moved entirely online.</p>
         <div class="ux-case-cols ux-case-cols--single">
@@ -918,6 +945,7 @@
 
         <p class="ux-kicker"><span class="ux-kicker-n">04</span>Asking free listeners to start paying.</p>
         <h3 class="ux-case-client">SoundCloud Go</h3>
+        <p class="ux-case-rule">Lead with what stays free.</p>
         <p class="ux-case-meta">Music streaming &nbsp;&middot;&nbsp; 2015&ndash;2017<br>Role: First dedicated writer at the company. Brand voice, subscription product copy, and launch.</p>
         <p class="ux-claim">A paid tier launched to 175 million people who had never paid for anything.</p>
         <p class="ux-case-desc" style="margin-top:20px;">In the year Go launched, SoundCloud&rsquo;s revenue rose 89%, from &euro;26.6 million to &euro;50.3 million.</p>
@@ -950,6 +978,7 @@
         <p class="ux-kicker"><span class="ux-kicker-n">05</span>Teaching an AI model to write in a brand&rsquo;s voice.</p>
         <h2 class="ux-h2 ux-ai-h2">When AI writes the copy.</h2>
         <h3 class="ux-case-client">Lincoln</h3>
+        <p class="ux-case-rule">Write rules a model can follow.</p>
         <p class="ux-case-meta">Automotive &nbsp;&middot;&nbsp; 2021&ndash;2026 &nbsp;&middot;&nbsp; With Hudson Rouge<br>Role: Creative director and owner of the brand voice across two offices and every agency partner. Built the voice rules into a model; also evaluate model writing quality for a frontier AI lab.</p>
         <p class="ux-claim">A brand voice rewritten as rules a model can follow and a person can grade.</p>
         <div class="ux-case-cols">
@@ -1094,6 +1123,7 @@
       <!-- Goldman Sachs -->
       <div class="ux-case">
         <h3 class="ux-case-client">Goldman Sachs</h3>
+        <p class="ux-case-rule">A standard is only finished when someone else can follow it.</p>
         <p class="ux-case-meta">Private wealth management &nbsp;&middot;&nbsp; 2018&ndash;2020 &nbsp;&middot;&nbsp; NDA<br>Role: Voice architecture, tone guidelines, and copy standards for a platform serving clients with $10M or more in investable assets.</p>
         <p class="ux-claim">Design system language that holds up when no writer is in the room.</p>
         <div class="ux-case-cols">
@@ -1127,21 +1157,6 @@
       </div>
 
     </div><!-- /.ux-cases -->
-
-    <!-- ── HOW I WORK: process line and principles. Titled imperatives,
-         the same form as the Goldman principles. ── -->
-    <section class="ux-section">
-      <h2 class="ux-h2">How I work.</h2>
-      <p class="ux-body-text">Most projects start the same way: audit what exists, build the glossary, write the patterns, then the screens, test them in the flow, and write the guidelines so the work holds after I leave. Six principles sit underneath it.</p>
-      <ol class="ux-principles">
-        <li><span class="ux-principles-t">Meet them at the moment.</span><span class="ux-principles-b">The right words at the wrong step are the wrong words.</span><span class="ux-principles-p">Title insurance explained when closing costs come up. Each H&amp;R Block question saying why it mattered.</span></li>
-        <li><span class="ux-principles-t">Information, not apology.</span><span class="ux-principles-b">People who trust you with their money want to know what happened and what happens next. &ldquo;Sorry&rdquo; tells them neither.</span><span class="ux-principles-p">&ldquo;We didn&rsquo;t hear back from the underwriter. That&rsquo;s normal, we&rsquo;ll ping them again tomorrow.&rdquo;</span></li>
-        <li><span class="ux-principles-t">One thing, one name.</span><span class="ux-principles-b">Every project gets a glossary. If two words mean the same thing, people assume they mean two things.</span><span class="ux-principles-p">Verizon, Wickr, Evercore.</span></li>
-        <li><span class="ux-principles-t">Write the rule, not just the line.</span><span class="ux-principles-b">A good line fixes one screen. A good guideline fixes every screen written after it.</span><span class="ux-principles-p">Verizon&rsquo;s headline patterns, Goldman&rsquo;s design system, Lincoln&rsquo;s instruction set.</span></li>
-        <li><span class="ux-principles-t">Know who&rsquo;s reading, and who&rsquo;s paying.</span><span class="ux-principles-b">One product can need several vocabularies.</span><span class="ux-principles-p">Anywell&rsquo;s members, employers, and hosts. SoundCloud leading with what stayed free.</span></li>
-        <li><span class="ux-principles-t">Specific beats smooth.</span><span class="ux-principles-b">Generic copy reads fine and does nothing. Specific copy names the thing, the step, and what happens next.</span><span class="ux-principles-p">Most of grading AI writing is catching fluent lines that say nothing.</span></li>
-      </ol>
-    </section>
 
     <!-- ── SECTION 5: WHAT I ACTUALLY DO ───────────── -->
     <section class="ux-section ux-section-last">
