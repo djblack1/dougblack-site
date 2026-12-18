@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Voice Systems, Doug Black</title>
-  <meta name="description" content="How brand voice systems get built: persona and principles, terminology, surviving many hands, and writing rules a model can follow. Goldman Sachs, Verizon, AREA15, Lincoln, Better.com, SoundCloud, and Air Company.">
+  <meta name="description" content="Brand voice that sounds like itself, whoever is writing. How I build voice systems for Lincoln, AREA15, SoundCloud, Air Company, Goldman Sachs, Verizon, and Better.com, and write rules a model can follow.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
@@ -373,6 +373,42 @@
       .vs-figgrid { grid-template-columns:1fr; }
       .vs-fig--narrow { max-width:240px; }
     }
+
+    /* ---------- ANATOMY + RULE LINES + CLOSE ---------- */
+    .vs-entry { scroll-margin-top:24px; }
+    .vs-rule {
+      font-family:'Cormorant Garamond',Georgia,serif; font-style:italic; font-weight:400;
+      font-size:clamp(21px,2.4vw,31px); line-height:1.25; color:#86692C;
+      margin:0 0 18px; max-width:30ch; font-variant-numeric:lining-nums; text-wrap:balance;
+    }
+    .vs-anat { list-style:none; margin:clamp(8px,1vw,16px) 0 0; padding:0; display:grid; grid-template-columns:repeat(3,1fr); gap:0; border-top:1px solid var(--rule); }
+    .vs-anat-card { padding:26px 28px 30px 0; border-bottom:1px solid var(--rule); display:flex; flex-direction:column; }
+    .vs-anat-card:nth-child(3n+2), .vs-anat-card:nth-child(3n) { padding-left:28px; border-left:1px solid var(--rule); }
+    .vs-anat-n { font-family:'DM Sans',system-ui,sans-serif; font-size:11px; letter-spacing:0.18em; color:#86692C; margin:0 0 14px; }
+    .vs-anat-name { font-family:'Cormorant Garamond',Georgia,serif; font-size:clamp(28px,3vw,40px); font-weight:600; line-height:1.05; letter-spacing:-0.01em; color:var(--ink); margin:0 0 12px; }
+    .vs-anat-line { font-family:'DM Sans',system-ui,sans-serif; font-size:16px; line-height:1.55; color:var(--ink-light); margin:0 0 20px; max-width:24ch; }
+    .vs-anat-link { margin-top:auto; font-family:'DM Sans',system-ui,sans-serif; font-size:13px; font-weight:500; color:var(--amber); text-decoration:none; }
+    .vs-anat-link i { font-style:normal; color:#6E6862; font-weight:400; margin-right:4px; }
+    .vs-anat-link:hover { text-decoration:underline; }
+    @media (max-width:860px) {
+      .vs-anat { grid-template-columns:1fr 1fr; }
+      .vs-anat-card, .vs-anat-card:nth-child(3n+2), .vs-anat-card:nth-child(3n) { padding:24px 20px 26px 0; border-left:0; }
+      .vs-anat-card:nth-child(even) { padding-left:20px; border-left:1px solid var(--rule); }
+    }
+    @media (max-width:520px) {
+      .vs-anat-name { font-size:26px; }
+      .vs-anat-line { font-size:15px; }
+      .vs-anat-card, .vs-anat-card:nth-child(even) { padding-top:20px; padding-bottom:22px; }
+      .vs-anat-card:nth-child(even) { padding-left:16px; }
+      .vs-anat-card:nth-child(odd) { padding-right:16px; }
+    }
+    .vs-act--deep .vs-rule, .vs-act--cream .vs-rule { color:#86692C; }
+    .vs-close-line {
+      font-family:'Cormorant Garamond',Georgia,serif; font-weight:400;
+      font-size:clamp(28px,4.2vw,56px); line-height:1.15; letter-spacing:-0.01em;
+      color:#F2EDE3; margin:clamp(48px,6vw,88px) 0 0; padding-top:clamp(32px,4vw,56px);
+      border-top:1px solid #3A3733; max-width:26ch; text-wrap:balance;
+    }
   </style>
 <!-- Google tag (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-F7FDMVTG1S"></script>
@@ -405,56 +441,88 @@
       <header class="vs-hero">
         <div class="vs-hero-grid">
           <div>
-            <h1 class="vs-hero-h1">Brand voice systems.</h1>
-            <p class="vs-hero-sub">These are the rules behind the headline: what a brand says, how it says it, and what it never does. I write them so the writers who come after me land in the same place, and the thousandth line still sounds like the same brand as the first.</p>
+            <h1 class="vs-hero-h1">Brand voice that sounds like itself, whoever is writing.</h1>
+            <p class="vs-hero-sub">I write the rules behind the headline: who the brand is, how it sounds, and what it never says. Then I write them so other writers, and now models, can follow them without me.</p>
           </div>
           <div class="vs-stats">
-            <div class="vs-stat"><p class="vs-stat-num">6</p><p class="vs-stat-label">Voice systems, each one started from nothing</p></div>
-            <div class="vs-stat"><p class="vs-stat-num">7</p><p class="vs-stat-label">Industries, from institutional finance to live entertainment</p></div>
-            <div class="vs-stat"><p class="vs-stat-num">2</p><p class="vs-stat-label">Written twice, once for people and once for an AI model</p></div>
+            <div class="vs-stat"><p class="vs-stat-num">5</p><p class="vs-stat-label">Years owning one brand&rsquo;s voice, Lincoln</p></div>
+            <div class="vs-stat"><p class="vs-stat-num">40+</p><p class="vs-stat-label">Venues, one voice, AREA15</p></div>
+            <div class="vs-stat"><p class="vs-stat-num">113M</p><p class="vs-stat-label">Verizon subscribers, one vocabulary</p></div>
           </div>
         </div>
       </header>
     </div>
 
-    <!-- ═══ ACT ONE, on cream ═════════════════════════════════════
-         The client is the heading, the method is the subhead. Each
-         block: name, method label, 80 words maximum, one piece of
-         evidence, a link where a fuller telling exists. ═════════ -->
-    <section class="vs-act vs-act--cream">
+    <!-- ═══ ANATOMY, on cream ═════════════════════════════════════
+         Six parts, each linked to the case that shows it best. ═════ -->
+    <section class="vs-act vs-act--cream vs-anatomy">
       <div class="vs-container">
-        <p class="vs-act-label">Act one</p>
-        <h2 class="vs-act-title">What goes in one.</h2>
-        <p class="vs-act-line">No two voice systems are the same. The structure always is.</p>
+        <p class="vs-act-label">The method</p>
+        <h2 class="vs-act-title">Anatomy of a voice.</h2>
+        <p class="vs-act-line">Six parts, the same in every system I write.</p>
+        <ol class="vs-anat">
+          <li class="vs-anat-card">
+            <span class="vs-anat-n">01</span>
+            <h3 class="vs-anat-name">Persona</h3>
+            <p class="vs-anat-line">Who the brand is when it talks.</p>
+            <a class="vs-anat-link" href="#goldman"><i>Shown in</i> Goldman Sachs &darr;</a>
+          </li>
+          <li class="vs-anat-card">
+            <span class="vs-anat-n">02</span>
+            <h3 class="vs-anat-name">Principles</h3>
+            <p class="vs-anat-line">The beliefs every line answers to.</p>
+            <a class="vs-anat-link" href="#goldman"><i>Shown in</i> Goldman Sachs &darr;</a>
+          </li>
+          <li class="vs-anat-card">
+            <span class="vs-anat-n">03</span>
+            <h3 class="vs-anat-name">Vocabulary</h3>
+            <p class="vs-anat-line">The words we use, and the ones we never do.</p>
+            <a class="vs-anat-link" href="#verizon"><i>Shown in</i> Verizon &darr;</a>
+          </li>
+          <li class="vs-anat-card">
+            <span class="vs-anat-n">04</span>
+            <h3 class="vs-anat-name">Tone</h3>
+            <p class="vs-anat-line">How the voice shifts with the moment.</p>
+            <a class="vs-anat-link" href="#better"><i>Shown in</i> Better.com &darr;</a>
+          </li>
+          <li class="vs-anat-card">
+            <span class="vs-anat-n">05</span>
+            <h3 class="vs-anat-name">Patterns</h3>
+            <p class="vs-anat-line">The constructions that repeat.</p>
+            <a class="vs-anat-link" href="#verizon"><i>Shown in</i> Verizon &darr;</a>
+          </li>
+          <li class="vs-anat-card">
+            <span class="vs-anat-n">06</span>
+            <h3 class="vs-anat-name">Guardrails</h3>
+            <p class="vs-anat-line">What never ships.</p>
+            <a class="vs-anat-link" href="#models"><i>Shown in</i> Lincoln and AREA15 &darr;</a>
+          </li>
+        </ol>
+      </div>
+    </section>
 
-        <div class="vs-entry">
-          <h3 class="vs-client">Verizon</h3>
-          <p class="vs-part">Terminology and nomenclature</p>
-          <p class="vs-body">At AKQA I replaced years of conflicting convention across VerizonWireless.com and the MyVerizon app with one vocabulary and one set of copy patterns, for a service with 113 million subscribers.</p>
-          <!-- The three names are the real labels that shipped. Do not
-               paraphrase or re-capitalize them. -->
-          <p class="vs-names">Keep what you don't use with Carryover Data.<br>Buy more anytime with Data Boost.<br>Never pay an overage with Safety Mode.</p>
-          <p class="vs-note">One construction, so a customer who learns one can predict the next.</p>
-          <figure class="vs-fig">
-            <img class="zoomable" tabindex="0" onclick="lb(this.src, this.alt)" src="../images/verizon-app.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="A hand holding a phone showing the MyVerizon data hub, headed You have plenty of data remaining for the month, above a dial reading 94 percent.">
-          </figure>
-        </div>
+    <!-- ═══ THE BRAND WORK, on the deeper warm ground ═════════════ -->
+    <section class="vs-act vs-act--deep">
+      <div class="vs-container">
+        <p class="vs-act-label">The brand work</p>
+        <h2 class="vs-act-title">One voice, across a brand.</h2>
+        <p class="vs-act-line">A voice system earns its keep where most style guides break.</p>
 
-        <div class="vs-entry">
-          <h3 class="vs-client">Goldman Sachs</h3>
-          <p class="vs-part">The persona and the principles</p>
-          <p class="vs-body">Embedded at the firm's headquarters across two engagements, writing the voice guidelines for a Private Wealth platform serving clients with $10M or more in investable assets. A voice system starts with deciding who the brand is when it talks, then turning that into rules somebody else can apply without asking.</p>
-          <p class="vs-pull">&ldquo;Financial tools are rarely simple. But they can always be clear.&rdquo;</p>
-          <p class="vs-attrib">A principle I wrote, published at design.gs.com, February 2020</p>
+        <div id="lincoln" class="vs-entry">
+          <h3 class="vs-client">Lincoln</h3>
+          <p class="vs-rule">Say what&rsquo;s true, and stop there.</p>
+          <p class="vs-part">Many hands</p>
+          <p class="vs-body">Five years owning one brand's voice across two offices, every agency partner, and every market, through four vehicle launches and the brand's centennial. A voice system only works when completely different people apply it the exact same way.</p>
           <figure class="vs-fig vs-fig--mid">
-            <img class="zoomable" tabindex="0" onclick="lb(this.src, this.alt)" src="../images/goldman/gs-foundation-writing-guidelines.webp" width="1180" height="760" loading="lazy" decoding="async" alt="A Foundation page of the Goldman Sachs design system. The left sidebar lists Accessibility, Color System, Dark Mode, Design System Concepts, Elevation, Iconography, Imagery, Interaction States, Layout, Mobile, Spacing, Typography, and Writing Guidelines.">
-            <figcaption>Writing Guidelines sat in the Foundation nav, beside color, typography, and spacing.</figcaption>
+            <img class="zoomable" tabindex="0" onclick="lb(this.src, this.alt)" src="../images/lincoln/hybrid_vehicles.png" loading="lazy" decoding="async" alt="A Lincoln hybrid vehicles page headed The road goes further now, above a line about Lincoln hybrids offering the most dynamic and advanced performance.">
+            <figcaption>Lincoln.com. A dealer in another market, working from the same guidelines, lands in the same place.</figcaption>
           </figure>
-          <p class="vs-more"><a href="/work/goldman-sachs">The full Goldman Sachs case &rarr;</a></p>
+          <p class="vs-more"><a href="/work/lincoln">The full Lincoln case &rarr;</a></p>
         </div>
 
-        <div class="vs-entry">
+        <div id="area15" class="vs-entry">
           <h3 class="vs-client">AREA15</h3>
+          <p class="vs-rule">One place, forty venues, one sound.</p>
           <p class="vs-part">One voice across many brands</p>
           <p class="vs-body">Thirty-five acres and forty-plus venues off the Las Vegas Strip, each venue its own brand, all required to sound like one place. Sole writer, thirty pages in ten weeks, no voice guide in existence on arrival. The tone has to hold, even when the subject changes every few hundred words.</p>
           <!-- This is the 700px reference capture, not the full-width
@@ -466,29 +534,58 @@
           <p class="vs-more"><a href="/work/area15">The full AREA15 case &rarr;</a></p>
         </div>
 
+        <div id="soundcloud-air-company" class="vs-entry">
+          <h3 class="vs-client">SoundCloud and Air Company</h3>
+          <p class="vs-rule">Build the voice before there&rsquo;s a brief.</p>
+          <p class="vs-part">A blank page</p>
+          <p class="vs-body">SoundCloud hired me as the first dedicated writer in the company’s history. Air Company had a novel technology, a luxury vodka, and nothing in between. Six times now I’ve built the voice from the ground up, with no brief and high stakes.</p>
+          <figure class="vs-fig vs-fig--mid">
+            <img class="zoomable" tabindex="0" onclick="lb(this.src, this.alt)" src="../images/airco/airco-back-label.webp" width="1799" height="1546" loading="lazy" decoding="async" alt="The back label of an Air Co. vodka bottle, headed Batch No 07, Made by Staff, Vodka made from air, water and sun, above a paragraph beginning The bottle you're holding contains the world's most sustainable vodka.">
+            <figcaption>Air Company. Two hundred words on the back of a bottle, which is a useful test of whether a voice holds up without an interface around it.</figcaption>
+          </figure>
+        </div>
+
       </div>
     </section>
 
-    <!-- ═══ ACT TWO, on the deeper warm ground ═══════════════════ -->
-    <section class="vs-act vs-act--deep">
+    <!-- ═══ THE PRODUCT WORK, on cream ════════════════════════════ -->
+    <section class="vs-act vs-act--cream">
       <div class="vs-container">
-        <p class="vs-act-label">Act two</p>
-        <h2 class="vs-act-title">The hard cases.</h2>
-        <p class="vs-act-line">A voice system earns its keep where most style guides break.</p>
+        <p class="vs-act-label">The product work</p>
+        <h2 class="vs-act-title">One voice, inside a product.</h2>
+        <p class="vs-act-line">Interfaces repeat. The voice has to hold every time.</p>
 
-        <div class="vs-entry">
-          <h3 class="vs-client">Lincoln</h3>
-          <p class="vs-part">Many hands</p>
-          <p class="vs-body">Five years owning one brand's voice across two offices, every agency partner, and every market, through four vehicle launches and the brand's centennial. A voice system only works when completely different people apply it the exact same way.</p>
+        <div id="goldman" class="vs-entry">
+          <h3 class="vs-client">Goldman Sachs</h3>
+          <p class="vs-rule">A standard is only finished when someone else can follow it.</p>
+          <p class="vs-part">The persona and the principles</p>
+          <p class="vs-body">Embedded at the firm's headquarters across two engagements, writing the voice guidelines for a Private Wealth platform serving clients with $10M or more in investable assets. A voice system starts with deciding who the brand is when it talks, then turning that into rules somebody else can apply without asking.</p>
+          <p class="vs-pull">&ldquo;Financial tools are rarely simple. But they can always be clear.&rdquo;</p>
+          <p class="vs-attrib">A principle I wrote, published at design.gs.com, February 2020</p>
           <figure class="vs-fig vs-fig--mid">
-            <img class="zoomable" tabindex="0" onclick="lb(this.src, this.alt)" src="../images/lincoln/hybrid_vehicles.png" loading="lazy" decoding="async" alt="A Lincoln hybrid vehicles page headed The road goes further now, above a line about Lincoln hybrids offering the most dynamic and advanced performance.">
-            <figcaption>Lincoln.com. A dealer in another market, working from the same guidelines, lands in the same place.</figcaption>
+            <img class="zoomable" tabindex="0" onclick="lb(this.src, this.alt)" src="../images/goldman/gs-foundation-writing-guidelines.webp" width="1180" height="760" loading="lazy" decoding="async" alt="A Foundation page of the Goldman Sachs design system. The left sidebar lists Accessibility, Color System, Dark Mode, Design System Concepts, Elevation, Iconography, Imagery, Interaction States, Layout, Mobile, Spacing, Typography, and Writing Guidelines.">
+            <figcaption>Writing Guidelines sat in the Foundation nav, beside color, typography, and spacing.</figcaption>
           </figure>
-          <p class="vs-more"><a href="/work/lincoln">The full Lincoln case &rarr;</a></p>
+          <p class="vs-more"><a href="/work/goldman-sachs">The full Goldman Sachs case &rarr;</a></p>
         </div>
 
-        <div class="vs-entry">
+        <div id="verizon" class="vs-entry">
+          <h3 class="vs-client">Verizon</h3>
+          <p class="vs-rule">Settle the words before designing the screens.</p>
+          <p class="vs-part">Terminology and nomenclature</p>
+          <p class="vs-body">At AKQA I replaced years of conflicting convention across VerizonWireless.com and the MyVerizon app with one vocabulary and one set of copy patterns, for a service with 113 million subscribers.</p>
+          <!-- The three names are the real labels that shipped. Do not
+               paraphrase or re-capitalize them. -->
+          <p class="vs-names">Keep what you don't use with Carryover Data.<br>Buy more anytime with Data Boost.<br>Never pay an overage with Safety Mode.</p>
+          <p class="vs-note">One construction, so a customer who learns one can predict the next.</p>
+          <figure class="vs-fig">
+            <img class="zoomable" tabindex="0" onclick="lb(this.src, this.alt)" src="../images/verizon-app.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="A hand holding a phone showing the MyVerizon data hub, headed You have plenty of data remaining for the month, above a dial reading 94 percent.">
+          </figure>
+        </div>
+
+        <div id="better" class="vs-entry">
           <h3 class="vs-client">Better.com</h3>
+          <p class="vs-rule">Don&rsquo;t apologize. Be honest and informative.</p>
           <p class="vs-part">Bad news</p>
           <p class="vs-body">Onboarding, loan application flows, and the error and delay states inside a mortgage application. Most voice guides specify how a brand sounds when things go well. They are quieter on what happens when the news is bad.</p>
           <div class="vs-split">
@@ -502,31 +599,21 @@
           </div>
         </div>
 
-        <div class="vs-entry">
-          <h3 class="vs-client">SoundCloud and Air Company</h3>
-          <p class="vs-part">A blank page</p>
-          <p class="vs-body">SoundCloud hired me as the first dedicated writer in the company’s history. Air Company had a novel technology, a luxury vodka, and nothing in between. Six times now I’ve built the voice from the ground up, with no brief and high stakes.</p>
-          <figure class="vs-fig vs-fig--mid">
-            <img class="zoomable" tabindex="0" onclick="lb(this.src, this.alt)" src="../images/airco/airco-back-label.webp" width="1799" height="1546" loading="lazy" decoding="async" alt="The back label of an Air Co. vodka bottle, headed Batch No 07, Made by Staff, Vodka made from air, water and sun, above a paragraph beginning The bottle you're holding contains the world's most sustainable vodka.">
-            <figcaption>Air Company. Two hundred words on the back of a bottle, which is a useful test of whether a voice holds up without an interface around it.</figcaption>
-          </figure>
-        </div>
-
       </div>
     </section>
 
-    <!-- ═══ ACT THREE, on the dark ground ════════════════════════
-         Method only. No Lincoln or AREA15 rules, vocabulary, or
-         guardrails. The diagram's example rule is invented. ════ -->
+    <!-- ═══ MODELS, on the dark ground. Method only: no Lincoln or
+         AREA15 rules, vocabulary, or guardrails. The diagram's example
+         rule is invented. ═════════════════════════════════════════ -->
     <section class="vs-act vs-act--dark">
       <div class="vs-container">
-        <p class="vs-act-label">Act three</p>
-        <h2 class="vs-act-title">Writing systems for machines.</h2>
+        <p class="vs-act-label">The models</p>
+        <h2 class="vs-act-title">Rules a model can follow.</h2>
         <p class="vs-act-line">What changes when the audience is not a person? Everything that was left to judgment.</p>
 
-        <div class="vs-entry">
+        <div id="models" class="vs-entry">
           <h3 class="vs-client">Lincoln and AREA15</h3>
-          <p class="vs-part">Rules a model can follow</p>
+          <p class="vs-part">Voice as an instruction set</p>
           <p class="vs-body">A guideline written for a person and one written for a model are never the same. On Lincoln and AREA15, I built the voice and style rules into a working model as an instruction set, with a strict and growing list of guardrails, so product owners who were not writers could draft on brand. Nothing reached the client without a writer reading it first.</p>
 
           <figure class="voice-diagram">
@@ -583,7 +670,7 @@
         <div class="vs-entry vs-entry--last">
           <h3 class="vs-client">Model evaluation</h3>
           <p class="vs-part">Writing the standard, then testing it</p>
-          <p class="vs-body">I evaluate model writing quality for a frontier AI lab. Writing the standard and then grading against it changes how the standard gets written. A rule precise enough for a model to follow exposes every place the human version was vague and got away with it.</p>
+          <p class="vs-body">I evaluate model writing quality for a frontier AI lab. Writing the standard and then grading against it changes how the standard gets written.</p>
           <div class="vs-ba">
             <div>
               <p class="vs-pull vs-pull--sm">&ldquo;Too clinical.&rdquo;</p>
@@ -594,6 +681,7 @@
               <p class="vs-attrib">A rule an engineer can build against</p>
             </div>
           </div>
+          <p class="vs-close-line">A rule precise enough for a model to follow exposes every place the human version was vague.</p>
         </div>
 
       </div>
@@ -601,7 +689,7 @@
 
     <div class="vs-container">
       <div class="vs-footer-cta">
-        <a href="../index.html">See the brand work →</a><span class="vs-cta-sep">·</span>
+        <a href="../index.html">See the voice in use →</a><span class="vs-cta-sep">·</span>
         <a href="../about.html">About me →</a><span class="vs-cta-sep">·</span>
         <a href="mailto:dougblack1@gmail.com">Let's talk →</a>
       </div>
