@@ -793,10 +793,10 @@
       <ol class="ux-problems">
         <li><a href="#verizon"><span class="ux-problems-n">01</span><span class="ux-problems-q">Letting millions of people manage things themselves.</span><span class="ux-problems-c">Verizon</span></a></li>
         <li><a href="#anywell"><span class="ux-problems-n">02</span><span class="ux-problems-q">Designing for the person when someone else is paying.</span><span class="ux-problems-c">Anywell</span></a></li>
-        <li><a href="#better"><span class="ux-problems-n">03</span><span class="ux-problems-q">Asking people to trust you with their money.</span><span class="ux-problems-c">Better.com</span></a></li>
+        <li><a href="#better"><span class="ux-problems-n">03</span><span class="ux-problems-q">Keeping cautious people informed through the biggest purchase of their lives.</span><span class="ux-problems-c">Better.com</span></a></li>
         <li><a href="#soundcloud"><span class="ux-problems-n">04</span><span class="ux-problems-q">Asking free listeners to start paying.</span><span class="ux-problems-c">SoundCloud Go</span></a></li>
-        <li><a href="#lincoln"><span class="ux-problems-n">05</span><span class="ux-problems-q">Teaching an AI model to write in a brand&rsquo;s voice.</span><span class="ux-problems-c">Lincoln</span></a></li>
-        <li><a href="#more"><span class="ux-problems-n">06</span><span class="ux-problems-q">Making unfamiliar choices easy to follow.</span><span class="ux-problems-c">American Express, Wickr, Kashiyama, and H&amp;R Block</span></a></li>
+        <li><a href="#lincoln"><span class="ux-problems-n">05</span><span class="ux-problems-q">Turning a brand voice into rules an AI model can follow.</span><span class="ux-problems-c">Lincoln</span></a></li>
+        <li><a href="#more"><span class="ux-problems-n">06</span><span class="ux-problems-q">Explaining complicated decisions at the moment people make them.</span><span class="ux-problems-l">American Express &middot; Wickr &middot; Kashiyama &middot; H&amp;R Block</span><span class="ux-problems-c">More product work</span></a></li>
       </ol>
     </section>
 
@@ -897,7 +897,7 @@
     <div class="ux-cases">
       <!-- Better.com -->
       <div class="ux-case ux-case--better" id="better">
-        <p class="ux-kicker"><span class="ux-kicker-n">03</span>Asking people to trust you with their money.</p>
+        <p class="ux-kicker"><span class="ux-kicker-n">03</span>Keeping cautious people informed through the biggest purchase of their lives.</p>
         <h3 class="ux-case-client">Better.com</h3>
         <p class="ux-case-rule">Don&rsquo;t apologize. Be honest and informative.</p>
         <p class="ux-case-meta">Mortgage and title &nbsp;&middot;&nbsp; 2020<br>Role: Contract writer with Better&rsquo;s in-house Creative Studio. Product, UX, and brand copy, in Figma alongside design.</p>
@@ -975,7 +975,7 @@
          written for this page. The AI client stays unnamed (NDA). -->
     <section class="ux-ai" id="lincoln">
       <div class="ux-ai-inner">
-        <p class="ux-kicker"><span class="ux-kicker-n">05</span>Teaching an AI model to write in a brand&rsquo;s voice.</p>
+        <p class="ux-kicker"><span class="ux-kicker-n">05</span>Turning a brand voice into rules an AI model can follow.</p>
         <h2 class="ux-h2 ux-ai-h2">When AI writes the copy.</h2>
         <h3 class="ux-case-client">Lincoln</h3>
         <p class="ux-case-rule">Write rules a model can follow.</p>
@@ -1023,7 +1023,7 @@
 
 
       <div class="ux-more-head" id="more">
-        <p class="ux-kicker"><span class="ux-kicker-n">06</span>Making unfamiliar choices easy to follow.</p>
+        <p class="ux-kicker"><span class="ux-kicker-n">06</span>Explaining complicated decisions at the moment people make them.</p>
         <h2 class="ux-h2 ux-more-h2">More product work.</h2>
       </div>
       <div class="ux-more">
@@ -1192,7 +1192,16 @@
     #ux-lb{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.93);z-index:9999;cursor:zoom-out;align-items:center;justify-content:center;}
     #ux-lb.open{display:flex;}
     #ux-lb img{max-width:90vw;max-height:90vh;object-fit:contain;}
-  </style>
+  
+    /* Index: client name leads, the problem sits beneath it */
+    .ux-problems a { display: flex; flex-direction: column; }
+    .ux-problems-n { order: 1; }
+    .ux-problems-c { order: 2; margin: 0 0 6px; font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(28px, 3.4vw, 42px); font-weight: 600; line-height: 1.1; letter-spacing: 0; text-transform: none; color: var(--ink); }
+    .ux-problems-q { order: 3; font-style: italic; font-size: clamp(18px, 1.8vw, 22px); line-height: 1.35; color: var(--ink-light, #4A4540); }
+    .ux-problems a:hover .ux-problems-q { text-decoration: none; }
+    .ux-problems a:hover .ux-problems-c { color: #86692C; }
+    .ux-problems-l { order: 4; margin-top: 10px; font-family: 'DM Sans', system-ui, sans-serif; font-size: 12px; letter-spacing: 0.10em; text-transform: uppercase; color: #86692C; }
+</style>
   <div id="ux-lb" onclick="this.classList.remove('open')"><img id="ux-lb-img" src="" alt=""></div>
   <script>
     function lbux(src){document.getElementById('ux-lb-img').src=src;document.getElementById('ux-lb').classList.add('open');}
