@@ -409,6 +409,52 @@
       color:#F2EDE3; margin:clamp(48px,6vw,88px) 0 0; padding-top:clamp(32px,4vw,56px);
       border-top:1px solid #3A3733; max-width:26ch; text-wrap:balance;
     }
+
+    /* ---------- CASE VISUALS (type-led where screenshots were weak) ---------- */
+    .vs-fig--wide { max-width:960px; }
+    .vs-duo { display:grid; grid-template-columns:1fr 1fr; gap:14px; max-width:960px; margin:14px 0 0; }
+    .vs-duo .vs-fig { margin:0; }
+    .vs-duo .vs-fig img { aspect-ratio:16/9; height:auto; object-fit:cover; object-position:left center; }
+    .vs-cap { font-family:'DM Sans',system-ui,sans-serif; font-size:13px; line-height:1.6; color:#6E6862; margin:12px 0 clamp(28px,3.5vw,44px); max-width:62ch; }
+    .vs-venues { list-style:none; margin:14px 0 0; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:0; max-width:960px; border-top:1px solid #CFC8B8; }
+    .vs-venues li { padding:22px 28px 24px 0; border-bottom:1px solid #CFC8B8; }
+    .vs-venues li:nth-child(even) { padding-left:28px; padding-right:0; border-left:1px solid #CFC8B8; }
+    .vs-venues span { font-family:'DM Sans',system-ui,sans-serif; font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:#86692C; display:block; margin:0 0 10px; }
+    .vs-venues p { font-family:'Cormorant Garamond',Georgia,serif; font-size:clamp(19px,2vw,25px); line-height:1.3; color:var(--ink); margin:0; }
+    .vs-cascade { background:#1A1714; color:#F5F2EC; padding:clamp(24px,3.5vw,48px); border-radius:3px; margin:clamp(28px,3.5vw,44px) 0 0; max-width:960px; }
+    .vs-step { display:grid; grid-template-columns:150px 1fr; gap:20px; align-items:baseline; padding:20px 0; }
+    .vs-step + .vs-step { border-top:1px solid #3A352F; }
+    .vs-step:nth-child(2) { margin-left:clamp(0px,3vw,40px); }
+    .vs-step:nth-child(3) { margin-left:clamp(0px,6vw,80px); }
+    .vs-step:nth-child(4) { margin-left:clamp(0px,9vw,120px); }
+    .vs-step dt { font-family:'DM Sans',system-ui,sans-serif; font-size:12px; letter-spacing:0.14em; text-transform:uppercase; color:#C9A55A; margin:0; }
+    .vs-step dd { margin:0; font-family:'Cormorant Garamond',Georgia,serif; line-height:1.12; color:#F5F2EC; font-size:clamp(28px,3.6vw,46px); }
+    .vs-step:nth-child(1) dd, .vs-step:nth-child(3) dd { font-style:italic; }
+    .vs-step:nth-child(4) dd { color:#C9A55A; }
+    .vs-step dd small { display:block; font-family:'DM Sans',system-ui,sans-serif; font-style:normal; font-size:13px; line-height:1.5; color:#A8A194; margin-top:8px; }
+    .vs-lex { margin:clamp(28px,3.5vw,44px) 0 0; max-width:820px; border-top:1px solid #CFC8B8; }
+    .vs-lex > div { display:grid; grid-template-columns:minmax(150px,260px) 1fr; gap:8px 28px; align-items:baseline; padding:18px 0; border-bottom:1px solid #CFC8B8; }
+    .vs-lex dt { font-family:'DM Sans',system-ui,sans-serif; font-size:12px; letter-spacing:0.14em; text-transform:uppercase; color:#86692C; margin:0; }
+    .vs-lex dd { margin:0; font-family:'Cormorant Garamond',Georgia,serif; font-size:clamp(24px,3vw,38px); line-height:1.15; color:var(--ink); }
+    .vs-lex + .vs-note { margin-top:18px; }
+    .vs-pat { background:#1A1714; border-radius:3px; padding:clamp(24px,3.5vw,44px); margin:clamp(28px,3.5vw,44px) 0 0; max-width:820px; }
+    .vs-pat-k { font-family:'DM Sans',system-ui,sans-serif; font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:#C9A55A; margin:0 0 14px; }
+    .vs-pat-l { font-family:'Cormorant Garamond',Georgia,serif; font-size:clamp(26px,3.4vw,44px); line-height:1.15; color:#F5F2EC; margin:0 0 14px; }
+    .vs-pat-l b { font-weight:600; color:#C9A55A; border-bottom:1px solid #C9A55A; }
+    .vs-pat-c { font-family:'DM Sans',system-ui,sans-serif; font-size:13px; line-height:1.6; color:#A8A194; margin:0; max-width:56ch; }
+    .vs-rl { margin:clamp(28px,3.5vw,44px) 0 0; max-width:820px; padding:clamp(24px,3.5vw,44px); background:#fff; border:1px solid #E3DDCF; border-radius:3px; }
+    .vs-rl-k { font-family:'DM Sans',system-ui,sans-serif; font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:#6E6862; margin:0 0 8px; }
+    .vs-rl-no { font-family:'DM Sans',system-ui,sans-serif; font-size:18px; color:#6E6862; text-decoration:line-through; text-decoration-color:#C9A55A; text-decoration-thickness:2px; margin:0 0 30px; }
+    .vs-rl-yes { font-family:'Cormorant Garamond',Georgia,serif; font-size:clamp(26px,3.4vw,42px); line-height:1.2; color:var(--ink); margin:0 0 22px; }
+    .vs-rl-c { font-family:'DM Sans',system-ui,sans-serif; font-size:13px; color:#6E6862; margin:0; }
+    @media (max-width:820px) {
+      .vs-step { grid-template-columns:1fr; gap:6px; margin-left:0 !important; }
+      .vs-lex > div { grid-template-columns:1fr; }
+    }
+    @media (max-width:640px) {
+      .vs-duo, .vs-venues { grid-template-columns:1fr; }
+      .vs-venues li, .vs-venues li:nth-child(even) { padding:20px 0; border-left:0; }
+    }
   </style>
 <!-- Google tag (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-F7FDMVTG1S"></script>
@@ -525,12 +571,16 @@
           <p class="vs-rule">One place, forty venues, one sound.</p>
           <p class="vs-part">One voice across many brands</p>
           <p class="vs-body">Thirty-five acres and forty-plus venues off the Las Vegas Strip, each venue its own brand, all required to sound like one place. Sole writer, thirty pages in ten weeks, no voice guide in existence on arrival. The tone has to hold, even when the subject changes every few hundred words.</p>
-          <!-- This is the 700px reference capture, not the full-width
-               recapture the brief asked for. Held at its native width so it
-               renders sharp; swap in a larger grab and drop .vs-fig--mid. -->
-          <figure class="vs-fig vs-fig--mid">
-            <img class="zoomable" tabindex="0" onclick="lb(this.src, this.alt)" src="../images/area15-experiences-grid.webp" width="700" height="632" loading="lazy" decoding="async" alt="Four AREA15 experience cards side by side: Eye Dropper, a psychedelic drop ride; Interstellar Arc; the John Wick Experience; and Meow Wolf's Omega Mart, each with a one-line description.">
+          <figure class="vs-fig vs-fig--wide">
+            <img class="zoomable" tabindex="0" onclick="lb(this.src, this.alt)" src="../images/area15-thumb.jpg" width="2700" height="1687" loading="lazy" decoding="async" alt="The AREA15 sign in neon letters beneath a lit, faceted sculpture of a head, in a purple-lit room.">
           </figure>
+          <ul class="vs-venues">
+            <li><span>Eye Dropper</span><p>A psychedelic drop ride at AREA15 Las Vegas. An all-seeing eye watches.</p></li>
+            <li><span>Interstellar Arc</span><p>Step into Interstellar Arc and explore humanity&rsquo;s next chapter among the stars.</p></li>
+            <li><span>John Wick Experience</span><p>The Continental, made real. The John Wick Experience is Las Vegas&rsquo;s most immersive film world. Don&rsquo;t just watch it, see if you can escape it.</p></li>
+            <li><span>Meow Wolf&rsquo;s Omega Mart</span><p>It looks like a grocery store. It isn&rsquo;t.</p></li>
+          </ul>
+          <p class="vs-cap">Four venues, four subjects, one voice.</p>
           <p class="vs-more"><a href="/work/area15">The full AREA15 case &rarr;</a></p>
         </div>
 
@@ -539,6 +589,14 @@
           <p class="vs-rule">Build the voice before there&rsquo;s a brief.</p>
           <p class="vs-part">A blank page</p>
           <p class="vs-body">SoundCloud hired me as the first dedicated writer in the company’s history. Air Company had a novel technology, a luxury vodka, and nothing in between. Six times now I’ve built the voice from the ground up, with no brief and high stakes.</p>
+          <figure class="vs-fig vs-fig--wide">
+            <img class="zoomable" tabindex="0" onclick="lb(this.src, this.alt)" src="../images/sc-subway.png" width="1212" height="606" loading="lazy" decoding="async" alt="A SoundCloud Go subway ad in New York showing a woman doing the splits across a train bench, headed From mainstream to underground.">
+          </figure>
+          <div class="vs-duo">
+            <figure class="vs-fig"><img class="zoomable" tabindex="0" onclick="lb(this.src, this.alt)" src="../images/soundcloud-deathmetal.webp" width="976" height="549" loading="lazy" decoding="async" alt="A SoundCloud Go ad headed From death metal to live sets, with a skateboarder on a desert road."></figure>
+            <figure class="vs-fig"><img class="zoomable" tabindex="0" onclick="lb(this.src, this.alt)" src="../images/soundcloud-topforty.jpg" width="1324" height="604" loading="lazy" decoding="async" alt="A SoundCloud Go ad headed From Top-40 to the underground, with friends in a pool."></figure>
+          </div>
+          <p class="vs-cap">SoundCloud Go. Every line follows one construction: from this, to that.</p>
           <figure class="vs-fig vs-fig--mid">
             <img class="zoomable" tabindex="0" onclick="lb(this.src, this.alt)" src="../images/airco/airco-back-label.webp" width="1799" height="1546" loading="lazy" decoding="async" alt="The back label of an Air Co. vodka bottle, headed Batch No 07, Made by Staff, Vodka made from air, water and sun, above a paragraph beginning The bottle you're holding contains the world's most sustainable vodka.">
             <figcaption>Air Company. Two hundred words on the back of a bottle, which is a useful test of whether a voice holds up without an interface around it.</figcaption>
@@ -562,10 +620,13 @@
           <p class="vs-body">Embedded at the firm's headquarters across two engagements, writing the voice guidelines for a Private Wealth platform serving clients with $10M or more in investable assets. A voice system starts with deciding who the brand is when it talks, then turning that into rules somebody else can apply without asking.</p>
           <p class="vs-pull">&ldquo;Financial tools are rarely simple. But they can always be clear.&rdquo;</p>
           <p class="vs-attrib">A principle I wrote, published at design.gs.com, February 2020</p>
-          <figure class="vs-fig vs-fig--mid">
-            <img class="zoomable" tabindex="0" onclick="lb(this.src, this.alt)" src="../images/goldman/gs-foundation-writing-guidelines.webp" width="1180" height="760" loading="lazy" decoding="async" alt="A Foundation page of the Goldman Sachs design system. The left sidebar lists Accessibility, Color System, Dark Mode, Design System Concepts, Elevation, Iconography, Imagery, Interaction States, Layout, Mobile, Spacing, Typography, and Writing Guidelines.">
-            <figcaption>Writing Guidelines sat in the Foundation nav, beside color, typography, and spacing.</figcaption>
-          </figure>
+          <dl class="vs-cascade">
+            <div class="vs-step"><dt>Principle</dt><dd>Clarify complexity.</dd></div>
+            <div class="vs-step"><dt>Voice</dt><dd>Straightforward.</dd></div>
+            <div class="vs-step"><dt>Tone rule</dt><dd>Help, don&rsquo;t apologize.</dd></div>
+            <div class="vs-step"><dt>On the screen</dt><dd>&ldquo;Your statement posts on the 5th.&rdquo;<small>A representative line included for illustration.</small></dd></div>
+          </dl>
+          <p class="vs-cap">One principle, all the way to the screen.</p>
           <p class="vs-more"><a href="/work/goldman-sachs">The full Goldman Sachs case &rarr;</a></p>
         </div>
 
@@ -574,13 +635,18 @@
           <p class="vs-rule">Settle the words before designing the screens.</p>
           <p class="vs-part">Terminology and nomenclature</p>
           <p class="vs-body">At AKQA I replaced years of conflicting convention across VerizonWireless.com and the MyVerizon app with one vocabulary and one set of copy patterns, for a service with 113 million subscribers.</p>
-          <!-- The three names are the real labels that shipped. Do not
-               paraphrase or re-capitalize them. -->
-          <p class="vs-names">Keep what you don't use with Carryover Data.<br>Buy more anytime with Data Boost.<br>Never pay an overage with Safety Mode.</p>
+          <dl class="vs-lex">
+            <div><dt>Carryover Data</dt><dd>Keep what you don&rsquo;t use.</dd></div>
+            <div><dt>Data Boost</dt><dd>Buy more anytime.</dd></div>
+            <div><dt>Safety Mode</dt><dd>Never pay an overage.</dd></div>
+            <div><dt>Mobile hotspot</dt><dd>Stay connected.</dd></div>
+          </dl>
           <p class="vs-note">One construction, so a customer who learns one can predict the next.</p>
-          <figure class="vs-fig">
-            <img class="zoomable" tabindex="0" onclick="lb(this.src, this.alt)" src="../images/verizon-app.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="A hand holding a phone showing the MyVerizon data hub, headed You have plenty of data remaining for the month, above a dial reading 94 percent.">
-          </figure>
+          <div class="vs-pat">
+            <p class="vs-pat-k">A pattern, filled by rule</p>
+            <p class="vs-pat-l">Switch to a <b>4 GB</b> data limit to save <b>$60</b>/mo.</p>
+            <p class="vs-pat-c">Recreated from the copy spec. The numbers change with the customer&rsquo;s plan. The sentence does not.</p>
+          </div>
         </div>
 
         <div id="better" class="vs-entry">
@@ -588,14 +654,12 @@
           <p class="vs-rule">Don&rsquo;t apologize. Be honest and informative.</p>
           <p class="vs-part">Bad news</p>
           <p class="vs-body">Onboarding, loan application flows, and the error and delay states inside a mortgage application. Most voice guides specify how a brand sounds when things go well. They are quieter on what happens when the news is bad.</p>
-          <div class="vs-split">
-            <figure class="vs-fig">
-              <img class="zoomable" tabindex="0" onclick="lb(this.src, this.alt)" src="../images/better-hero.png" loading="lazy" decoding="async" alt="The Better.com homepage, headed The right mortgage could save you thousands, with a ZIP code field.">
-            </figure>
-            <div>
-              <p class="vs-pull vs-pull--sm">&ldquo;We didn&rsquo;t hear back from the underwriter. That&rsquo;s normal, we&rsquo;ll ping them again tomorrow.&rdquo;</p>
-              <p class="vs-attrib">Error and delay state</p>
-            </div>
+          <div class="vs-rl">
+            <p class="vs-rl-k">Not this</p>
+            <p class="vs-rl-no">We&rsquo;re sorry for the delay with your application.</p>
+            <p class="vs-rl-k">This</p>
+            <p class="vs-rl-yes">&ldquo;We didn&rsquo;t hear back from the underwriter. That&rsquo;s normal, we&rsquo;ll ping them again tomorrow.&rdquo;</p>
+            <p class="vs-rl-c">An error and delay state. The struck line is a representative example, not shipped copy.</p>
           </div>
         </div>
 
